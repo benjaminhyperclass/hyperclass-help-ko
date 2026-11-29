@@ -50,7 +50,7 @@
   * [요금제는 어떻게 구성되나요? (가격이 얼마예요?)](docs/00-자주묻는질문/pricing-plans.md)
   * [요금제를 변경하면 언제 적용되고, 환불은 어떻게 되나요?](docs/00-자주묻는질문/plan-change-refund.md)
   * [하이퍼클래스가 매출에서 수수료를 가져가나요?](docs/00-자주묻는질문/sales-commission.md)
-  * [해지하면 그동안 쌓인 고객 데이터는 어떻게 되나요?](docs/00-자주묻는질문/data-on-cancel.md)
+  * [하이퍼클래스를 해지하면 홈페이지와 고객 정보는 얼마나 보관되나요?](docs/00-자주묻는질문/data-on-cancel.md)
 * [주요 기능](docs/_groups/faq/faq-features.md)
   * [구글/아웃룩 캘린더와 연동되나요?](docs/00-자주묻는질문/calendar-sync.md)
   * [상담·미팅 예약은 어떻게 받나요?](docs/00-자주묻는질문/booking.md)
