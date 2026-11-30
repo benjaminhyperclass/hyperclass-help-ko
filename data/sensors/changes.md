@@ -692,3 +692,16 @@
 ## 2026-11-28 08:08 UTC — main 2275 → 2275 · manifest 2275.8285 → 2275.8286
 - `communitiesApp` 2212 → 2398
 
+## 2026-11-30 08:45 UTC — main 2275 → 2276 · manifest 2275.8286 → 2276.8300
+- `agencyDashboardApp` 2378 → 2402
+- `calendarComponentsApp` 664 → 668
+- `calendarSettingsApp` 636 → 666
+- `contactsHighriseApp` 3162 → 3190
+- `conversationsV2App` 3188 → 3195
+- `featureDiscoveryApp` 660 → 668
+- `opportunitiesApp` 3173 → 3191
+- `powerDialerApp` 2357 → 2400
+- `qrCodeBuilderApp` 76 → 77
+- `reportingApp` 331 → 334
+- `templateLibraryApp` 179 → 180
+

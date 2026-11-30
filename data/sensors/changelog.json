@@ -103,19 +103,25 @@
   "🔐 Introducing Guest Checkout: Choose How Guests Sign In [Founder's Plan Exclusive]": "2026-11-27",
   "🛎️ Introducing New Order: Staff Place Dine-in, Pickup and Delivery Orders [Founder's Plan Exclusive]": "2026-11-27",
   "🍰 Anything Else? Suggestions: Choose the Extras Guests See Before Checkout [Founder's Plan Exclusive]": "2026-11-27",
-  "💳 PayPal Now Works Everywhere in Restaurants [Founder's Plan Exclusive]": "2026-11-27"
+  "💳 PayPal Now Works Everywhere in Restaurants [Founder's Plan Exclusive]": "2026-11-27",
+  "Conditional colors for smart lists": "2026-11-30",
+  "Dynamic columns for smart lists": "2026-11-30",
+  "Kanban board view for smart lists": "2026-11-30",
+  "\"Group by\" feature launched for smart lists": "2026-11-30",
+  "Inline editing & freeze columns in your smart list": "2026-11-30",
+  "A refreshed smart list experience with enhanced UI": "2026-11-30"
  },
- "updated": "2026-11-29",
+ "updated": "2026-11-30",
  "slugs": [
-  "anything-else-suggestions-choose-the-extras-guests-see-before-checkout-founders",
+  "a-refreshed-smart-list-experience-with-enhanced-ui",
   "bring-your-brand-board-fonts-to-mobile-apps-with-client-app-builder",
-  "charge-a-guests-saved-card-at-the-table-founders-plan-exclusive",
   "choose-the-currency-for-each-menu-item-founders-plan-exclusive",
+  "conditional-colors-for-smart-lists",
+  "dynamic-columns-for-smart-lists-1",
+  "group-by-feature-launched-for-smart-lists",
+  "inline-editing-freeze-columns-in-your-smart-list",
   "introducing-cash-on-delivery-for-restaurants-founders-plan-exclusive",
-  "introducing-coupons-for-restaurants-online-and-at-the-table-founders-plan-exclus",
-  "introducing-guest-checkout-choose-how-guests-sign-in-founders-plan-exclusive",
-  "introducing-new-order-staff-place-dine-in-pickup-and-delivery-orders-founders-pl",
-  "modifier-groups-set-how-many-options-guests-can-choose-founders-plan-exclusive",
-  "paypal-now-works-everywhere-in-restaurants-founders-plan-exclusive"
+  "kanban-board-view-for-smart-lists",
+  "modifier-groups-set-how-many-options-guests-can-choose-founders-plan-exclusive"
  ]
 }
