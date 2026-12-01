@@ -42,6 +42,7 @@
   * [기존에 쓰던 고객 데이터/CRM을 옮겨올 수 있나요?](docs/00-자주묻는질문/migrate-data.md)
   * [도입하면 뭐가 좋아져요? (도입 효과·ROI)](docs/00-자주묻는질문/benefits-roi.md)
   * [무료로 먼저 써볼 수 있나요? 신용카드가 필요한가요?](docs/00-자주묻는질문/free-trial.md)
+  * [가입했는데 어떻게 로그인하나요? 계정 메일이 안 와요](docs/00-자주묻는질문/account-activation.md)
   * [어떤 분에게 적합한가요?](docs/00-자주묻는질문/who-is-it-for.md)
   * [하이퍼클래스는 어떤 서비스인가요?](docs/00-자주묻는질문/what-is-hyperclass.md)
 * [요금 · 결제](docs/_groups/faq/faq-pricing.md)
