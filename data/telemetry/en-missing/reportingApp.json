@@ -69,6 +69,7 @@
  "customReport.reportSummaryContinued": "Continued from the previous page",
  "customReport.reportSummaryTruncated": "This section is longer than one page and has been shortened.",
  "customReport.reviewAndSend": "Review and send",
+ "customReport.saveIntegrityError": "Couldn't save the report because its layout is out of sync. Reload the page and try again.",
  "customReport.scheduleDescription": "Send the report on a repeating schedule.",
  "customReport.send": "Send",
  "customReport.sendAndSchedule": "Send and schedule",
