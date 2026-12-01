@@ -705,3 +705,26 @@
 - `reportingApp` 331 → 334
 - `templateLibraryApp` 179 → 180
 
+## 2026-12-01 02:44 UTC — main 2276 → 2280 · manifest 2276.8300 → 2280.8322
+- `agentHealthApp` 929 → 1033
+- `aiGrowthApp` 1034 → 1036
+- `appointmentModalApp` 657 → 665
+- `companyApp` 2280 → 2404
+- `conversationsV2App` 3195 → 3196
+- `copilotApp` 1022 → 1037
+- `labsApp` 19 → 2401
+- `leadgenPaymentLinksApp` 421 → 433
+- `locationsApp` 2397 → 2408
+- `mediaCenterApp` 193 → 194
+- `mediaEditorApp` 187 → 194
+- `membershipApp` 2376 → 2409
+- `notesAiApp` 1031 → 1038
+- `performanceAiApp` 906 → 1033
+- `platformBillingApp` 80 → 81
+- `powerDialerApp` 2400 → 2406
+- `reportingApp` 334 → 335
+- `saasApp` 2379 → 2408
+- `templateLibraryApp` 180 → 181
+- `voiceAiApp` 1030 → 1035
+- `wordpressApp` 2335 → 2407
+

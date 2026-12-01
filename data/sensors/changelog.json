@@ -109,19 +109,26 @@
   "Kanban board view for smart lists": "2026-11-30",
   "\"Group by\" feature launched for smart lists": "2026-11-30",
   "Inline editing & freeze columns in your smart list": "2026-11-30",
-  "A refreshed smart list experience with enhanced UI": "2026-11-30"
+  "A refreshed smart list experience with enhanced UI": "2026-11-30",
+  "🏢 HighLevel Industries: Sub-Accounts Built for Restaurants and Field Services [Founder's Plan Exclusive]": "2026-12-01",
+  "🍽️ HighLevel for Restaurants Is Now Live! [Founder's Plan Exclusive]": "2026-12-01",
+  "Secure Conversation Attachments: Now Live Across More Channels": "2026-12-01",
+  "Support for Meta marketing messages in Conversations: Send Paid Messenger Campaigns to Opted-in Subscribers": "2026-12-01",
+  "Mobile App: 🕐 Know Your Lead’s Local Time": "2026-12-01",
+  "AI Studio | Connectors": "2026-12-01",
+  "Mobile App: 📞 WhatsApp Call Recordings & Transcripts in Chat": "2026-12-01"
  },
- "updated": "2026-11-30",
+ "updated": "2026-12-01",
  "slugs": [
-  "a-refreshed-smart-list-experience-with-enhanced-ui",
-  "bring-your-brand-board-fonts-to-mobile-apps-with-client-app-builder",
-  "choose-the-currency-for-each-menu-item-founders-plan-exclusive",
+  "ai-studio-connectors",
   "conditional-colors-for-smart-lists",
   "dynamic-columns-for-smart-lists-1",
-  "group-by-feature-launched-for-smart-lists",
-  "inline-editing-freeze-columns-in-your-smart-list",
-  "introducing-cash-on-delivery-for-restaurants-founders-plan-exclusive",
+  "highlevel-for-restaurants-is-now-live-founders-plan-exclusive",
+  "highlevel-industries-sub-accounts-built-for-restaurants-and-field-services-found",
   "kanban-board-view-for-smart-lists",
-  "modifier-groups-set-how-many-options-guests-can-choose-founders-plan-exclusive"
+  "mobile-app-know-your-leads-local-time",
+  "mobile-app-whatsapp-call-recordings-transcripts-in-chat",
+  "secure-conversation-attachments-now-live-across-more-channels",
+  "support-for-meta-marketing-messages-in-conversations-send-paid-messenger-campaig"
  ]
 }
