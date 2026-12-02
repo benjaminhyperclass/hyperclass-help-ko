@@ -89,7 +89,7 @@
 | 어댑터 | `js/hc-confirm-adapter.js` — 로더와 같은 커밋에서 부트스트랩이 주입 |
 | 부트스트랩 (엣지) | **v1.3.0** / `3bc900d0da3c010a442d336f26f150b9084a7d4d` (2026-10-31 배포, Worker 버전 b60d5e58) — 이전 v1.2.0 `047b529` — `workers/hc-ko-edge/wrangler.toml` `BOOTSTRAP_SHA`. app.hyperclass.ai 모든 HTML(비로그인 포함) `<head>` 맨 앞 |
 | 부트스트랩 (에이전시 슬롯) | **v1.0.0** / `c25c941dfe4cee25495a225c8c577f534aec6946` — Custom JS 칸 1줄. 엣지가 있으면 `if (window.__hcBoot) return` 가드로 **무동작**(파일만 받음). 엣지 OFF(DNS 회색) 시의 폴백 경로 |
-| 엣지 Worker | `hc-ko-edge` **v0.4.0**(2026-11-13 배포 — 결제 도메인 분기 추가, 앱 동작은 v0.3 과 같음) (베일·`__hcPtr` 스냅샷·preload·부트스트랩) · `hc-ko-telemetry` v0.5 (`/r`·`/report`) |
+| 엣지 Worker | `hc-ko-edge` **v0.4.1**(2026-12-02 대시보드 배포, 버전 4a0fc069 — 결제 포인터를 오리진과 동시에 읽고 오리진 뒤 최대 150ms 만 더 기다림 + isolate 메모(6시간). 첫 방문 영어 'FastPayDirect' 제목 해결, 배포 직후 첫 방문 실측 `__hcPayEdge.v` 0.4.1·제목 '결제 링크'. 그 전 v0.4.0 2026-11-13 — 결제 도메인 분기 추가, 앱 동작은 v0.3 과 같음) (베일·`__hcPtr` 스냅샷·preload·부트스트랩) · `hc-ko-telemetry` v0.5 (`/r`·`/report`) |
 | 레거시 DOM 레이어 | **은퇴 2026-10-29 03:4x UTC** — 슬롯에서 제거. 단어 1개 항목은 로더 v4.17+ `_textScoped`(UI 크롬 한정). 롤백 = 슬롯에 `@8fabb6a/js/dashboard-ko.min.js` 줄 복구 |
 | 제외 로케이션 | 포인터 `excludeLocations` = `[1r0pJRd1cQQ5DZsjSbc9]` → 부트스트랩이 `window.HC_I18N_EXCLUDE` 로 세움(미결 #8 해소). 로더 내장 폴백도 같은 값 |
 | CDN 삼중 대조 | 부트스트랩·로더·사전 모두 jsDelivr `@40자 SHA` = raw = local (SHA-256), `immutable`, CORS `*` |

@@ -481,3 +481,8 @@ superagentsApp(Managed Agents 빌더·목록·채팅 레이어)의 제품명 표
 - 남은 영어는 거의 사용자 데이터(연락처·캘린더·워크플로우·사용자 이름, 커스텀 값 이름)·제품명(Facebook & Instagram Shops·Mistral AI 등)·데모 예시. UI 문구 7개만 _text(v4.2.92): AI Usage · Hosted Numbers · 미디어 저장소 시스템 폴더(Social Planner·Brand Boards) · 회사 설정 로고 안내 2 · 'Choose one..'.
 - 새 교차 출처 iframe 없음(회사 설정은 기존 crm 중계로 열림).
 - 예약 작업이 다음 달부터 라이브 점검까지 하려면 Claude 데스크톱 앱에서 그 작업의 '이 컴퓨터 필요'를 켜야 한다.
+
+## 2026-12-02 결제 링크 첫 방문 영어 — hc-ko-edge v0.4.1
+- 증상: 콜드 isolate 첫 방문에 포인터 읽기가 300ms 상한을 넘겨 주입 없이 통과 → 영어·'FastPayDirect Payment Link' 제목, 새로고침하면 한국어.
+- 처리: 포인터를 오리진 요청과 동시에 시작, 오리진 응답 뒤 최소 150ms(전체 300ms 창) 기다리고, 실패 시 isolate 메모(6시간)의 마지막 포인터 사용. 테스트 42/42(PR #205), 대시보드 편집기 배포 4a0fc069.
+- 검증: 배포 직후 r6JD 테스트 결제 링크 첫 방문 `__hcPayEdge.v`='0.4.1', 제목 '결제 링크', 본문 한국어. 롤백 = 이전 버전 f3f4d7be 로 되돌리기.
