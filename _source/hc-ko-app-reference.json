@@ -587637,7 +587637,7 @@
  },
  "common|reselling.reselling.unsubscribeModal.steps.three.confirmation.placeholder": {
   "en": "Confirm deletion by typing {word} below",
-  "ko": "삭제를 확인하려면 아래에 DELETE를 입력하세요"
+  "ko": "삭제를 확인하려면 아래에 {word}을(를) 입력하세요"
  },
  "common|reselling.reselling.unsubscribeModal.steps.three.speakWithUs.title": {
   "en": "Speak with us",

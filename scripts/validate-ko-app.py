@@ -247,8 +247,18 @@ def main():
     # 거기에 실제 위반 3건(CONFIRM→확인 2, 없던 {n} 추가 1)이 살아 있었다.
     ko_by_key = {}
     for src, key, ko in rows:
-        if src == 'host' or src == 'flat' or src.startswith('app:'):
+        if src == 'host' or src == 'flat':
             ko_by_key.setdefault(key, set()).add(ko)
+    # 앱(지문) 사전은 그 앱의 원문과 비교한다. reference 에 `<지문>.<키>` 가 있으면 그 키로,
+    # 없을 때만 예전처럼 접두 없는 키로 넣는다(2026-11-27: 앱 키가 호스트 같은 경로 원문과
+    # 비교돼 C3 오탐 10건 — 앱 사전에서 빼야 했다).
+    # C9(DNT 고정 키)는 접두 없는 키로 보므로 앱 값도 접두 없는 키에 함께 남긴다.
+    ko_by_key_bare = {}
+    for fp, cat in (apps.get('apps') or {}).items():
+        for k, ko in flatten(cat).items():
+            ko_by_key_bare.setdefault(k, set()).add(ko)
+            pk = fp + '.' + k
+            ko_by_key.setdefault(pk if pk in ref else k, set()).add(ko)
 
     pairs = []
     for key, o in ref.items():
@@ -365,7 +375,7 @@ def main():
     # ── C9 단독 DNT 토큰 (회귀 고정) ───────────────────────────
     # ko_by_key 는 host/flat/app 를 전부 담고 있다 — 어느 surface 에 있든 잡힌다.
     for key, token in DNT_LOCKED_KEYS.items():
-        variants = ko_by_key.get(key)
+        variants = (ko_by_key.get(key) or set()) | ko_by_key_bare.get(key, set())
         if not variants:
             continue                      # 배포본에 없으면 검사 대상 아님
         for ko in sorted(variants):
