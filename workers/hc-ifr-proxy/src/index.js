@@ -10,14 +10,17 @@
 // v0.6.0(2026-11-26): 잠재고객 발굴(prod.analyzemy.business) 앱 키 pro 추가(벤자민 '조사만하고 번역하기로했던거 계속 진행해줘').
 //       이 앱의 정적 파일은 HTML 안에서 전체 주소(https://prod.analyzemy.business/<배포번호>/assets/…)로 불러
 //       중계가 필요 없다(CORS 허용 실측) → HTML 문서만 중계. /assets/* 대체 순서(ASSET_APPS)에는 넣지 않는다.
+// v0.7.0(2026-12-03): 설정 → 이메일 서비스(전용 도메인·도메인 구성·SMTP·블랙리스트 등, ghl-isv-app-prod) 앱 키 isv 추가
+//       (벤자민 캡처 '이메일 서비스 → 도메인 구성' 영어). 루트 /assets/ 를 쓰고 없는 파일은 진짜 404(실측) → ASSET_APPS 끝에 넣는다.
 const APPS = {
   wf: 'https://client-app-automation-workflows.leadconnectorhq.com',
   crm: 'https://client-app-crm-settings.leadconnectorhq.com',
   vibe: 'https://leadgen-vibe-ai-builder.leadconnectorhq.com', // v0.4.0(2026-11-08): AI 스튜디오(벤자민 제보)
   fsb: 'https://leadgen-apps-form-survey-builder.leadconnectorhq.com', // v0.5.0(2026-11-13): 폼·설문·퀴즈 빌더
   pro: 'https://prod.analyzemy.business', // v0.6.0(2026-11-26): 잠재고객 발굴 — HTML 문서만(정적 파일은 원래 주소)
+  isv: 'https://ghl-isv-app-prod.leadconnectorhq.com', // v0.7.0(2026-12-03): 설정 → 이메일 서비스
 };
-const ASSET_APPS = ['wf', 'crm', 'vibe', 'fsb']; // /assets/* 대체 순서 대상(루트 /assets/ 를 쓰는 앱만)
+const ASSET_APPS = ['wf', 'crm', 'vibe', 'fsb', 'isv']; // /assets/* 대체 순서 대상(루트 /assets/ 를 쓰는 앱만)
 const OFF = false; // 즉시 끄기: true 로 바꾸고 배포하면 모든 요청 404
 
 // v0.3.0(2026-11-07): 이름에 내용 해시가 붙은 정적 파일은 브라우저가 1년 동안 다시 묻지 않게 한다(immutable).
@@ -37,6 +40,8 @@ function isHashed(pathname) {
 function pickAppForAssets(req) {
   // /assets/* 는 iframe 앱 번들의 CSS 미리 불러오기가 루트 경로로 오는 경우. 문서 경로로 앱을 고른다.
   const ref = req.headers.get('referer') || '';
+  // v0.7.0: 이메일 서비스 iframe 은 부트가 /__ifr/isv 를 지워 /location/<id>/settings/smtp_service/… 꼴(에이전시는 /settings/email_services/…)
+  if (/\/settings\/(?:smtp_service|email_services)(?:\/|$|\?)|\/__ifr\/isv\//.test(ref)) return 'isv';
   if (/\/settings\//.test(ref)) return 'crm';
   if (/\/vibe(\/|$|\?)|\/__ifr\/vibe\//.test(ref)) return 'vibe';
   // 빌더 iframe 은 Worker 부트가 주소에서 /__ifr/fsb 를 지워 /form-builder-v2/<id> 꼴이 된다(설문·퀴즈도 같은 꼴)
