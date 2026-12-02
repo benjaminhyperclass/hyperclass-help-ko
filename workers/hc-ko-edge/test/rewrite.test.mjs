@@ -78,6 +78,12 @@ const ex = await (await pay('/payment-link/EXPAY1')).text(); check('결제: excl
 const csp = await (await pay('/payment-link/csp')).text(); check('결제: CSP 헤더 있으면 미주입', csp.includes('csp') && !csp.includes('hc-pay'));
 const t0 = Date.now(); const slow = await (await pay('/payment-link/abc?slowptr=1')).text(); const dt = Date.now() - t0;
 check('결제: 포인터 300ms 초과 → 기다리지 않고 통과', !slow.includes('hc-pay') && dt < 1100);
+await pay('/payment-link/abc?memo=1'); // 메모 채우기
+const t1 = Date.now(); const ms = await (await pay('/payment-link/abc?memo=1&slowptr=1')).text(); const dt1 = Date.now() - t1;
+check('결제: 포인터 늦음 + 메모 있음 → 마지막 포인터로 주입(v0.4.1)', ms.includes('hc-pay-loader.js') && dt1 < 1100);
+const mn = await (await pay('/payment-link/abc?memo=1&noptr=1')).text(); check('결제: 포인터 실패 + 메모 있음 → 마지막 포인터로 주입(v0.4.1)', mn.includes('hc-pay-loader.js'));
+await pay('/payment-link/abc?memo=1&payoff=1'); const mo = await (await pay('/payment-link/abc?memo=1&noptr=1')).text();
+check('결제: 메모에 off 가 들어오면 그 뒤로도 미주입(v0.4.1)', !mo.includes('hc-pay'));
 const echo = await (await pay('/payment-link/echo', { method: 'POST', body: 'a=1&b=2' })).text(); check('결제: POST 본문 그대로 오리진까지', echo === 'ECHO:a=1&b=2');
 const appAgain = await (await fetch(P + '/v2/location/abc/dashboard')).text(); check('앱: 결제 분기 후에도 종전 주입', appAgain.includes('hc-bootstrap.js') && !appAgain.includes('hc-pay'));
 wr.kill(); origin.close();

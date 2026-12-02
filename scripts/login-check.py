@@ -32,7 +32,7 @@ TARGETS = [
     ('portal', 'forgot', 'https://community.hyperclass.ai/forgot-password'),
     ('portal', 'signup', 'https://community.hyperclass.ai/signup'),
     # 결제 페이지(작업지시서 v1 8절 E5) — hyperclass.ai 공개 결제 링크. 열기만 한다: 폼 입력·클릭·제출·결제 절대 금지
-    ('pay', 'payment-link', 'https://links.hyperclass.ai/payment-link/6ae596a700921ddbe8ee08a6'),
+    ('pay', 'payment-link', 'https://links.hyperclass.ai/payment-link/6af8e7a321a48a3872d261ec'),
 ]
 # 영문으로 세지 않는 토큰 — 브랜드·고유명·약어·이메일 예시 조각
 ALLOW = {'hyperclass', 'google', 'sso', 'otp', 'crm', 'ai', 'pdf', 'url', 'id', 'rsvp', 'gif', 'kollab', 'gokollab'}
