@@ -1555,6 +1555,7 @@
  "tasks.subtaskRow.taskNamePlaceholder": "Task Name",
  "tasks.subtaskSingular": "subtask",
  "tasks.subtasks": "Subtasks",
+ "tasks.subtasksDeletedWithParent": "Deleting this task will also delete all subtasks associated with it.",
  "tasks.subtasksEmpty.description": "Add a subtask with Add task below.",
  "tasks.subtasksEmpty.title": "No subtasks yet",
  "tasks.taskTitleLengthExceeded": "Title should be less than {length} characters",

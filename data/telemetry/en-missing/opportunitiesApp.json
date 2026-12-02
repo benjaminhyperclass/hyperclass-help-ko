@@ -1920,6 +1920,7 @@
  "tasks.statusOptions.completed": "Completed",
  "tasks.statusOptions.pending": "Pending",
  "tasks.statusOptions.unassigned": "Unassigned",
+ "tasks.subtasksDeletedWithParent": "Deleting this task will also delete all subtasks associated with it.",
  "tasks.task": "Task",
  "tasks.taskDescription": "Task description",
  "tasks.taskTitle": "Task title",

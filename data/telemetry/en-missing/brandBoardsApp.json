@@ -1821,6 +1821,7 @@
  "typographyVariants.h5": "Heading 5",
  "typographyVariants.h6": "Heading 6",
  "typographyVariants.overline": "Overline",
+ "typographyVariants.quote": "Quote",
  "typographyVariants.subtitle1": "Subtitle 1",
  "typographyVariants.subtitle2": "Subtitle 2",
  "validation.invalidEmail": "Please enter a valid email address"
