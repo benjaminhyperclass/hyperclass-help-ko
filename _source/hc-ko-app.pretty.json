@@ -1,8 +1,8 @@
 {
  "_meta": {
-  "version": "4.2.90",
-  "built": "2026-11-27",
-  "source": "립 검수 2갈래 교정 41 + 표기 통일 12(변경사항·게시) · LeadConnector/HighLevel/Vibe → 하이퍼클래스/AI 스튜디오 · v4.2.76: AI 스튜디오 홈 템플릿 카드 _text 21(서버 데이터 — 단어 1개 이름 E-commerce·Portfolio 는 원문 유지) + 폼·설문·퀴즈 빌더(fsb iframe) 1,690 — 2026-11-13 + 자동화 앱 en 대체 카탈로그 우선분 93(설정·등록/실행 기록·AI 도우미) + 자동화 AI 도우미 제안 18 해요체로 통일(기존 제안 문체와 맞춤) + 설정 → 내 프로필 → 이메일 및 대화: GHL 신규 '이메일 동기화 작동 방식' 안내 창 usersMicroApp.profile.emailSyncDisclosure 37(벤자민 캡처 2026-11-20) + 2026-11-24 tr1124h 호스트 텔레메트리 3,255(43 ns, 삽입 3,026, 독립 검수 62) + tr1124w 자동화 en 대체 카탈로그 4,005(ifr 삽입 3,867, 독립 검수 33 + 일괄 통일 201) + 2026-11-24 텔레메트리 잔여 중 기존 번역 재사용 727(같은 영어 원문의 기존 한국어 — 유일 597 · 다수결 2/3 이상 130) + 2026-11-24 에이전시 서브 계정 목록 태그 칸 'Add tags' _text 1(라벨 span 은 카탈로그 밖 — aria 는 사전) + 2026-11-26 잠재고객 발굴(prospecting, iframe 중계 pro) 7,453 → 번역 9갈래·독립 검수 5갈래(교정 39)·통일 35 → ifrApps 7,363 + 2026-11-27 텔레메트리 잔여 1,586(AI 템플릿 마켓 402·서브 계정 관리 257·도메인 84·포털 빌더 64 등 삽입 911, 검수 2) + 에이전시 리셀링 마이크로앱(common|reselling) 922(검수 13·통일 10) + 2026-11-27 리셀링 화면 제품명 _text 3·단어 _textScoped 3 + 2026-11-27 에이전시 전용 화면 5,902(회사 설정 591·애드온 3,019·결제 3,264(애드온과 같은 키 공유)·앱 마켓플레이스 1,787) 번역 10갈래·검수 4갈래(교정 58)·통일 68 + 2026-11-27 에이전시 결제 화면 하드코딩 문구 _text 11 + 2026-11-28 템플릿 라이브러리 검색 안내 문구 어순·기본 템플릿 이름 _text 8(벤자민 캡처) + 템플릿 라이브러리 제목 '— Workflows' _text · 'Company 기반 워크플로우' _text",
+  "version": "4.2.91",
+  "built": "2026-12-02",
+  "source": "0) + 2026-11-24 tr1124h 호스트 텔레메트리 3,255(43 ns, 삽입 3,026, 독립 검수 62) + tr1124w 자동화 en 대체 카탈로그 4,005(ifr 삽입 3,867, 독립 검수 33 + 일괄 통일 201) + 2026-11-24 텔레메트리 잔여 중 기존 번역 재사용 727(같은 영어 원문의 기존 한국어 — 유일 597 · 다수결 2/3 이상 130) + 2026-11-24 에이전시 서브 계정 목록 태그 칸 'Add tags' _text 1(라벨 span 은 카탈로그 밖 — aria 는 사전) + 2026-11-26 잠재고객 발굴(prospecting, iframe 중계 pro) 7,453 → 번역 9갈래·독립 검수 5갈래(교정 39)·통일 35 → ifrApps 7,363 + 2026-11-27 텔레메트리 잔여 1,586(AI 템플릿 마켓 402·서브 계정 관리 257·도메인 84·포털 빌더 64 등 삽입 911, 검수 2) + 에이전시 리셀링 마이크로앱(common|reselling) 922(검수 13·통일 10) + 2026-11-27 리셀링 화면 제품명 _text 3·단어 _textScoped 3 + 2026-11-27 에이전시 전용 화면 5,902(회사 설정 591·애드온 3,019·결제 3,264(애드온과 같은 키 공유)·앱 마켓플레이스 1,787) 번역 10갈래·검수 4갈래(교정 58)·통일 68 + 2026-11-27 에이전시 결제 화면 하드코딩 문구 _text 11 + 2026-11-28 템플릿 라이브러리 검색 안내 문구 어순·기본 템플릿 이름 _text 8(벤자민 캡처) + 템플릿 라이브러리 제목 '— Workflows' _text · 'Company 기반 워크플로우' _text + 2026-12 월간 + 2026-12 월간 + 2026-12 월간 + 2026-12 월간 + 2026-12 월간 + 2026-12 월간 + 2026-12 월간 + 2026-12 월간 + 2026-12 월간 + 2026-12 월간 + 2026-12 월간 + 2026-12 월간 + 2026-12 월간 + 2026-12 월간 + 2026-12 월간 + 2026-12 월간 + 2026-12 월간 + 2026-12 월간 + 2026-12 월간 + 2026-12-02 월간 점검: 11-27 이후 GHL 새 문구 1,469(스마트 리스트 표 보기·수식·색상 규칙 crmCommon 509 · 대화 148 · 음성 AI 135 · 소셜 리스닝 131 · 슈퍼 에이전트 120 · 예약 서비스 105 · 서브 계정 생성 97 등) — 기존 번역 재사용 제안 604 + 번역 3갈래·독립 검수 2갈래(교정 12)·통일 10 → 삽입 1,435(원문과 같은 기호·제품명 34 제외) + 2026-12 월간 잔여 + 2026-12 월간 잔여 + 2026-12 월간 잔여 + 2026-12 월간 잔여 + 2026-12 월간 잔여 + 2026-12 월간 잔여 + 2026-12 월간 잔여 + 2026-12 월간 잔여 + 2026-12 월간 잔여 + 잔여분 중 실제 UI 문구 250(공지 빌더 108 · 코파일럿 HubSpot 가져오기·예약 작업 73 · 데스크톱 앱 커스터마이저 33 · 서브 계정 생성 27 등, 독립 검수 교정 13)",
   "strings": 102718
  },
  "host": {
@@ -3667,7 +3667,8 @@
    "twitterUrl": "Twitter URL",
    "url": "URL",
    "yahoo": "Yahoo",
-   "youtubeUrl": "YouTube URL"
+   "youtubeUrl": "YouTube URL",
+   "mobileAppCustomiser": "모바일 앱 커스터마이저"
   },
   "contacts": {
    "bulkRequests": {
@@ -11270,6 +11271,32 @@
       "title": "내 지갑",
       "unavailableBody": "지금은 지갑을 불러올 수 없습니다. 잠시 후 다시 시도해 주세요.",
       "unavailableTitle": "지갑을 사용할 수 없습니다"
+     },
+     "hubspot": {
+      "answerImport": "HubSpot에서 가져오기",
+      "answerManual": "연락처 직접 추가",
+      "answerSkip": "일단 건너뜀",
+      "contactImported": "HubSpot에서 가져옴",
+      "creditNote": "+$15 지갑 크레딧",
+      "headerTitle": "연락처 가져오기",
+      "importPrompt": "HubSpot에서 내 연락처를 가져와 줘",
+      "importStarted": "HubSpot 가져오기가 백그라운드에서 진행 중입니다. 시간이 다소 걸릴 수 있으며, 가져오는 대로 연락처가 표시됩니다.",
+      "keeps": "태그, 담당자, 커스텀 필드 유지",
+      "leadIn": "**첫 번째 성과(1/3) — 첫 연락처.** 연락처는 플랫폼 모든 기능의 중심입니다. 리드, 잠재 고객, 고객이 모두 여기에 모이고, 캘린더·파이프라인·자동화도 모두 연락처와 연결됩니다. HubSpot을 선택하셨으니 기존 연락처와 CRM 데이터를 가져오거나, 여기에서 연락처를 추가해 시작하세요.",
+      "manualDescription": "이름과 이메일 또는 전화번호를 입력하시면 바로 만들어 드릴게요.",
+      "manualTitle": "연락처 직접 추가",
+      "momentumAnon": "계정 설정이 끝났고 **시작 크레딧 {credit}**도 지급되었습니다. 각각 1분 정도면 끝나는 세 가지 빠른 성과로 바로 속도를 내 보세요.",
+      "momentumNamed": "{firstName}님, 계정 설정이 끝났고 **시작 크레딧 {credit}**도 지급되었습니다. 각각 1분 정도면 끝나는 세 가지 빠른 성과로 바로 속도를 내 보세요.",
+      "pillDescription": "연락처, 거래, 메모를 그대로 옮겨 오세요.",
+      "pillTitle": "HubSpot에서 가져오기",
+      "primary": "연락처 가져오기",
+      "question": "연락처를 어떻게 추가하시겠어요?",
+      "saveFailed": "선택 내용을 저장하지 못했습니다. 다시 시도하시겠습니까?",
+      "secondary": "직접 추가",
+      "skip": "나중에 하기",
+      "subtitle": "연락처와 CRM 데이터를 옮겨 오세요.",
+      "title": "HubSpot에서 가져오기",
+      "video": "사용 방법 보기(2분)"
      }
     },
     "onboarding": {
@@ -13249,7 +13276,9 @@
        "superCritical": "최고 위험",
        "superCriticalWarning": "최고 위험: 이 작업은 최근까지 차단되어 있었으며 에이전시 사용자만 실행할 수 있습니다. 승인하기 전에 모든 세부 정보를 확인하세요.",
        "totalSteps": "실행할 단계: {count}",
-       "writeSummary": "변경될 내용: {summary}"
+       "writeSummary": "변경될 내용: {summary}",
+       "action": "작업: {action}",
+       "planActions": "작업: {actions}"
       },
       "media": {
        "downloadFile": "파일 다운로드",
@@ -13735,7 +13764,8 @@
        "openChat": "채팅 열기",
        "paused": "실행 중",
        "projectArchivedHint": "이 작업이 속한 프로젝트가 보관되었습니다. 작업을 실행하거나 재개하려면 프로젝트 보관을 해제하세요.",
-       "skippedReason": "예약된 시간에 실행되지 않았습니다"
+       "skippedReason": "예약된 시간에 실행되지 않았습니다",
+       "changeEndDate": "종료일 변경"
       },
       "form": {
        "createTitle": "예약된 작업 만들기",
@@ -13775,8 +13805,14 @@
         "runsTitle": "실행 방식",
         "testBody": "승인한 후 작업을 열고 '지금 실행'을 클릭해 테스트하세요. 예약대로 실행되기 전에 결과가 예상과 같은지 확인하고, 다르면 지시 사항을 편집하세요.",
         "testTitle": "'지금 실행'으로 한 번 테스트",
-        "title": "검토 및 승인"
-       }
+        "title": "검토 및 승인",
+        "charged": "실행할 때마다 요금제에 따라 요금이 부과됩니다.",
+        "ends": "{date}까지 실행된 뒤 자동으로 일시 중지되며 더 이상 실행되지 않습니다.",
+        "noEnd": "종료일이 없습니다. 직접 일시 중지하거나 삭제할 때까지 계속 실행됩니다."
+       },
+       "endDate": "종료일(선택)",
+       "endDateHint": "이 날짜까지 실행된 뒤 자동으로 일시 중지됩니다. 비워 두면 직접 일시 중지하거나 삭제할 때까지 계속 실행됩니다.",
+       "endDatePlaceholder": "종료일 없음"
       },
       "noTriggerRuns": "아직 실행 내역이 없습니다",
       "crmTriggers": "CRM 트리거",
@@ -13793,7 +13829,9 @@
        "taskChanged": "업데이트하는 동안 이 작업이 변경되었습니다. 다시 시도해 주세요.",
        "taskLimitReached": "이곳의 예약된 작업 수가 한도에 도달했습니다. 새 작업을 추가하려면 기존 작업을 하나 삭제하세요.",
        "taskNotFound": "이 작업은 더 이상 존재하지 않습니다.",
-       "userRequired": "예약된 작업을 관리하려면 다시 로그인하세요."
+       "userRequired": "예약된 작업을 관리하려면 다시 로그인하세요.",
+       "endDatePassed": "이 작업의 종료일이 지났습니다. 작업을 편집해 종료일을 더 늦은 날짜로 바꾸거나 삭제한 뒤 작업을 재개하세요.",
+       "invalidEndDate": "사용할 수 없는 종료일입니다. 지나지 않은 날짜 중 작업의 첫 실행일 당일이나 그 이후 날짜를 선택하세요."
       },
       "loadingMoreTasks": "작업 더 불러오는 중...",
       "othersTask": "다른 사용자의 작업",
@@ -13803,7 +13841,9 @@
        "cancelled": "취소됨",
        "replyHint": "“네”라고 답장해도 예약됩니다.",
        "scheduled": "예약됨"
-      }
+      },
+      "endedOn": "{date} 종료됨",
+      "endsOn": "{date} 종료"
      },
      "connectors": {
       "sidebarLabel": "커넥터",
@@ -13974,7 +14014,15 @@
        "question": "이 대화에 얼마나 만족하셨나요? (1 = 불만족, 5 = 매우 만족)",
        "thankYou": "피드백 감사합니다!",
        "helpfulYes": "예",
-       "helpfulNo": "아니오"
+       "helpfulNo": "아니오",
+       "abandonAllSet": "네, 해결됐어요",
+       "abandonFollowUpPrompt": "최근에 문의하신 내용({topic})은 해결되셨나요?",
+       "abandonNeedHelp": "아직 도움이 필요해요",
+       "abandonResolveFailed": "응답을 저장하지 못했습니다. 다시 시도하세요.",
+       "abandonTopicFallback": "문의하신 내용",
+       "followUpAllSet": "아니요, 해결됐어요",
+       "followUpNeedHelp": "네, 아직 도움이 필요해요",
+       "followUpPrompt": "더 도와드릴 일이 있을까요?"
       }
      },
      "launchpad": {
@@ -14045,6 +14093,35 @@
        "greetingAnon": "안녕하세요, 환영합니다!",
        "greetingNamed": "안녕하세요 {firstName}님, 환영합니다!",
        "intro": "저는 온보딩 어시스턴트입니다. 회원님과 함께 가장 중요한 것부터 설정해, 회원님의 비즈니스 방식에 맞게 계정을 준비하겠습니다. 먼저 간단한 질문 몇 가지로 시작하며, 1분이면 충분합니다."
+      },
+      "gapFill": {
+       "leadIn": "계속하기 전에, 비즈니스에 맞는 추천을 드리기 위해 한 가지만 더 알려 주세요."
+      },
+      "hubspot": {
+       "answerImport": "HubSpot에서 가져오기",
+       "answerManual": "연락처 직접 추가",
+       "answerSkip": "일단 건너뜀",
+       "contactImported": "HubSpot에서 가져옴",
+       "creditNote": "+$15 지갑 크레딧",
+       "headerTitle": "연락처 가져오기",
+       "importPrompt": "HubSpot에서 내 연락처를 가져와 줘",
+       "importStarted": "HubSpot 가져오기가 백그라운드에서 진행 중입니다. 시간이 다소 걸릴 수 있으며, 가져오는 대로 연락처가 표시됩니다.",
+       "keeps": "태그, 담당자, 커스텀 필드 유지",
+       "leadIn": "**첫 번째 성과(1/3) — 첫 연락처.** 연락처는 플랫폼 모든 기능의 중심입니다. 리드, 잠재 고객, 고객이 모두 여기에 모이고, 캘린더·파이프라인·자동화도 모두 연락처와 연결됩니다. HubSpot을 선택하셨으니 기존 연락처와 CRM 데이터를 가져오거나, 여기에서 연락처를 추가해 시작하세요.",
+       "manualDescription": "이름과 이메일 또는 전화번호를 입력하시면 바로 만들어 드릴게요.",
+       "manualTitle": "연락처 직접 추가",
+       "momentumAnon": "계정 설정이 끝났고 **시작 크레딧 {credit}**도 지급되었습니다. 각각 1분 정도면 끝나는 세 가지 빠른 성과로 바로 속도를 내 보세요.",
+       "momentumNamed": "{firstName}님, 계정 설정이 끝났고 **시작 크레딧 {credit}**도 지급되었습니다. 각각 1분 정도면 끝나는 세 가지 빠른 성과로 바로 속도를 내 보세요.",
+       "pillDescription": "연락처, 거래, 메모를 그대로 옮겨 오세요.",
+       "pillTitle": "HubSpot에서 가져오기",
+       "primary": "연락처 가져오기",
+       "question": "연락처를 어떻게 추가하시겠어요?",
+       "saveFailed": "선택 내용을 저장하지 못했습니다. 다시 시도하시겠습니까?",
+       "secondary": "직접 추가",
+       "skip": "나중에 하기",
+       "subtitle": "연락처와 CRM 데이터를 옮겨 오세요.",
+       "title": "HubSpot에서 가져오기",
+       "video": "사용 방법 보기(2분)"
       }
      },
      "onboarding": {
@@ -14511,7 +14588,8 @@
        "crmUsers": "사용자",
        "crmVoiceAi": "음성 AI",
        "crmWorkflows": "워크플로우",
-       "webResearch": "웹 리서치"
+       "webResearch": "웹 리서치",
+       "notesAi": "미팅 AI"
       },
       "editor": {
        "agencyOnlyNote": "이 중 스킬 {count}개는 에이전시에서만 실행되므로 여기서 변경할 수 없습니다.",
@@ -16163,6 +16241,10 @@
       "workflowNodes": "워크플로우 노드",
       "conditionAnd": "그리고",
       "conditionOr": "또는"
+     },
+     "studio": {
+      "failed": "AI 스튜디오에서 답변을 처리하지 못했습니다. 다시 시도하세요.",
+      "unavailable": "지금은 AI 스튜디오를 사용할 수 없습니다. 잠시 후 다시 시도하세요."
      }
     },
     "feedback": {
@@ -23957,7 +24039,8 @@
     "showHighlights": "하이라이트 표시",
     "summarizeReport": "리포트 요약하기",
     "widgetDateSettingsReadonlyHint": "하나 이상의 위젯이 다른 날짜 범위를 사용하므로 선택됨",
-    "sendingReport": "보내는 중…"
+    "sendingReport": "보내는 중…",
+    "saveIntegrityError": "레이아웃이 최신 상태가 아니어서 리포트를 저장하지 못했습니다. 페이지를 새로고침한 뒤 다시 시도하세요."
    },
    "appointmentReporting": {
     "title": "예약 리포팅",
@@ -26414,7 +26497,12 @@
     "searchInFolder": "{0}에서 검색",
     "unsplash": "Unsplash",
     "url": "URL",
-    "tagsCount": "{0}/{1}"
+    "tagsCount": "{0}/{1}",
+    "active": "활성",
+    "change": "변경",
+    "newPost": "새 게시물",
+    "remove": "제거",
+    "show": "표시"
    },
    "app": {
     "testBuild": "테스트 빌드"
@@ -26474,7 +26562,8 @@
      "searchInputAria": "전체 미디어 라이브러리를 검색하거나 스톡 이미지 탐색",
      "sortOptionsAria": "정렬 옵션",
      "gridViewAria": "그리드 보기",
-     "listViewAria": "목록 보기"
+     "listViewAria": "목록 보기",
+     "mediaSourceAria": "미디어 출처"
     },
     "noFile": {
      "alt": "파일 아이콘 없음"
@@ -26679,6 +26768,27 @@
      "title": "미리보기를 제공하지 않습니다",
      "subtitle": "이 파일을 다운로드하여 확인하세요."
     }
+   },
+   "createPost": {
+    "createLabel": "게시물 만들기",
+    "descriptionHelp": "독자가 게시물 내용을 미리 알 수 있도록 짧은 설명을 입력하세요. 100~250자가 가장 효과적입니다.",
+    "descriptionLabel": "게시물 설명",
+    "descriptionValidation": "설명을 입력하세요",
+    "gDriveFolderBannerDesc": "여기서 파일을 수정하면 이 파일이 사용되는 모든 곳에 자동으로 반영됩니다. 파일을 삭제하면 해당 위치에서 파일을 불러오지 못할 수 있습니다.",
+    "gDriveFolderBannerTitle": "이 폴더의 파일은 여러 곳에서 사용됩니다",
+    "image": "블로그 게시물 이미지",
+    "imageDescription": "권장 크기: 600px * 400px",
+    "importAndInsert": "가져와서 삽입",
+    "insertMedia": "미디어 삽입",
+    "mediaStorage": "미디어 저장소",
+    "nameLabel": "블로그 게시물 제목",
+    "nameValidation": "제목을 입력하세요",
+    "notificationErrorTitle": "블로그 게시물을 만들지 못했습니다",
+    "notificationTitle": "블로그 게시물을 만들었습니다",
+    "preview": "미리보기",
+    "slug": "블로그 게시물 URL 슬러그",
+    "title": "새 블로그 게시물 만들기",
+    "titleHelp": "제목, 설명, 이미지는 SEO 메타 태그에 사용됩니다"
    }
   },
   "qrCodeListApp": {
@@ -30317,6 +30427,15 @@
       "error": {
        "title": "오류",
        "couldNotLoadVersions": "에이전트 버전을 불러올 수 없습니다."
+      },
+      "retiredModelsMigrated": {
+       "banner": "이 에이전트에서 지원이 종료된 AI 모델이 현재 대체 모델로 업데이트되었습니다.",
+       "change": "{from} 지원이 종료되어 {to}(으)로 변경되었습니다.",
+       "dismiss": "닫기",
+       "hideDetails": "세부 정보 숨기기",
+       "intro": "이 에이전트는 지원이 종료된 모델을 사용하고 있었습니다. 현재 모델로 업데이트되었습니다.",
+       "title": "AI 모델 업데이트됨",
+       "viewDetails": "세부 정보 보기"
       }
      },
      "errors": {
@@ -32970,7 +33089,8 @@
      "agentGettingCreated": "에이전트를 생성하는 중입니다",
      "upgraded": "업그레이드됨",
      "legacy": "레거시",
-     "whatsAppTooltip": "이 에이전트가 전화를 받는 WhatsApp 번호"
+     "whatsAppTooltip": "이 에이전트가 전화를 받는 WhatsApp 번호",
+     "whatsApp": "왓츠앱"
     },
     "tabs": {
      "dashboard": "대시보드 & 로그",
@@ -33859,7 +33979,11 @@
        "readOnly": "이 프롬프트는 읽기 전용입니다"
       },
       "personalityRemoved": {
-       "title": "이제 성격 설정이 자동으로 처리됩니다!"
+       "title": "이제 성격 설정이 자동으로 처리됩니다!",
+       "description": "이 내용을 지우면 통화당 약 950토큰을 절약할 수 있으니 지운 뒤 에이전트를 테스트해 보세요. 성격을 바꾸려면 메인 에이전트 프롬프트를 사용하세요."
+      },
+      "state": {
+       "custom": "사용자 지정"
       }
      }
     },
@@ -34168,6 +34292,13 @@
       "confirm": "확인",
       "cancel": "취소"
      }
+    },
+    "serviceSelection": {
+     "calendarsModeDesc": "하나 이상의 캘린더에서 예약 가능한 시간을 제공합니다.",
+     "editInBuilderUnavailable": "이 액션은 서비스를 예약합니다. 수정하려면 관리자에게 에이전트 빌더를 켜 달라고 요청하거나, 여기에서 액션을 삭제하세요.",
+     "selectServiceError": "서비스를 하나 이상 선택하세요",
+     "selectServices": "서비스 선택",
+     "servicesMode": "서비스"
     }
    },
    "callTransfer": {
@@ -34479,7 +34610,8 @@
     "sort": {
      "label": "정렬 기준",
      "all": "전체",
-     "mostLiked": "좋아요 많은 순"
+     "mostLiked": "좋아요 많은 순",
+     "natural": "자연스러운 음성"
     },
     "providerBanner": {
      "requiresPrecisePrompts": "{provider} 은(는) 정확한 발음을 위해 정밀한 프롬프트가 필요합니다."
@@ -34490,7 +34622,8 @@
     "importLimitTitle": "음성 한도에 도달했습니다",
     "importLimitReached": "이 계정의 커스텀 음성 한도 {limit}개에 도달했습니다. 새 음성을 추가하기 전에 기존 음성을 삭제해 주세요.",
     "badges": {
-     "recommended": "추천"
+     "recommended": "추천",
+     "suggested": "추천"
     },
     "tags": {
      "highQuality": "고품질"
@@ -34569,12 +34702,14 @@
      "elevenMultilingualV2": "다국어, 느림, 고품질",
      "elevenTurboV2": "영어 전용, 빠름, 고품질",
      "elevenV3": "다국어, 느림, 최고 품질",
-     "tts1": "빠름, 표준 품질"
+     "tts1": "빠름, 표준 품질",
+     "gpt4oMiniTts": "빠름, 고품질"
     },
     "s2sVoiceDescriptions": {
      "cinder": "남성 · 남미 영어",
      "meridian": "남성 · 북미 영어",
-     "tempo": "남성 · 브라질 포르투갈어"
+     "tempo": "남성 · 브라질 포르투갈어",
+     "delta": "여성 · 미국 남부 영어"
     }
    },
    "importVoiceModal": {
@@ -34700,7 +34835,9 @@
     "show": "표시",
     "accessibility": {
      "generateExample": "AI로 예시 생성",
-     "removeResponseVariable": "응답 변수 제거"
+     "removeResponseVariable": "응답 변수 제거",
+     "removeExample": "예시 제거",
+     "removeQueryParameter": "쿼리 파라미터 제거"
     }
    },
    "loading": {
@@ -34721,7 +34858,9 @@
      "outbound": "발신",
      "testAsContact": "연락처로 테스트",
      "optional": "(선택)",
-     "selectContactPlaceholder": "연락처 선택"
+     "selectContactPlaceholder": "연락처 선택",
+     "chatWidget": "채팅 위젯 - 스테이징 전용",
+     "chatWidgetNoWidget": "이 에이전트에 연결된 채팅 위젯이 없습니다. 배포에서 위젯을 연결한 뒤 다시 시도하세요."
     },
     "actions": {
      "callMe": "전화 요청",
@@ -34771,7 +34910,9 @@
     },
     "transcript": {
      "title": "실시간 기록",
-     "thought": "{duration}초 동안 생각함"
+     "thought": "{duration}초 동안 생각함",
+     "formulated": "{duration}초 만에 응답 생성",
+     "formulating": "응답 생성 중…"
     }
    },
    "upgradeModal": {
@@ -34967,6 +35108,9 @@
     "delete": {
      "title": "커스텀 작업 삭제",
      "description": "이 커스텀 작업을 정말 삭제하시겠습니까?\n이 작업은 되돌릴 수 없습니다."
+    },
+    "capBanner": {
+     "cta": "다음 액션에서 사용해 보세요!"
     }
    },
    "mcp": {
@@ -35525,7 +35669,8 @@
      "activeBadge": "유료",
      "activeHelper": "(무료 체험을 모두 사용했습니다. 이제 통화 요금이 청구됩니다.)",
      "freeTrialReachedHelper": "(오늘 무료 체험 한도에 도달했습니다)"
-    }
+    },
+    "downloadRecording": "녹음 파일 다운로드"
    },
    "errors": {
     "common": {
@@ -36260,7 +36405,8 @@
    "flowBuilder": {
     "backToAgents": "에이전트로 돌아가기",
     "loading": "플로 빌더 설정 중...",
-    "retry": "다시 시도"
+    "retry": "다시 시도",
+    "handoffMissingIds": "링크에 에이전트 또는 버전 ID가 없어 플로우 빌더를 열지 못했습니다."
    },
    "welcomeLanding": {
     "hero": {
@@ -36381,7 +36527,8 @@
       "typeHint": "변수가 담는 내용을 설명합니다. 값은 여전히 텍스트로 전달됩니다."
      },
      "s2sDefaults": {
-      "badge": "s2s 기본값"
+      "badge": "s2s 기본값",
+      "callDirection": "통화 방향"
      }
     },
     "deploy": {
@@ -36444,8 +36591,14 @@
       },
       "voiceAiOff": "이 번호에서 음성 AI가 꺼져 있습니다",
       "days": {
-       "WEDNESDAY": "수"
-      }
+       "WEDNESDAY": "수",
+       "TUESDAY": "화"
+      },
+      "accountChanged": "왓츠앱 계정이 변경되었습니다 — 왓츠앱 설정에서 다시 연결하세요",
+      "loadError": "왓츠앱 번호를 불러오지 못했습니다",
+      "retry": "다시 시도",
+      "title": "왓츠앱",
+      "unknownNumber": "알 수 없는 번호"
      }
     },
     "agentId": "에이전트 ID",
@@ -36459,7 +36612,9 @@
      "beta": "베타",
      "realtime": "실시간",
      "retires": "{date} 에 만료",
-     "retiresMovesTo": "{date} 지원 종료 → {model}(으)로 전환"
+     "retiresMovesTo": "{date} 지원 종료 → {model}(으)로 전환",
+     "new": "신규",
+     "retiresReplacementBy": "{date} 지원 종료 → 대체 모델은 {announceDate}까지 발표 예정"
     },
     "modelUpgrade": {
      "available": "{model} 을(를) 사용할 수 있습니다",
@@ -36470,11 +36625,14 @@
      "dismiss": "닫기",
      "whatsNew": {
       "geminiLive38": {
-       "note": "Gemini 3.1 Flash Live Preview와 분당 요금이 같습니다. 이 모델에서는 사고 모드를 설정할 수 없습니다."
+       "note": "Gemini 3.1 Flash Live Preview와 분당 요금이 같습니다. 이 모델에서는 사고 모드를 설정할 수 없습니다.",
+       "bullet1": "정식 출시 — 더 이상 프리뷰 모델이 아닙니다",
+       "bullet3": "지시를 더 정확히 따르고 도구를 더 안정적으로 사용합니다 — 예약, 전환, SMS"
       },
       "gptRealtime21": {
        "bullet2": "무음과 배경 소음을 더 잘 처리하며, 말 끊김(인터럽션) 대응이 개선되었습니다",
-       "summary": "발신자의 말을 더 정확하게 알아듣고 소음, 무음, 말 끊김을 더 잘 처리합니다."
+       "summary": "발신자의 말을 더 정확하게 알아듣고 소음, 무음, 말 끊김을 더 잘 처리합니다.",
+       "bullet1": "문자와 숫자를 더 정확하게 인식합니다 — 이름, 전화번호, 확인 코드"
       }
      }
     },
@@ -36533,9 +36691,12 @@
       "bemHelper": "도구를 실행하고 필요할 때 추론합니다. 음성 모델은 단계별로 작성된 복잡한 흐름까지 대부분의 지침을 스스로 처리하므로, 이 항목은 실제 추론이 필요한 작업에만 사용하세요: 수학·가격 계산, 여러 조건을 함께 따지는 결정, 실시간으로 따라가기에는 너무 복잡한 로직 등입니다. 비워 두어도 전혀 문제없습니다.",
       "chips": {
        "styles": {
-        "warm": "따뜻하고 친근함"
+        "warm": "따뜻하고 친근함",
+        "brief": "간결형",
+        "conversational": "대화형"
        },
-       "tone": "어조"
+       "tone": "어조",
+       "role": "역할"
       },
       "femTitle": "음성 모델 지침",
       "validate": {
@@ -36544,7 +36705,8 @@
         "cleaned": "노이즈 정리됨",
         "movedToReasoning": "추론으로 이동됨",
         "movedToSpeech": "음성으로 이동됨",
-        "restructured": "단계별로 재구성됨"
+        "restructured": "단계별로 재구성됨",
+        "removed": "제거됨(플랫폼에서 관리)"
        },
        "introBeforeTime": "긴 프롬프트는 약 1–2분 소요",
        "introStep4": "적용을 누르면 결과가 편집기에 반영됩니다 — 저장을 누르기 전까지는 아무것도 저장되지 않습니다.",
@@ -36553,11 +36715,22 @@
        "loadingStage4": "거의 완료되었습니다 — 긴 프롬프트는 몇 분 정도 걸릴 수 있습니다…",
        "regenerate": "재생성",
        "titleFor": "{model}용 프롬프트 검증",
-       "viewDiff": "변경 사항 보기"
-      }
+       "viewDiff": "변경 사항 보기",
+       "applyHint": "편집기에 적용됩니다 — 저장을 누르기 전에는 아무것도 저장되지 않습니다. 검증은 마지막으로 저장한 프롬프트를 기준으로 합니다.",
+       "bemEmpty": "백엔드 추론이 필요한 내용이 없습니다 — 음성 모델이 모든 지시를 충분히 처리할 수 있습니다.",
+       "failed": "검증에 실패했습니다 — 다시 시도하세요.",
+       "introStep3": "제안 내용을 좌우 비교 화면으로 검토하고, 적용하기 전에 양쪽 창을 모두 수정할 수 있습니다.",
+       "loadingStage2": "음성 지시와 추론 지시를 분리하는 중…",
+       "promptTitle": "개선된 프롬프트",
+       "retry": "다시 시도",
+       "warningsTitle": "경고 및 제거된 내용"
+      },
+      "bemBadge": "도구를 활용해 추론",
+      "femHelper": "듣고 말하고 끼어들기에 대응하며, 역할·말투·서비스·FAQ·정책은 물론 단계별 지시로 작성한 복잡한 흐름까지 거의 모든 것을 스스로 처리합니다. 보통 프롬프트 전체를 여기에 넣으면 됩니다. 계산이나 가격 산정처럼 실제 추론이 필요한 작업만 추론 모델에 맡기세요."
      },
      "s2sTokens": {
-      "unitPrice": "단가"
+      "unitPrice": "단가",
+      "model": "모델"
      }
     },
     "welcomeMessage": {
@@ -36621,7 +36794,8 @@
      "systemPrompts": "시스템 프롬프트",
      "systemPromptsDesc": "에이전트의 기본 동작 프롬프트 세부 조정",
      "outboundSettings": "아웃바운드 설정",
-     "outboundSettingsDesc": "아웃바운드 통화의 AI 고지 및 목적 설정"
+     "outboundSettingsDesc": "아웃바운드 통화의 AI 고지 및 목적 설정",
+     "recording": "녹음"
     },
     "voicemailIvr": {
      "title": "음성 메시지 및 IVR 감지",
@@ -36668,7 +36842,10 @@
      "endCall": {
       "modal": {
        "description": "통화를 종료하기 직전에 에이전트가 할 말을 설정하세요",
-       "resetButton": "재설정"
+       "resetButton": "재설정",
+       "disclaimer": "이 시스템 프롬프트는 철저한 테스트를 거쳤습니다. 수정 내용은 되돌릴 수 없으며, 이후 관리 책임은 사용자에게 있습니다.",
+       "editAriaLabel": "통화 종료 프롬프트 수정",
+       "title": "통화 종료 프롬프트 및 스팸 감지"
       },
       "spamDetection": {
        "activeBadge": "활성",
@@ -36676,13 +36853,19 @@
         "blockThresholdLabel": "차단 임계값",
         "emailPlaceholder": "이메일 추가...",
         "notifyAdmin": "관리자(기본)",
-        "notifyCustomEmail": "사용자 정의 이메일"
+        "notifyCustomEmail": "사용자 정의 이메일",
+        "description": "완료된 통화를 분석해 스팸 발신자를 자동으로 표시합니다.",
+        "notifyDescription": "번호가 차단되면 이메일을 보냅니다.",
+        "notifyLabel": "차단 시 알림"
        },
        "duringCall": {
         "info": "에이전트 프롬프트에 스팸 감지 지침을 추가해, 스팸이나 텔레마케팅 행태를 보이는 통화를 에이전트가 정중하게 종료하도록 합니다."
        },
-       "editAriaLabel": "스팸 감지 프롬프트 편집"
-      }
+       "editAriaLabel": "스팸 감지 프롬프트 편집",
+       "defaultPrompt": "발신자가 상품을 판매하려 하거나, 사업주를 찾거나, 텔레마케터처럼 행동하면 정중하게 '관심 없습니다. 감사합니다'라고 말한 뒤 즉시 통화를 종료하세요."
+      },
+      "defaultPrompt": "통화를 종료하기 전에 항상 발신자에게 더 도움이 필요한지 묻고 답변을 기다리세요. 확인하기 전에는 전화를 끊지 마세요.",
+      "type": "통화 종료"
      }
     },
     "testConsole": {
@@ -36692,7 +36875,8 @@
      "startTest": "테스트",
      "testYourAgent": "에이전트 테스트하기",
      "evaluation": "평가",
-     "saveFirst": "테스트하려면 먼저 에이전트를 저장하세요"
+     "saveFirst": "테스트하려면 먼저 에이전트를 저장하세요",
+     "tryItLive": "실시간으로 체험하기"
     },
     "speechSettings": {
      "voiceSpeed": "음성 속도",
@@ -36825,10 +37009,16 @@
      "editAria": "{name} 편집",
      "health": {
       "appNotInstalled": "이 서브 계정에서 {name}이(가) 제거되었습니다. 다시 설치하거나 에이전트에서 제거하세요.",
-      "appRemoved": "앱 제거됨"
+      "appRemoved": "앱 제거됨",
+      "connected": "연결됨",
+      "invalidAccount": "이 계정의 접근 권한이 만료되었거나 취소되었습니다. 다시 연결할 때까지 통화에서 이 서버를 건너뜁니다.",
+      "reconnect": "다시 연결",
+      "unreachable": "서버에 연결할 수 없음"
      },
      "loadFailed": "MCP 서버를 불러오지 못했습니다. 다시 시도하세요.",
-     "whenToUsePlaceholder": "예: 발신자의 프로젝트 문서를 조회할 때 사용"
+     "whenToUsePlaceholder": "예: 발신자의 프로젝트 문서를 조회할 때 사용",
+     "account": "연결된 계정",
+     "deleteTitle": "MCP 서버 제거"
     },
     "versioning": {
      "actions": {
@@ -36839,16 +37029,23 @@
       "unknown": "알 수 없는 사용자"
      },
      "badges": {
-      "live": "라이브"
+      "live": "라이브",
+      "draft": "초안"
      },
      "changeGroups": {
       "greeting": "인사말",
       "postCall": "통화 후",
-      "tools": "도구"
+      "tools": "도구",
+      "mcpServers": "MCP 서버",
+      "other": "기타",
+      "voiceAndCallSettings": "음성 및 통화 설정"
      },
      "compare": {
       "actionTypes": {
-       "WORKFLOW_TRIGGER": "워크플로우"
+       "WORKFLOW_TRIGGER": "워크플로우",
+       "AGENT_TRANSFER": "에이전트 전환",
+       "CALL_TRANSFER": "통화 전환",
+       "IN_CALL_DATA_EXTRACTION": "연락처 필드"
       },
       "fields": {
        "billing": "청구/결제",
@@ -36856,7 +37053,11 @@
        "endCallPrompt": "통화 종료 프롬프트",
        "playDisclaimerOnEveryCall": "모든 통화에서 고지 재생",
        "spamDuringCallPrompt": "스팸 감지 프롬프트",
-       "whoSpeaksFirst": "먼저 말하는 쪽"
+       "whoSpeaksFirst": "먼저 말하는 쪽",
+       "endCall": "통화 종료",
+       "ivrDetection": "IVR 감지",
+       "knowledgeBasePrompt": "지식 베이스 사용 시점",
+       "recording": "녹음"
       },
       "params": {
        "authentication": "인증",
@@ -36866,13 +37067,26 @@
        "saveAsAdditional": "추가 값으로 저장",
        "timeout": "시간 초과",
        "transferToValue": "전환 대상",
-       "workflowId": "워크플로우"
+       "workflowId": "워크플로우",
+       "bodyFields": "본문 필드",
+       "examples": "예시",
+       "messageBody": "메시지",
+       "parameters": "파라미터",
+       "queryParams": "쿼리 파라미터"
       },
       "unknownRef": "알 수 없음(삭제됨)",
-      "off": "끔"
+      "off": "끔",
+      "billing": {
+       "perMinute": "분당 사용량"
+      },
+      "values": {
+       "staticSentence": "고정 문장"
+      }
      },
      "detail": {
-      "notSet": "설정되지 않음"
+      "notSet": "설정되지 않음",
+      "compareVersion": "버전",
+      "noChanges": "{left} 버전과 {right} 버전 사이에 차이가 없습니다."
      },
      "discardEditsConfirm": {
       "description": "저장하지 않은 변경 사항이 있습니다. 전환하면 변경 사항이 삭제됩니다."
@@ -36883,14 +37097,21 @@
      "errors": {
       "draftGone": "초안이 더 이상 존재하지 않습니다",
       "publishFailed": "게시하지 못했습니다",
-      "versionGone": "이 버전은 더 이상 사용할 수 없습니다"
+      "versionGone": "이 버전은 더 이상 사용할 수 없습니다",
+      "publishIncomplete": "초안 게시가 완료되지 않았습니다",
+      "retryLoad": "다시 시도"
      },
      "history": {
       "draftLabel": "v{version} 기반 초안",
       "draftMenuAria": "초안 옵션 더 보기",
       "draftTitlePlaceholder": "초안 이름을 입력하세요. 예: 새 가격 안내 스크립트",
       "title": "버전 기록",
-      "today": "오늘"
+      "today": "오늘",
+      "limitReached": "버전 한도에 도달했습니다. 초안을 게시하거나 이전 버전을 라이브로 전환하려면 오래된 버전을 삭제하세요.",
+      "madeLiveBy": "{name} 님이 라이브로 전환 · {when}",
+      "sections": {
+       "draft": "초안"
+      }
      },
      "liveChip": "v{version} · 라이브",
      "liveReadOnlyNotice": {
@@ -36899,34 +37120,75 @@
      },
      "moreSaveOptions": "저장 옵션 더 보기",
      "publishDraftConfirm": {
-      "description": "통화에 즉시 v{version}이(가) 사용됩니다. 게시가 완료되면 초안은 삭제됩니다."
+      "description": "통화에 즉시 v{version}이(가) 사용됩니다. 게시가 완료되면 초안은 삭제됩니다.",
+      "title": "초안을 v{version} 버전으로 게시하시겠습니까?"
      },
      "publishing": "게시 중...",
      "replaceDraftConfirm": {
-      "title": "기존 초안을 대체할까요?"
+      "title": "기존 초안을 대체할까요?",
+      "confirm": "초안 교체"
      },
      "review": {
       "compareWithLive": "라이브 버전과 비교",
       "impacts": {
        "plugins": "마켓플레이스 앱은 저장된 상태로 유지되지만 실행되지 않습니다. Realtime 모델에서만 실행되기 때문입니다.",
-       "voice": "음성이 {type} 음성으로 교체됩니다."
+       "voice": "음성이 {type} 음성으로 교체됩니다.",
+       "voiceSettings": "음성 속도, 볼륨, 온도 설정이 더 이상 적용되지 않습니다."
       },
       "notes": {
        "inFlight": "이미 진행 중인 통화는 계속되지만, 새 모델의 요금으로 청구될 수 있습니다."
+      },
+      "billingBasis": {
+       "speechToSpeech": "분당 사용량"
+      },
+      "seeWhatChanges": "변경 내용 자세히 보기",
+      "types": {
+       "speechToSpeech": "실시간",
+       "standard": "표준"
       }
      },
      "saveAsDraft": "초안으로 저장",
      "testCall": {
-      "runsLive": "테스트 통화는 v{version} 대신 라이브 버전(v{live})으로 실행됩니다. v{version}을(를) 테스트하려면 이 버전 기반 초안을 만드세요."
+      "runsLive": "테스트 통화는 v{version} 대신 라이브 버전(v{live})으로 실행됩니다. v{version}을(를) 테스트하려면 이 버전 기반 초안을 만드세요.",
+      "replayPending": "버전 업데이트가 완료되지 않았습니다. 테스트 통화는 연결되지만 다시 라이브로 전환할 때까지 일부만 업데이트된 설정으로 실행될 수 있습니다.",
+      "runsLiveOlder": "테스트 통화는 최신 버전(v{head})이 아닌 v{live}(라이브) 버전으로 실행됩니다."
      },
      "toasts": {
       "draftPublished": "v{version}을(를) 게시했습니다. 이제 모든 통화에 이 버전이 사용됩니다.",
       "madeLive": "v{version}이(가) 라이브 상태입니다. 이제 모든 통화에 이 버전이 사용됩니다.",
-      "savedAsDraft": "초안으로 저장했습니다. 라이브로 전환하려면 초안을 게시하세요."
+      "savedAsDraft": "초안으로 저장했습니다. 라이브로 전환하려면 초안을 게시하세요.",
+      "deleted": "v{version} 삭제됨",
+      "draftSaved": "초안을 저장했습니다. 실제 통화는 계속 라이브 버전으로 실행됩니다.",
+      "savedAsDraftWithDeploy": "배포 설정은 라이브에 저장됨 · 빌드 변경 사항은 초안으로 저장됨"
      },
      "tooltips": {
-      "draftUnchanged": "게시할 변경 사항이 없습니다. 이 초안은 라이브 버전과 같습니다."
-     }
+      "draftUnchanged": "게시할 변경 사항이 없습니다. 이 초안은 라이브 버전과 같습니다.",
+      "versionLimit": "버전 한도에 도달했습니다({max}/{max}). 이 초안을 게시하려면 기록에서 오래된 버전을 삭제하세요."
+     },
+     "createDraftFrom": "v{version}에서 초안 만들기",
+     "deleteConfirm": {
+      "title": "v{version} 버전을 삭제하시겠습니까?"
+     },
+     "deployLiveNote": {
+      "title": "라이브 에이전트에서 관리됨"
+     },
+     "discardDraftConfirm": {
+      "title": "초안을 삭제하시겠습니까?"
+     },
+     "modelUnavailable": "{model} 모델을 사용할 수 없습니다. 대체 모델로 초안을 만들어 검토한 뒤 새 버전을 게시하세요.",
+     "publishDraft": "초안 게시",
+     "readOnlyNotice": {
+      "content": "라이브에서는 v{live} 버전이 실행 중입니다. v{version} 버전을 수정하려면 초안을 만들거나, 이 버전을 라이브로 전환하세요.",
+      "title": "v{version} 보기 · 읽기 전용"
+     },
+     "replayPendingNotice": {
+      "title": "버전 업데이트가 완료되지 않았습니다"
+     },
+     "saveDraft": "초안 저장"
+    },
+    "recordingSettings": {
+     "trial": "테스트 통화 녹음 - 스테이징 전용",
+     "web": "웹 통화 녹음"
     }
    },
    "agentClone": {
@@ -36934,10 +37196,13 @@
      "includeAssetsHintOn": "연결된 자산이 기존 자산을 덮어씁니다.",
      "placeholder": "계속하려면 confirm 을 입력하세요",
      "subAccounts": "서브 계정 ({count})",
-     "warningAgentOnly": "이 작업은 되돌릴 수 없습니다. 이 에이전트가 서브 계정에 있는 이전 사본을 덮어씁니다."
+     "warningAgentOnly": "이 작업은 되돌릴 수 없습니다. 이 에이전트가 서브 계정에 있는 이전 사본을 덮어씁니다.",
+     "includeAssets": "연결된 자산 포함({count}개)"
     },
     "errors": {
-     "sourceIsTarget": "같은 서브 계정으로는 복제할 수 없습니다"
+     "sourceIsTarget": "같은 서브 계정으로는 복제할 수 없습니다",
+     "enqueueFailed": "복제를 예약하지 못했습니다. 다시 시도하세요",
+     "noEligibleTargets": "선택한 서브 계정 중 이 에이전트를 받을 수 있는 계정이 없습니다"
     },
     "history": {
      "autoRefreshing": "자동 새로고침 중",
@@ -36955,13 +37220,21 @@
      "status": {
       "completed": "완료",
       "processing": "처리 중"
-     }
+     },
+     "agentDeleted": "삭제됨",
+     "columnStatus": "상태",
+     "emptyTitle": "아직 복제 기록이 없습니다",
+     "loadFailedTitle": "기록을 불러오지 못했습니다",
+     "showAllAgents": "이 서브 계정의 복제 기록 모두 보기",
+     "takingLonger": "평소보다 오래 걸리는 중"
     },
     "modal": {
      "dependency": {
       "calendarsOne": "캘린더 1개",
       "knowledgeBases": "지식 베이스 {count}개",
-      "voiceAgentsOne": "음성 에이전트 1개"
+      "voiceAgentsOne": "음성 에이전트 1개",
+      "customValues": "커스텀 값 {count}개",
+      "workflows": "워크플로우 {count}개"
      },
      "emptyDescription": "이 에이전시에는 이 에이전트를 복제할 수 있는 다른 서브 계정이 없습니다.",
      "hideAssets": "자산 숨기기",
@@ -36972,9 +37245,18 @@
      "proceed": "계속",
      "rules": {
       "noNumberTitle": "채널 설정 필요",
-      "replacesText": "서브 계정에서 변경한 내용을 덮어씁니다."
+      "replacesText": "서브 계정에서 변경한 내용을 덮어씁니다.",
+      "replacesTitle": "기존 사본 대체",
+      "transfersText": "다른 에이전트로의 전환 설정은 복사되지 않습니다. 각 서브 계정에서 다시 설정하세요.",
+      "transfersTitle": "에이전트 전환은 복사되지 않음"
      },
-     "searchTooShort": "검색하려면 {min}자 이상 입력하세요"
+     "searchTooShort": "검색하려면 {min}자 이상 입력하세요",
+     "columnSubAccount": "전체 서브 계정",
+     "details": "상세 정보",
+     "linkedAssetsOne": "연결된 자산 1개",
+     "loadFailedDescription": "목록을 불러오는 중 문제가 발생했습니다.",
+     "loadNetworkDescription": "서버에 연결할 수 없습니다. 인터넷 연결을 확인한 뒤 다시 시도하세요.",
+     "tabHistory": "기록"
     },
     "notifications": {
      "failed": "복제를 시작하지 못했습니다",
@@ -40115,7 +40397,13 @@
     "aiStudioWidgetDescription": "이 위젯은 AI 스튜디오에서 생성되었으며, 디자인은 생성된 사이트 안에 있습니다. AI 스튜디오를 열어 편집하세요.",
     "aiStudioWidgetTitle": "AI 스튜디오에서 관리됨",
     "chatWidgetActionsAriaLabel": "채팅 위젯 작업",
-    "openAiStudio": "AI 스튜디오 열기"
+    "openAiStudio": "AI 스튜디오 열기",
+    "actions": "작업",
+    "next": "다음",
+    "noSearchResultsDescription": "다른 이름으로 검색하거나 검색어를 지워 모든 채팅 위젯을 확인하세요.",
+    "noSearchResultsTitle": "채팅 위젯을 찾을 수 없습니다",
+    "previous": "이전",
+    "searchPlaceholder": "채팅 위젯 검색"
    },
    "createNewChatTypeModal": {
     "modalHeader": "채팅 유형 선택",
@@ -48891,6 +49179,10 @@
      },
      "facebookShops": {
       "description": "스토어 상품과 재고를 Meta Shops와 동기화해 Facebook과 Instagram에서 판매하세요."
+     },
+     "openai": {
+      "description": "OpenAI 광고 계정을 연결해 ChatGPT 광고를 만들고 관리하세요.",
+      "name": "OpenAI 광고"
      }
     },
     "instagramDirect": {
@@ -56994,7 +57286,8 @@
      "previewToMe": "나에게",
      "previewTime": "오전 9:41",
      "sendTime": "오전 9:00",
-     "previewDriverBadge": "·"
+     "previewDriverBadge": "·",
+     "duplicate": "복제"
     },
     "createTopic": {
      "back": "뒤로",
@@ -57231,7 +57524,15 @@
      "activityHeatmap": "활동 히트맵",
      "allPlatforms": "전체 플랫폼",
      "matchAny": "키워드 중 하나 이상",
-     "showLess": "접기"
+     "showLess": "접기",
+     "expandFailed": "더 넓은 기간의 데이터를 수집하지 못했습니다. 기존 데이터는 그대로 볼 수 있습니다.",
+     "postTopShown": "회 상호작용(표시된 게시물 중 반응이 가장 많은 게시물)",
+     "sectionHeading": {
+      "engagement": "사람들의 반응 방식:",
+      "platforms": "사람들이 이야기하는 곳:"
+     },
+     "stopTitle": "이 주제의 리스닝을 중지하시겠습니까?",
+     "summariesFailed": "섹션별 해석을 새로고침하지 못했습니다. 차트는 그대로 볼 수 있습니다."
     },
     "error": {
      "generic": "문제가 발생했습니다. 다시 시도해 주세요.",
@@ -57247,7 +57548,8 @@
      "topicsBody": "현재 플랜에서 저장 가능한 토픽 {max}개를 모두 저장했습니다. 더 추가하려면 업그레이드하거나 더 이상 필요하지 않은 토픽을 삭제하세요.",
      "topicsTitle": "토픽 한도 도달",
      "usageCount": "{max}개 중 {used}개",
-     "usageLabel": "플랜 사용량"
+     "usageLabel": "플랜 사용량",
+     "searchesUnknownBody": "이 계정의 일일 검색 한도에 도달했습니다. 한도가 초기화된 후 다시 시도하세요."
     },
     "notify": {
      "deleteFailedBody": "다시 시도해 주세요.",
@@ -57306,7 +57608,8 @@
     "search": {
      "action": {
       "delete": "삭제",
-      "open": "열기"
+      "open": "열기",
+      "rename": "이름 변경"
      },
      "cardSources": "출처",
      "col": {
@@ -57378,7 +57681,8 @@
      "trendingPlatform": {
       "news": "뉴스",
       "web": "웹"
-     }
+     },
+     "confirmSearchMatches": "다음 중 하나라도 언급한 게시물 찾기:"
     },
     "sentiment": {
      "negative": "부정적",
@@ -57437,6 +57741,193 @@
      "cta": "블랙프라이데이 토픽 보기",
      "description": "미리 준비된 블랙프라이데이 토픽을 열어 보세요. 실시간 언급, 인기 게시물, 소셜 전반의 감성을 확인할 수 있습니다.",
      "title": "브랜드들이 블랙프라이데이에 무엇을 게시하는지 확인하세요"
+    },
+    "a11y": {
+     "detail": {
+      "viewPost": "{author} 님의 게시물 보기(새 탭에서 열림)"
+     },
+     "trends": {
+      "listenToTerm": "{term} 리스닝 시작"
+     }
+    },
+    "loader": {
+     "settingUp": "“{name}” 설정 중"
+    },
+    "overview": {
+     "competitorHandles": "계정 핸들 수정",
+     "competitorHandlesHint": "URL이 아닌 사용자 이름을 입력하세요. 칸을 비워 두면 해당 플랫폼의 핸들이 삭제됩니다.",
+     "competitorName": "브랜드 이름",
+     "competitorRemove": "제거",
+     "competitorTrack": "추적",
+     "competitorsEyebrow": "경쟁사",
+     "competitorsLimit": "경쟁사 {limit}곳 중 {count}곳 추적 중",
+     "industry": {
+      "customHint": "최대 {count}자까지 입력하세요.",
+      "retry": "다시 시도",
+      "suggested": "추천",
+      "suggestedFrom": {
+       "website": "내 웹사이트 기반 추천"
+      },
+      "title": "업종 선택"
+     },
+     "industryChip": "업종: {industry}",
+     "navOverview": "개요",
+     "navTrends": "트렌드",
+     "postEngagement": "반응 {count}회 | 반응 {count}회",
+     "postOriginal": "원본 열기",
+     "postsEyebrow": "다음에 올릴 게시물",
+     "progress": {
+      "phases": {
+       "cards": "인사이트 준비 중",
+       "industry": "업종 확인 중"
+      },
+      "setup": {
+       "industry": "추적 중인 업종과 매칭하는 중…",
+       "mentions": "내 비즈니스 언급 수를 세는 중…"
+      }
+     },
+     "remixWhat": "어떤 게시물인가요",
+     "remixWhy": "반응이 좋았던 이유",
+     "search": "검색",
+     "signals": {
+      "earlyData": "초기 데이터",
+      "industryTotalUnavailable": "업종 전체 합계는 아직 제공되지 않습니다.",
+      "mentionTrend": "기간별 브랜드 언급 추이",
+      "mood": {
+       "leaningPositive": "긍정 우세"
+      },
+      "moodIndustry": "업종 전체 {positive}% 긍정",
+      "moodReviews": "리뷰 {count}개 중 {positive}% 긍정",
+      "moodSplit": "긍정 {positive}%, 부정 {negative}%",
+      "pointChange": "이전 기간 대비 {value}%p",
+      "shareRank": "추적 중인 브랜드 {count}곳 중 {rank}위",
+      "topPosts": "게시물 {count}개 | 게시물 {count}개"
+     },
+     "topicsAccessBody": "업종 개요는 여기에서 볼 수 있습니다. 커스텀 주제 검색은 소셜 리스닝 이용 권한이 필요합니다."
+    },
+    "redesign": {
+     "changeIndustry": "업종: {industry}. 업종 변경",
+     "competitors": {
+      "done": "완료",
+      "edit": "경쟁사 수정",
+      "emptyTitle": "첫 경쟁사를 추가하세요",
+      "heading": "경쟁사 중 선두는?",
+      "leadsLine": "{name} 브랜드가 선두입니다.",
+      "shareBase": "현재까지의 언급 비중(집계된 브랜드는 아직 하나뿐) | 이 브랜드 {count}곳 중 언급 비중",
+      "shareTip": "추적 중인 브랜드 중 {value}%",
+      "suggestedFor": "{industry} 업종 추천",
+      "you": "나",
+      "zeroHeading": "비교할 언급이 없습니다"
+     },
+     "create": {
+      "steps": "주제 설정 단계"
+     },
+     "detail": {
+      "busiestDay": "가장 활발했던 날",
+      "busiestMentions": "건 언급(가장 활발했던 날: {day})",
+      "interactionTotal": "회 상호작용(선택한 기간)",
+      "languageLead": "의 대화가 {language}로 이루어집니다",
+      "mood": {
+       "leaningNegative": "부정 우세",
+       "leaningPositive": "긍정 우세",
+       "mostlyNegative": "대체로 부정"
+      },
+      "moodReading": "{mood}, 긍정 {positive}% 대 부정 {negative}%.",
+      "nextPlatform": "다음으로 활발한 플랫폼",
+      "nextStepValue": "다음 단계: {value}",
+      "otherPlatforms": "기타 플랫폼 {count}개 | 기타 플랫폼 {count}개",
+      "platformLead": "{name} 플랫폼이 언급의 {share}%로 가장 많습니다.",
+      "platformShare": "의 언급이 {platform}에서 나옵니다",
+      "platformShareLabel": "{platform}, 언급의 {share}%",
+      "sentimentNext": "다음 단계: 대응 계획을 세우기 전에 각 반응 유형별 게시물을 읽어 보세요.",
+      "sentimentReading": "긍정 · 부정 {negative}%"
+     },
+     "explore": {
+      "listening": "리스닝 중",
+      "subtitle": "소셜 네트워크 전반에서 사람들이 어떻게 이야기하는지 확인하세요.",
+      "title": "브랜드, 주제, 해시태그를 검색하세요"
+     },
+     "industryTrends": {
+      "details": {
+       "change": "이전 기간 대비 변화",
+       "previous": "이전 기간 게시물"
+      },
+      "heading": "내 업종에서 화제인 이야기",
+      "nextStep": "다음 단계: {name} 관련 게시물을 올리는 사람을 확인하세요."
+     },
+     "mentions": {
+      "emptyDescription": "내 비즈니스에 관한 게시물이 발견되면 여기에 언급 기록이 표시됩니다.",
+      "exploreTopic": "이 주제 살펴보기",
+      "industryScope": "내 업종",
+      "industryScopeIn": "내 업종 · {market}",
+      "noneYetNamed": "아직 {name} 관련 언급이 없습니다"
+     },
+     "navCompetitors": "경쟁사",
+     "onboarding": {
+      "accent": "이야기하는 내용",
+      "art": {
+       "negative": "부정"
+      },
+      "discover": "이런 내용을 알 수 있습니다",
+      "people": {
+       "title": "사람들의 이야기"
+      },
+      "topics": {
+       "description": "내 업종에서 가장 빠르게 성장하는 주제입니다."
+      }
+     },
+     "posts": {
+      "comments": "댓글 {count}개 | 댓글 {count}개",
+      "fromIndustry": "내 업종의 다른 게시물",
+      "shares": "공유 {count}회 | 공유 {count}회"
+     },
+     "progress": {
+      "completed": "{total}단계 중 {done}단계 완료"
+     },
+     "title": "소셜 인텔리전스",
+     "topics": {
+      "alerts": "알림",
+      "count": "주제 {count}개 · 매일 업데이트",
+      "mentions": "언급 · 7일",
+      "search": "내 주제 검색",
+      "showing": "{total}개 중 {shown}개 표시 중. 주제를 클릭하면 사람들의 이야기를 볼 수 있습니다.",
+      "unavailable": "사용 불가"
+     },
+     "trending": {
+      "falling": "하락 중",
+      "viewAll": "전체 보기"
+     },
+     "trends": {
+      "comparisonUnavailable": "전일 대비 비교를 사용할 수 없습니다. 현재 데이터는 계속 표시됩니다.",
+      "csvRank": "순위",
+      "details": {
+       "channel": "채널",
+       "comments": "댓글",
+       "monthlyGrowth": "월간 성장률",
+       "viewOn": "{source}에서 보기",
+       "yearlyGrowth": "연간 성장률"
+      },
+      "emptyRegionDescription": "이 시점의 데이터에는 {region} 지역의 소스 트렌드가 없습니다. 다른 지역이나 날짜를 선택하거나 나중에 다시 확인하세요.",
+      "googleRanking": "Google에서 인기 급상승 중인 검색어(검색량 순)",
+      "regions": {
+       "africa": "아프리카",
+       "anz": "호주 및 뉴질랜드",
+       "ca": "캐나다",
+       "latam": "라틴 아메리카",
+       "ukIe": "영국 및 아일랜드",
+       "worldwide": "전 세계"
+      },
+      "showMore": "더 보기",
+      "sources": "출처",
+      "wikipediaDescription": "Wikipedia에서 많이 읽는 문서",
+      "youtubeChannelsRanking": "YouTube 인기 급상승 채널(조회수 순)",
+      "youtubeSearchesDescription": "YouTube에서 많이 검색하는 키워드",
+      "youtubeSearchesRanking": "YouTube에서 가장 많이 검색하는 키워드(조회수 순)",
+      "youtubeVideosRanking": "YouTube 인기 급상승 동영상(조회수 순)"
+     }
+    },
+    "renameTopic": {
+     "taken": "같은 이름의 주제가 이미 있습니다."
     }
    },
    "adManager": {
@@ -59386,7 +59877,11 @@
     "saas": "SaaS",
     "stripe": "Stripe",
     "purged": "영구 삭제됨",
-    "wallet": "지갑"
+    "wallet": "지갑",
+    "alreadyRestored": "이미 복원됨",
+    "alreadyRestoredText": "이 기록의 작업과 하위 작업은 이미 복원되었습니다. 추가로 할 일은 없습니다.",
+    "gotIt": "확인",
+    "restoreTaskNote": "이 작업을 복원하면 상위 작업도 함께 복원됩니다. 작업은 상위 작업 아래에 표시됩니다."
    },
    "user": {
     "name": "이름",
@@ -59860,7 +60355,8 @@
      "switchedTitle": "계정이 전환되었습니다",
      "switchedBody": "이제 {email} 계정을 동기화합니다.",
      "saveFailed": "확인 내용을 저장하지 못했습니다. 다시 시도해 주세요.",
-     "clearFailed": "연결은 해제되었지만 확인 기록을 지우지 못했습니다. 다음에 연결하기 전에 다시 확인을 요청합니다."
+     "clearFailed": "연결은 해제되었지만 확인 기록을 지우지 못했습니다. 다음에 연결하기 전에 다시 확인을 요청합니다.",
+     "learnMore": "자세히 알아보기"
     }
    },
    "users": {
@@ -59991,7 +60487,8 @@
      "verifyEmailSuccess": "인증 이메일이 성공적으로 전송되었습니다",
      "verifyEmailSuccessTitle": "인증 이메일 전송됨",
      "verifyEmailTooltip": "사용자에 대한 환영 이메일이 비활성화되어 있습니다. 에이전시 관리자에게 문의하세요.",
-     "profileImage": "프로필 이미지"
+     "profileImage": "프로필 이미지",
+     "verifyEmailHint": "이 사용자에게 비밀번호 설정 링크가 담긴 이메일을 보냅니다."
     },
     "limit": {
      "close": "확인",
@@ -60089,7 +60586,9 @@
      "disabledForChange": "활성화/비활성화할 권한이 없습니다",
      "empty": "선택한 역할 및 유형에 사용할 수 있는 권한이 없습니다.",
      "searchPlaceholder": "권한 검색",
-     "subtitle": "이 사용자가 접근할 수 있는 항목을 선택하세요. 모듈을 토글하면 해당 모듈의 모든 권한이 활성화되며, 개별 권한을 선택할 수도 있습니다."
+     "subtitle": "이 사용자가 접근할 수 있는 항목을 선택하세요. 모듈을 토글하면 해당 모듈의 모든 권한이 활성화되며, 개별 권한을 선택할 수도 있습니다.",
+     "loadFailed": "권한을 불러오지 못했습니다. 저장하기 전에 다시 시도하세요.",
+     "retry": "다시 시도"
     },
     "role": {
      "admin": "관리자",
@@ -64015,7 +64514,117 @@
     "reply": "답장",
     "browserKeyEnter": "입력",
     "browserKeyTab": "탭",
-    "procDeleteConfirm": "삭제"
+    "procDeleteConfirm": "삭제",
+    "routines": {
+     "allowForRoutine": "이 루틴에서 허용",
+     "allowedForRoutine": "이 루틴에서 허용됨 · 계속 진행 중",
+     "allowedVerbs": {
+      "delete_file": "파일 삭제",
+      "download_file": "파일 다운로드",
+      "new_site": "새 사이트 방문",
+      "publish": "게시",
+      "send_message": "메시지 전송",
+      "send_workspace_data": "컴퓨터의 데이터 전송",
+      "submit_form": "폼 제출"
+     },
+     "answered": "답변 완료 · 실행 계속",
+     "answeredCode": "{site} 인증 코드 입력 완료 · 실행 계속",
+     "answeredDenied": "{site}에서 {what} 거부 · 실행 중지",
+     "answeredDeniedNoSite": "{what} 거부 · 실행 중지",
+     "answeredEarlier": "이전에 답변함",
+     "answeredForm": "“{title}” 답변 완료 · 실행 계속",
+     "answeredOnce": "이번 한 번 허용 · 실행 계속",
+     "answeredRoutine": "이 루틴에서 {site}의 {what} 허용 · 실행 계속",
+     "answeredRoutineNoSite": "이 루틴에서 {what} 허용 · 실행 계속",
+     "answeredSignin": "{site} 로그인 완료 · 실행 계속",
+     "chipTitle": "이 에이전트의 루틴 보기",
+     "codeWarning": "{site}에서 로그인할 때마다 코드를 요구하면 이 루틴은 실행할 때마다 멈추고 코드를 요청합니다.",
+     "deniedVerbs": {
+      "delete_file": "파일 삭제",
+      "download_file": "파일 다운로드",
+      "new_site": "새 사이트 방문",
+      "payment": "결제",
+      "publish": "게시",
+      "send_message": "메시지 전송",
+      "send_workspace_data": "컴퓨터의 데이터 전송",
+      "submit_form": "폼 제출"
+     },
+     "empty": "아직 루틴이 없습니다. 에이전트에게 정해진 일정에 할 일을 요청해 보세요. 예: \"매주 월요일 8시에 지난주 신규 리드 요약해 줘\"",
+     "endedNote": "루틴이 중지되었거나 요청 시간이 초과되어 응답 없이 실행이 종료되었습니다.",
+     "endedTag": "종료됨",
+     "isWaiting": "응답을 기다리는 중",
+     "isWaitingAria": "{name} 에이전트가 응답을 기다리는 중",
+     "isWaitingNeutral": "대기 중",
+     "isWaitingNeutralAria": "{name} 대기 중",
+     "liveScope": "이 루틴 전용: {name} 루틴은 실행할 때마다 {site}에서 {verb} 작업을 할 수 있습니다. 루틴을 중지하거나 삭제하면 권한이 해제됩니다.",
+     "liveScopeNoSite": "이 루틴 전용: {name} 루틴은 실행할 때마다 {verb} 작업을 할 수 있습니다. 루틴을 중지하거나 삭제하면 권한이 해제됩니다.",
+     "loadFailed": "루틴을 불러오지 못했습니다.",
+     "loading": "루틴 불러오는 중…",
+     "nNewUpdates": "새 업데이트 {n}개",
+     "nRoutines": "루틴 {n}개",
+     "newTag": "신규",
+     "newUpdate": "새 업데이트",
+     "nextLine": "{cadence} · 다음 실행 {when}",
+     "noLongerWaiting": "더 이상 대기하지 않음",
+     "noLongerWaitingAria": "{title}, 더 이상 대기하지 않음",
+     "oneNewUpdate": "새 업데이트 1개",
+     "oneRoutine": "루틴 1개",
+     "onlyCreator": "이 항목을 설정한 사람만 변경할 수 있습니다.",
+     "onlyCreatorAnswer": "이 항목을 설정한 사람만 답변할 수 있습니다.",
+     "openChat": "채팅 열기",
+     "openChatAria": "채팅 열기: {title}",
+     "openInActivity": "활동에서 열기",
+     "panelHint": "행을 클릭하면 해당 루틴이 게시하는 채팅이 열립니다.",
+     "pausedFailures": "3회 연속 실행에 실패해 일시중지되었습니다. 다시 켜면 재시도합니다.",
+     "pausedLine": "{cadence} · 일시중지됨",
+     "paymentsAlwaysAsk": "결제는 실행할 때마다 항상 확인을 요청합니다.",
+     "permItem": "{site}에서 {verb}",
+     "permOnSite": "{site}에서",
+     "permRemoveAria": "권한 제거: {verb}",
+     "permRemoveFailed": "제거하지 못했습니다. 권한이 아직 허용된 상태입니다. 다시 시도하세요.",
+     "permRemoving": "제거 중…",
+     "permsCan": "허용된 작업:",
+     "permsFewer": "접기",
+     "permsMore": "{n}개 더 보기",
+     "permsPayments": "결제는 항상 확인을 요청합니다.",
+     "postsTo": "· \"{title}\" 채팅에 게시",
+     "routineAllowanceError": "이 루틴의 권한을 저장하지 못했습니다. 다시 시도하거나 '이번만 허용'을 선택하세요.",
+     "routineChat": "루틴 채팅",
+     "routineRun": "루틴 실행",
+     "routineScope": "{name} 루틴이 실행할 때마다 {site}에서 {verb} 작업을 하도록 허용합니다. 다른 채팅과 루틴은 계속 확인을 요청합니다.",
+     "routineScopeNoSite": "{name} 루틴이 실행할 때마다 {verb} 작업을 하도록 허용합니다. 다른 채팅과 루틴은 계속 확인을 요청합니다.",
+     "routineUpdate": "루틴 업데이트",
+     "routineWaitingAnswer": "루틴이 응답을 기다리고 있습니다.",
+     "runNoLongerWaiting": "이 실행은 더 이상 대기하지 않습니다",
+     "runsSkipped": "응답하기 전까지 예약된 실행은 건너뜁니다.",
+     "signinReused": "저장된 로그인 정보는 이후 실행에도 재사용되므로 한 번만 요청합니다.",
+     "stopped": "중지됨.",
+     "stoppedAgentDeleted": "중지됨 · 에이전트가 삭제되었습니다.",
+     "stoppedChatDeleted": "중지됨 · 연결된 채팅이 삭제되었습니다.",
+     "stoppedCompleted": "일정을 모두 마쳤습니다.",
+     "stoppedNoAccess": "중지됨 · 설정한 사람이 더 이상 이 서브 계정에 접근할 수 없습니다.",
+     "stoppedUnpublished": "중지됨 · 에이전트 게시가 취소되었습니다. 에이전트를 게시한 뒤 루틴을 다시 설정해 달라고 요청하세요.",
+     "tab": "루틴",
+     "tabAria": "루틴, {n}개 활성",
+     "tabAriaUnseen": "루틴, {n}개 활성, 새 업데이트",
+     "toggleAria": "{name} 켜기/끄기",
+     "toggleFailed": "루틴을 업데이트하지 못했습니다. 다시 시도하세요.",
+     "verbs": {
+      "delete_file": "파일 삭제",
+      "download_file": "파일 다운로드",
+      "new_site": "새 사이트 방문",
+      "publish": "게시",
+      "send_message": "메시지 전송",
+      "send_workspace_data": "컴퓨터의 데이터 전송",
+      "submit_form": "폼 제출"
+     },
+     "waitingNeutralTag": "대기 중",
+     "waitingTag": "내 응답 대기 중",
+     "wasWaiting": "응답을 기다렸습니다",
+     "wasWaitingAria": "{name} 에이전트가 응답을 기다렸습니다"
+    },
+    "suggestedRepliesLabel": "추천 답장",
+    "suggestionTabHint": "Tab 키로 사용"
    },
    "singleAgentBuilder": {
     "createOption": {
@@ -64301,7 +64910,21 @@
       "calendarsHint": "캘린더를 하나 이상 선택하세요. 이 트리거는 선택한 캘린더의 예약 건에 대해서만 실행됩니다.",
       "selectStatuses": "상태 선택",
       "statusHint": "비워두면 모든 상태에서 트리거되며, 특정 상태를 선택하면 이 에이전트가 실행되는 시점을 제한할 수 있습니다.",
-      "remove": "트리거 제거"
+      "remove": "트리거 제거",
+      "endedTitle": "미팅 종료",
+      "meetingType": {
+       "custom": "사용자 지정",
+       "in_person": "대면",
+       "lc_meet": "미팅룸",
+       "phone": "전화"
+      },
+      "meetingTypes": "미팅 유형",
+      "meetingTypesHint": "비워 두면 모든 미팅 유형에서 트리거됩니다. 특정 유형만 선택할 수도 있습니다.",
+      "minutesAfterEnd": "종료 후 시간(분)",
+      "minutesBeforeStart": "시작 전 시간(분)",
+      "offsetHintAfter": "미팅 종료 후 0~1440분 사이로 설정하세요.",
+      "offsetHintBefore": "미팅 시작 전 5~1440분 사이로 설정하세요.",
+      "startingSoonTitle": "미팅 곧 시작"
      },
      "opportunity": {
       "createdTitle": "기회 생성",
@@ -64532,7 +65155,9 @@
      "attachmentUploadFailed": "업로드 실패",
      "attachmentUploading": "업로드 중…",
      "attachmentProcessing": "처리 중…",
-     "attachmentUploadingPercent": "업로드 중 {percent}%"
+     "attachmentUploadingPercent": "업로드 중 {percent}%",
+     "chooseFromMediaLibrary": "미디어 라이브러리에서 선택",
+     "uploadFromComputer": "컴퓨터에서 업로드"
     },
     "quickStarts": {
      "socialMonitor": "소셜 미디어 모니터",
@@ -64834,6 +65459,14 @@
      "note_ready": {
       "desc": "Meeting AI로 녹음한 회의가 끝나고 요약과 녹취록이 준비되면 실행됩니다.",
       "name": "회의 메모 준비됨"
+     },
+     "meeting_ended": {
+      "desc": "미팅이 끝나고 설정한 시간(분)이 지나면 실행됩니다.",
+      "name": "미팅 종료"
+     },
+     "meeting_starting_soon": {
+      "desc": "미팅 시작 전 설정한 시간(분)에 실행됩니다.",
+      "name": "미팅 곧 시작"
      }
     },
     "testAgent": "에이전트 테스트",
@@ -65807,7 +66440,11 @@
      "customizeFurther": "추가 맞춤 설정",
      "shareText": "예약하기: {calendarName}",
      "shareVia": "공유 방법...",
-     "viewAppointment": "예약 보기"
+     "viewAppointment": "예약 보기",
+     "editServices": "서비스에서 편집",
+     "servicesDescription": "첫 예약이 들어왔습니다: {booked}. 이제 고객이 서비스를 예약할 수 있습니다.",
+     "servicesTitle": "서비스가 공개되었습니다!",
+     "viewBooking": "예약 보기"
     },
     "feedback": {
      "whatWentWell": "잘된 점은 무엇입니까?",
@@ -66020,6 +66657,10 @@
        "roundRobin": {
         "description": "팀원이 나눠서 담당",
         "title": "팀 라운드 로빈"
+       },
+       "services": {
+        "description": "가격이 포함된 메뉴",
+        "title": "서비스"
        }
       },
       "popularHeading": "인기 캘린더",
@@ -66072,7 +66713,9 @@
       "none": "없음",
       "preview": "미리보기",
       "rename": "이름 변경",
-      "send": "보내기"
+      "send": "보내기",
+      "servicesMessage": "가격이 있는 서비스를 설정하고 싶어요",
+      "skipToCalendar": "캘린더 보기로 건너뛰기"
      },
      "previousQuestion": "이전 질문",
      "questionAnswersLabel": "내 답변",
@@ -66086,7 +66729,122 @@
      "doneQuestions": "완료",
      "nextQuestionButton": "다음",
      "skipQuestion": "건너뛰기",
-     "submitSelection": "보내기"
+     "submitSelection": "보내기",
+     "nextSteps": {
+      "addOnsMessage": "서비스에 추가 옵션을 넣고 싶어요",
+      "add_ons": {
+       "description": "딥 컨디셔닝처럼 고객이 추가로 선택할 수 있는 옵션",
+       "title": "추가 옵션 넣기"
+      },
+      "answerTitle": "다음",
+      "moreServicesMessage": "서비스 더 추가",
+      "more_services": {
+       "description": "서비스 메뉴를 늘려 보세요",
+       "title": "서비스 더 추가"
+      },
+      "open_services": {
+       "description": "이미지, 예약금, 예약 폼 등",
+       "title": "서비스 열기"
+      },
+      "preview": {
+       "description": "고객이 서비스를 고르고 예약하는 화면",
+       "title": "예약 페이지 보기"
+      },
+      "question": "서비스가 공개되었습니다. 다른 설정도 진행하시겠습니까?",
+      "resources": {
+       "description": "예약에 필요한 공간이나 장비",
+       "title": "리소스 추가"
+      },
+      "resourcesMessage": "서비스에 리소스를 추가하고 싶어요",
+      "suggested": "추천"
+     },
+     "services": {
+      "addOns": "추가 옵션",
+      "addToServices": "서비스에 추가",
+      "adding": "추가 중…",
+      "approveHint": "채팅에서 질문에 답하면 생성됩니다.",
+      "availabilityNote": "근무 시간을 따로 설정하지 않은 직원은 월–금, 오전 9시–오후 5시로 적용됩니다.",
+      "bookedMessage": "첫 예약이 들어왔습니다: {booked}. 서비스가 공개되어 이제 고객이 예약할 수 있습니다.\n\n가격, 소요 시간, 담당자, 추가 옵션, 리소스를 변경하거나 이미지, 예약금, 예약 폼을 추가하려면 [설정 → 캘린더 → 서비스]({url})로 이동하세요.",
+      "capacity": "동시 {count}개",
+      "countMany": "서비스 {count}개",
+      "countOne": "서비스 1개",
+      "create": "서비스 만들기",
+      "createdAll": "서비스 생성 완료",
+      "createdOne": "생성됨",
+      "creating": "만드는 중…",
+      "discarded": "서비스 생성을 취소했습니다.",
+      "empty": "채팅에서 서비스를 추가하면 여기에 표시됩니다.",
+      "emptyFacts": "아직 서비스가 없습니다",
+      "extrasCountMany": "추가 옵션 {count}개",
+      "extrasCountOne": "추가 옵션 1개",
+      "extrasCreated": "서비스에 추가되었습니다",
+      "forAllServices": "모든 서비스 대상",
+      "forSomeServices": "대상: {names}",
+      "form": {
+       "add": "서비스 추가",
+       "addAddOn": "추가 옵션 넣기",
+       "addOn": "추가 옵션",
+       "addOnName": "추가 옵션 이름(예: 딥 컨디셔닝)",
+       "addOnsHint": "추가 옵션마다 가격을 입력하세요. 무료는 0을 입력합니다.",
+       "addResource": "리소스 추가",
+       "allServices": "모든 서비스",
+       "extraTime": "추가 시간",
+       "for": "대상",
+       "forServices": "대상: {names}",
+       "length": "소요 시간",
+       "name": "서비스",
+       "namePlaceholder": "서비스 이름(예: 커트)",
+       "price": "가격",
+       "priceHint": "서비스마다 가격을 입력하세요. 무료는 0을 입력합니다.",
+       "pricePlaceholder": "가격",
+       "quantity": "수량",
+       "remove": "서비스 삭제",
+       "removeAddOn": "추가 옵션 삭제",
+       "removeResource": "리소스 삭제",
+       "resource": "리소스",
+       "resourceName": "리소스 이름(예: 스타일링 의자)",
+       "resourcesHint": "각 리소스를 동시에 몇 개까지 예약할 수 있나요?",
+       "submit": "계속"
+      },
+      "free": "무료",
+      "live": "생성됨",
+      "menu": "서비스 메뉴",
+      "nextSteps": "이미지, 예약금, 버퍼 시간, 예약 폼은 서비스에서 설정하세요.",
+      "noExtraTime": "추가 시간 없음",
+      "offeredBy": "담당자",
+      "offeredByNames": "담당자: {names}",
+      "open": "서비스 열기",
+      "priceNotSet": "가격 미설정",
+      "resources": "리소스",
+      "stoppedNote": "체크 표시된 항목은 생성되어 그대로 유지됩니다.",
+      "title": "내 서비스",
+      "tryAgain": "다시 시도"
+     },
+     "servicesPreview": {
+      "addOns": "추가 옵션",
+      "back": "뒤로",
+      "book": "예약하기",
+      "bookAnother": "다른 예약하기",
+      "bookCreateFirst": "먼저 서비스를 만드세요. 그러면 고객이 여기에서 예약할 수 있습니다.",
+      "bookFailed": "예약하지 못했습니다. 해당 시간이 이미 마감되었을 수 있습니다. 다른 시간을 선택하세요.",
+      "bookNote": "이 서비스에 실제 예약이 생성됩니다. 평소처럼 예약 알림이 발송될 수 있습니다.",
+      "bookTitle": "이 서비스 예약하기",
+      "booked": "{name} 님의 {title} 예약 완료: {when}",
+      "empty": "서비스가 여기에 표시됩니다.",
+      "live": "실시간",
+      "liveNote": "이 서비스의 실제 예약 가능 시간입니다. 시간을 선택해 예약하세요.",
+      "loadingTimes": "시간을 불러오는 중…",
+      "moreTimes": "+{count}개 더 보기",
+      "noTimes": "이 날짜에는 예약 가능한 시간이 없습니다.",
+      "note": "직원이 근무 시간을 설정하기 전까지는 월–금, 오전 9시–오후 5시 기준으로 표시됩니다.",
+      "optional": "선택 사항",
+      "pickService": "서비스 선택",
+      "preview": "미리보기",
+      "select": "선택",
+      "times": "예약 가능 시간",
+      "title": "예약 페이지",
+      "withStaff": "담당: {names}"
+     }
     }
    },
    "calendarSettings": {
@@ -73344,7 +74102,9 @@
      "sendSMS": "SMS 전송",
      "sendWhatsApp": "WhatsApp 보내기",
      "verifyEmail": "이메일 주소 확인",
-     "startAiCampaign": "AI 캠페인 시작"
+     "startAiCampaign": "AI 캠페인 시작",
+     "editContacts": "편집",
+     "editContactsLoadFailed": "일괄 편집을 열지 못했습니다. 다시 시도하세요."
     },
     "columns": {
      "additionalEmails": "추가 이메일",
@@ -73451,6 +74211,95 @@
       "title": "{objectName} {count}개의 정보를 보강하는 중"
      },
      "button": "정보 보강"
+    },
+    "colors": {
+     "aiSuggestions": {
+      "missingContact": "이메일 또는 전화번호 없음",
+      "noActivity": "최근 30일간 활동 없음",
+      "taggedVip": "vip 태그 있음"
+     },
+     "starters": {
+      "dnd": {
+       "description": "수신거부가 켜진 연락처",
+       "title": "수신거부"
+      },
+      "goingCold": {
+       "description": "30일간 활동 없음",
+       "title": "관심 식는 중"
+      },
+      "missingEmail": {
+       "description": "이메일 셀이 비어 있을 때",
+       "title": "이메일 없음"
+      },
+      "missingPhone": {
+       "description": "전화 셀이 비어 있을 때",
+       "title": "전화번호 없음"
+      },
+      "newThisWeek": {
+       "description": "최근 7일 내 추가됨",
+       "title": "이번 주 신규"
+      },
+      "vip": {
+       "description": "'vip' 태그 있음",
+       "title": "VIP 연락처"
+      }
+     }
+    },
+    "dndOptions": {
+     "all": "모든 채널",
+     "call": "통화 및 음성 메시지",
+     "email": "이메일",
+     "fb": "Facebook 메신저",
+     "gmb": "Google 비즈니스 프로필",
+     "inbound": "수신 통화 및 SMS",
+     "phone": "통화 및 음성 메시지",
+     "sms": "문자 메시지",
+     "whatsapp": "왓츠앱"
+    },
+    "formulas": {
+     "aiSuggestions": {
+      "daysInactive": "마지막 활동 후 경과 일수(30일 지나면 빨간색)",
+      "emailDomain": "이메일 주소의 도메인",
+      "location": "도시, 주/도, 국가를 한 줄로"
+     },
+     "examples": {
+      "daysSinceActivity": {
+       "description": "연락처가 마지막으로 활동한 뒤 지난 기간입니다.",
+       "title": "마지막 활동 후 경과 일수"
+      },
+      "emailDomain": {
+       "description": "이메일 주소의 회사 부분입니다.",
+       "title": "이메일 도메인"
+      },
+      "firstName": {
+       "description": "이름 또는 이름의 첫 단어입니다.",
+       "title": "이름"
+      },
+      "hasTag": {
+       "description": "vip 태그가 있는 연락처를 체크박스로 표시합니다.",
+       "title": "태그 보유 여부"
+      },
+      "health": {
+       "description": "이번 달 활동하면 초록색, 관심이 식어 가면 주황색입니다.",
+       "title": "활성도"
+      },
+      "location": {
+       "description": "도시, 주/도, 국가를 한 열에 표시합니다.",
+       "title": "위치"
+      },
+      "mapLink": {
+       "description": "주소를 Google 지도 링크로 표시합니다.",
+       "title": "지도에서 열기"
+      },
+      "newThisWeek": {
+       "description": "최근 7일 내 추가된 연락처에 배지를 표시합니다.",
+       "title": "이번 주 신규"
+      },
+      "websiteLink": {
+       "description": "연락처의 웹사이트를 클릭 가능한 링크로 표시합니다.",
+       "title": "웹사이트 링크"
+      }
+     }
     }
    },
    "manageSmartLists": {
@@ -74768,6 +75617,569 @@
     "repeatSummaryEndsOnMissing": "종료일을 아직 선택하지 않았습니다.",
     "repeatSummaryOverdueOff": "기한이 지난 작업이 완료될 때까지 다음 작업을 생성하지 않습니다.",
     "repeatSummaryOverdueOn": "기한이 지난 작업이 있어도 다음 작업을 계속 생성합니다."
+   },
+   "smartListView": {
+    "addColumn": "열 추가",
+    "addColumnMenu": {
+     "field": "필드",
+     "fieldHint": "연락처 필드 중 하나를 표시합니다",
+     "formula": "동적",
+     "formulaHint": "설명한 내용에 따라 연락처마다 값을 계산합니다"
+    },
+    "cardBuilder": {
+     "addProperty": "속성 추가",
+     "apply": "적용",
+     "avatar": "아바타",
+     "avatarInitials": "이니셜",
+     "avatarInitialsHint": "사진이 있으면 사진을, 없으면 이니셜을 표시합니다",
+     "button": "카드 레이아웃",
+     "cancel": "취소",
+     "close": "닫기",
+     "comfortable": "넓게",
+     "compact": "좁게",
+     "content": "콘텐츠",
+     "count": "{n}/{total}",
+     "default": "기본",
+     "density": "간격",
+     "description": "이 보드의 모든 카드에 표시할 항목을 선택하세요",
+     "details": "상세 정보",
+     "emptyBody": "아직 속성이 없습니다. +를 눌러 추가하세요.",
+     "emptyFooter": "담당자나 마지막 활동처럼 짧은 값을 최대 {n}개까지 여기에 끌어다 놓으세요.",
+     "fieldNames": "속성 이름",
+     "footer": "푸터",
+     "header": "헤더",
+     "hideAll": "모두 숨기기",
+     "hideEmpty": "빈 값 숨기기",
+     "hideEmptyHint": "실제 레코드에서는 값이 없는 속성이 표시되지 않습니다.",
+     "hideFromCard": "카드에서 숨기기",
+     "limitReached": "한도 도달",
+     "moreActions": "작업 더 보기",
+     "moveToBody": "카드로 이동",
+     "moveToFooter": "푸터로 이동",
+     "namesAbove": "위에",
+     "namesInline": "인라인",
+     "namesOff": "숨김",
+     "nextRecord": "다음 레코드",
+     "noMatch": "일치하는 속성이 없습니다.",
+     "noRecords": "아직 미리 볼 레코드가 없습니다",
+     "none": "없음",
+     "preview": "미리보기",
+     "previewHint": "카드에서 원하는 부분을 클릭해 변경하세요",
+     "previousRecord": "이전 레코드",
+     "properties": "속성",
+     "realRecords": "실제 레코드",
+     "reorder": "끌어서 순서를 바꾸거나 Alt + 화살표 키를 사용하세요",
+     "reset": "기본값으로 초기화",
+     "sampleData": "샘플 데이터",
+     "search": "검색",
+     "searchFields": "속성 찾기",
+     "style": "스타일",
+     "subtitleField": "부제목",
+     "title": "카드 사용자 지정",
+     "titleField": "제목",
+     "unsaved": "저장하지 않은 변경 사항",
+     "useAsSubtitle": "부제목으로 사용",
+     "useAsTitle": "제목으로 사용"
+    },
+    "cells": {
+     "call": "통화",
+     "groupedBy": "그룹 기준: {field}",
+     "groupedByPage": "그룹 기준: {field} · 현재 페이지",
+     "linked": "{count}개 연결됨",
+     "openLink": "링크 열기",
+     "options": "선택지",
+     "sortedBy": "정렬 기준: {field}",
+     "sortedByCount": "정렬 기준 {n}개",
+     "stackedBy": "누적 기준: {field}",
+     "stackedByPage": "누적 기준: {field} · 현재 페이지"
+    },
+    "colors": {
+     "builder": {
+      "addCells": "셀 색상",
+      "addCellsHint": "선택한 열의 값에 색상을 지정합니다",
+      "addRow": "행 색상",
+      "addRowHint": "행 전체와 해당 카드에 색을 입힙니다",
+      "addRule": "규칙 추가",
+      "allRecords": "전체",
+      "appliesTo": "적용 대상",
+      "apply": "적용",
+      "cancel": "취소",
+      "cells": "셀",
+      "chooseColumns": "열 선택",
+      "close": "닫기",
+      "color": "색상",
+      "colorHint": "또는 'green' 같은 색상 이름이나 '#7c3aed' 같은 16진수 코드를 반환해 레코드마다 색을 지정할 수 있습니다. 그 밖의 텍스트는 색을 적용하지 않습니다.",
+      "columns": "열",
+      "condition": "조건",
+      "conditionHintCells": "true를 반환하면 셀에 색이 적용됩니다(규칙에서는 동적 열을 읽을 수 없음)",
+      "conditionHintRow": "true를 반환하면 행에 색이 적용됩니다(규칙에서는 동적 열을 읽을 수 없음)",
+      "coveredAbove": "{n}개 더 일치하며 위 규칙의 색상이 적용됨",
+      "customColor": "커스텀 색상",
+      "delete": "규칙 삭제",
+      "deleteConfirm": "이 규칙을 삭제하시겠습니까?",
+      "discard": "변경 취소",
+      "discardConfirm": "변경 사항을 버리시겠습니까?",
+      "dragHint": "끌거나 Alt + ↑ / ↓ 키로 우선순위를 변경하세요",
+      "dynamicColor": "조건에서 지정한 색상",
+      "emptyText": "규칙을 추가하거나 아래 예시 중 하나로 시작하세요.",
+      "emptyTitle": "데이터에 따라 목록에 색을 입혀 보세요",
+      "fixToApply": "적용하려면 빨간색으로 표시된 규칙을 수정하세요",
+      "insertField": "필드 삽입",
+      "keep": "유지",
+      "keepEditing": "계속 편집",
+      "kicker": "조건부 색상",
+      "legendAdd": "색상 규칙 추가",
+      "legendCountHint": "이 페이지에서 해당 색상이 표시되는 연락처 수",
+      "legendEdit": "규칙 편집",
+      "legendEmpty": "관심이 식어 가는 리드처럼 조건에 맞는 행이나 셀에 색을 입힙니다.",
+      "legendHint": "위에 있는 규칙이 우선 적용됩니다",
+      "matched": "연락처 {total}명 중 {n}명 일치 · {ms} ms",
+      "matchedNone": "아직 일치하는 연락처가 없습니다 · {ms} ms",
+      "name": "규칙 이름",
+      "nameRequired": "규칙 이름을 입력하세요.",
+      "needColumns": "열을 하나 이상 선택하세요.",
+      "newRule": "규칙 {n}",
+      "noColumns": "일치하는 열이 없습니다",
+      "noColumnsYet": "셀 · 아직 선택된 열 없음",
+      "noMatches": "불러온 연락처 중 이 규칙과 일치하는 연락처가 없습니다",
+      "noRecords": "미리 볼 연락처가 아직 없습니다",
+      "noRules": "아직 규칙이 없습니다",
+      "notApplied": "적용 안 됨",
+      "onlyMatches": "일치 항목",
+      "preview": "미리보기",
+      "previewError": "색상을 확인하려면 조건을 수정하세요",
+      "priorityHint": "여러 규칙이 일치하면 맨 위 규칙이 적용됩니다.",
+      "removeColumn": "{name} 제거",
+      "row": "행",
+      "rowStyle": "색상 행",
+      "ruleFailed": "일부 레코드에서 이 규칙이 실패했습니다. 색상을 열어 수정하세요.",
+      "ruleOn": "이 규칙 적용",
+      "rules": "규칙",
+      "rulesLimit": "최대 규칙 {n}개",
+      "searchColumns": "열 검색",
+      "starter": "// 이 연락처에 색을 입히려면 true를 반환하세요.\nreturn ",
+      "styleStripe": "줄무늬만",
+      "styleTint": "배경색 + 줄무늬",
+      "targetCells": "셀 · {names}",
+      "targetRow": "행",
+      "title": "색상 규칙"
+     },
+     "menuTitle": "조건부 색상",
+     "tones": {
+      "amber": "앰버",
+      "blue": "파란색",
+      "gray": "회색",
+      "green": "녹색",
+      "orange": "주황색",
+      "pink": "분홍색",
+      "red": "빨간색",
+      "teal": "청록색",
+      "violet": "보라색"
+     }
+    },
+    "columnManager": {
+     "addFormula": "새 동적 열",
+     "allShown": "모든 필드가 표시되어 있습니다",
+     "applyHint": "적용 (⌘ Enter)",
+     "create": "신규",
+     "customField": "커스텀 필드",
+     "customFieldHint": "모든 레코드에 새 데이터를 저장합니다",
+     "dragHint": "끌거나 Alt + ↑ / ↓ 키로 순서를 바꾸세요",
+     "formula": "동적 열",
+     "formulaHint": "다른 필드를 바탕으로 값을 계산합니다",
+     "hidden": "숨겨진 필드",
+     "hide": "{name} 숨기기",
+     "hideAll": "모두 숨기기",
+     "hideAllHint": "연락처 이름을 제외한 이 열들이 표에서 제거됩니다",
+     "hint": "끌어서 순서를 바꾸세요. 적용을 누르면 목록이 업데이트됩니다.",
+     "locked": "여기에서는 항상 표시",
+     "noMatch": "일치하는 필드가 없습니다",
+     "show": "{name} 표시",
+     "shownCount": "{n}개 표시"
+    },
+    "common": {
+     "add": "추가",
+     "addSmartlist": "스마트 리스트 추가",
+     "cancel": "취소",
+     "columns": "필드",
+     "continueEditingText2": "이 스마트 리스트에 저장하지 않은 변경 사항이 있습니다. 저장하시겠습니까?",
+     "deleteSmartlistDescription": "이 스마트 리스트 보기와 설정이 접근 권한이 있는 모든 사용자에게서 삭제됩니다. 이 작업은 되돌릴 수 없습니다.",
+     "discardChangesConfirmation": "변경 사항을 취소하시겠습니까?",
+     "itemsRemoved": "더 이상 사용할 수 없는 항목이 이 스마트 리스트에서 제거되었습니다.",
+     "itemsRemovedTitle": "항목 제거됨",
+     "listNotFoundDesc": "삭제되었거나 링크가 만료된 스마트 리스트입니다. 대신 기본 리스트를 엽니다.",
+     "listNotFoundTitle": "스마트 리스트를 찾을 수 없습니다",
+     "more": "더 보기",
+     "nothingToExportDesc": "이 리스트에 표시된 연락처가 없습니다. 내보낼 연락처가 보이도록 검색어나 필터를 변경하세요.",
+     "nothingToExportTitle": "내보낼 항목 없음",
+     "permissionDenied": "권한 없음",
+     "permissionDeniedDesc": "현재 이 스마트 리스트에 접근할 권한이 없습니다. 스마트 리스트 소유자에게 권한을 요청하세요.",
+     "save": "저장",
+     "saveAsNewSmartlist": "새 스마트 리스트로 저장",
+     "scriptRefused": "수식 또는 색상 규칙의 스크립트에 오류가 있어 리스트를 저장하지 못했습니다. 오류를 수정한 뒤 다시 저장하세요.",
+     "searchField": "필드 검색",
+     "smartListDeletedMessageTitle": "스마트 리스트를 삭제했습니다",
+     "smartlistCreatedMessageTitle": "스마트 리스트를 만들었습니다",
+     "smartlistSharedMessageDesc": "스마트 리스트 보기 \"{name}\" 항목을 선택한 사용자와 공유했습니다.",
+     "smartlistSharedMessageTitle": "스마트 리스트를 공유했습니다",
+     "smartlistUpdatedMessageTitle": "스마트 리스트를 업데이트했습니다",
+     "tabMenuActions": {
+      "export": "내보내기",
+      "markAsDefault": "기본값으로 설정"
+     },
+     "unSelectAll": "전체 선택 해제",
+     "unsavedChangesTitle": "스마트 리스트 '{name}'에 저장하지 않은 변경 사항이 있습니다",
+     "viewSettingsChangedInfo": "보기 설정 변경됨: 레이아웃, 동적 열 또는 색상"
+    },
+    "editSearchableFields": "검색 가능 필드 편집",
+    "emptyState": {
+     "editFilters": "필터 편집",
+     "filtersText": "필터를 변경하거나 제거해 보세요.",
+     "filtersTitle": "이 필터에 맞는 {objectName} 항목이 없습니다",
+     "searchTitle": "“{search}” 검색 결과가 없습니다"
+    },
+    "filters": {
+     "active": "{count}개 적용 중",
+     "addCondition": "조건 추가",
+     "addFilter": "필터 추가",
+     "addOrGroup": "OR 그룹 추가",
+     "and": "그리고",
+     "apply": "필터 적용",
+     "applyHint": "적용 (⌘ Enter)",
+     "cancel": "취소",
+     "clearAll": "모두 지우기",
+     "close": "닫기",
+     "commaValues": "쉼표로 구분한 값",
+     "date": "날짜",
+     "day": "일",
+     "deleteGroup": "그룹 삭제",
+     "direction": "방향",
+     "duplicate": "복제",
+     "duplicateCondition": "조건 복제",
+     "duplicateGroup": "그룹 복제",
+     "emptyHint": "조건을 추가해 리스트 범위를 좁히세요. 한 그룹 안의 조건은 모두 충족해야 하며, 그룹을 더 추가하면 그중 하나만 충족해도 됩니다.",
+     "emptyTitle": "적용된 필터가 없습니다",
+     "enterNumber": "숫자를 입력하세요",
+     "enterValue": "값을 입력하세요",
+     "field": "필드",
+     "from": "시작",
+     "group": "그룹 {n}",
+     "hintAll": "모든 조건을 충족하는 연락처",
+     "hintAny": "하나 이상의 그룹을 충족하는 연락처",
+     "matchAll": "다음 조건을 모두 충족",
+     "max": "최대",
+     "maximum": "최대",
+     "min": "최소",
+     "minimum": "최소",
+     "month": "개월",
+     "noFields": "일치하는 필드가 없습니다",
+     "number": "숫자",
+     "operator": "연산자",
+     "otherSection": "기타",
+     "otherValue": "기타 값",
+     "rangeAnd": "~",
+     "rangeReversed": "첫 번째 값은 두 번째 값보다 클 수 없습니다.",
+     "remove": "제거",
+     "removeCondition": "조건 제거",
+     "search": "검색…",
+     "searchFields": "필드 검색…",
+     "select": "선택…",
+     "selectDate": "날짜 선택",
+     "selectField": "필드 선택",
+     "selectValues": "{field} 선택",
+     "setCount": "{total}개 중 {done}개 설정됨",
+     "status": "상태",
+     "time": "시간",
+     "title": "필터",
+     "unit": "단위",
+     "value": "값",
+     "values": "값",
+     "where": "조건"
+    },
+    "formulas": {
+     "aiErrors": {
+      "checkFailed": "스크립트를 확인하지 못했습니다. 다시 시도하세요.",
+      "declined": "스크립트로는 할 수 없는 작업입니다. 다른 방식으로 설명해 보세요.",
+      "noValidScript": "작동하는 스크립트를 만들지 못했습니다. 다른 방식으로 설명해 보세요.",
+      "rateLimited": "요청이 너무 많습니다. 잠시 후 다시 시도하세요.",
+      "unchanged": "스크립트가 변경되지 않았습니다. 변경 내용을 다른 방식으로 설명해 보세요."
+     },
+     "aiTimeout": "수식 도우미의 응답이 지연되고 있습니다. 다시 시도하세요.",
+     "builder": {
+      "aiChecking": "확인 중…",
+      "aiCustomScript": "코드로 작성한 스크립트를 사용합니다.",
+      "aiDescribeColumn": "이 열 설명하기",
+      "aiDescribeInstead": "설명으로 작성하기",
+      "aiDescribeRule": "이 색상을 적용할 연락처를 설명하세요",
+      "aiDismiss": "닫기",
+      "aiFailed": "수식 도우미에 연결하지 못했습니다. 다시 시도하세요.",
+      "aiGenerate": "생성",
+      "aiModeCode": "코드",
+      "aiModeLabel": "작성 방법",
+      "aiNoFix": "제안할 수 있는 안전한 수정 방법이 없습니다. 원하는 동작을 설명해 보세요.",
+      "aiPlaceholderChange": "변경할 내용을 설명하거나 다시 설명하세요",
+      "aiPlaceholderColumn": "예: 마지막 활동 후 경과 일수, 30일이 지나면 빨간색",
+      "aiPlaceholderRule": "예: 최근 30일 동안 활동 없음",
+      "aiTry": "실행",
+      "aiUndo": "실행 취소",
+      "aiUpdate": "업데이트",
+      "aiUseFix": "수정 적용",
+      "aiViewCode": "코드 보기",
+      "aiWhatItsDoing": "동작 설명",
+      "aiWhatsWrong": "문제점",
+      "aiWriteYourself": "직접 작성하기",
+      "apply": "적용",
+      "askAiWorking": "작성 중…",
+      "cancel": "취소",
+      "clearSearch": "검색 지우기",
+      "close": "닫기",
+      "decimals": "소수 자릿수",
+      "decimalsAuto": "자동",
+      "delete": "열 삭제",
+      "deleteConfirm": "이 동적 열을 삭제하시겠습니까?",
+      "discard": "변경 취소",
+      "discardConfirm": "변경 사항을 버리시겠습니까?",
+      "editTitle": "동적 열 편집",
+      "errorAsync": "값을 바로 반환하세요. Promise와 비동기 코드는 지원하지 않습니다.",
+      "errorAt": "{line}행: {message}",
+      "errorBlocked": "이 브라우저에서는 수식을 실행할 수 없습니다.",
+      "errorCrashed": "수식 실행이 중단되었습니다: {message}",
+      "errorPolicy": "수식에서는 {name} 항목을 사용할 수 없습니다({line}행)",
+      "errorStopped": "실행 시간이 너무 길거나 두 번 비정상 종료되어 중단했습니다. 수식을 수정하거나 다시 실행하세요.",
+      "errorSyntax": "구문 오류: {message}",
+      "errorTimeout": "{s}초가 지나 중단했습니다. 끝나지 않는 반복문이 있는지 확인하세요.",
+      "errorTooLong": "너무 깁니다. {max}자 이내로 줄이세요.",
+      "examples": "예시",
+      "examplesHint": "예시를 선택하면 현재 수식이 대체됩니다. Ctrl+Z / ⌘Z로 되돌릴 수 있습니다.",
+      "failedRows": "연락처 {total}개 중 {n}개에서 실패했습니다. 첫 번째: {name}",
+      "fields": "필드",
+      "fixToApply": "오류를 수정해야 적용할 수 있습니다",
+      "footnote": "연락처 원본 데이터를 답으로 바꿔 보세요. 관심이 식어 가는 고객, VIP 고객, 거래별 가치 같은 것을 한눈에 볼 수 있습니다.",
+      "footnoteNote": "동적 열은 보기 전용이며 필터나 정렬에는 사용할 수 없습니다.",
+      "format": "출력 형식",
+      "formatAuto": "자동",
+      "formatAutoHint": "결과에 맞는 형식을 자동으로 선택합니다.",
+      "formatCheckbox": "체크박스",
+      "formatCheckboxHint": "예/아니요 결과를 체크된 상자 또는 빈 상자로 표시합니다. 예: 이메일 있음",
+      "formatCurrency": "통화",
+      "formatCurrencyHint": "숫자를 계정 통화 금액으로 표시합니다. 예: {example}",
+      "formatDate": "날짜",
+      "formatDateHint": "계정 날짜 형식으로 날짜를 표시합니다. 예: 2026년 11월 11일",
+      "formatLink": "링크",
+      "formatLinkHint": "새 탭에서 열리는 클릭 가능한 링크입니다.",
+      "formatNumber": "숫자",
+      "formatNumberHint": "정렬과 필터에 사용할 수 있는 숫자입니다. 예: 42 또는 3.5",
+      "formatPercent": "백분율",
+      "formatPercentHint": "숫자를 백분율로 표시합니다. 예: 25%",
+      "formatPill": "배지",
+      "formatPillHint": "짧은 색상 라벨로, 상태 표시에 적합합니다. 예: Hot, Warm, Cold",
+      "formatText": "텍스트",
+      "formatTextHint": "일반 텍스트를 그대로 표시합니다. 예: acme.com",
+      "formula": "수식",
+      "formulaHint": "필드는 row., 헬퍼 함수는 helpers.를 입력하세요",
+      "helpers": "헬퍼 함수",
+      "insertHint": "클릭하여 삽입",
+      "keep": "유지",
+      "keepEditing": "계속 편집",
+      "keyClose": "닫기",
+      "keyInsert": "삽입",
+      "keyNavigate": "이동",
+      "linkCancel": "취소",
+      "linkOpen": "링크 열기",
+      "linkTitle": "외부 링크를 여시겠습니까?",
+      "linkTrust": "{host} 링크는 다시 묻지 않기",
+      "namePlaceholder": "열 이름",
+      "nameRequired": "열 이름을 입력하세요.",
+      "nameTaken": "같은 이름의 열이 이미 있습니다.",
+      "newTitle": "새 동적 열",
+      "noMatch": "일치하는 필드 없음",
+      "noRecords": "미리 볼 연락처가 아직 없습니다",
+      "noValue": "값 없음",
+      "notApplied": "적용 안 됨",
+      "preview": "미리보기",
+      "previewError": "미리보기를 보려면 수식을 수정하세요",
+      "ranOn": "연락처 {n}개에 실행 ({ms} ms)",
+      "ranOnOne": "연락처 1개에 실행 ({ms} ms)",
+      "realRecords": "연락처",
+      "record": "연락처 {n}",
+      "runAgain": "다시 실행",
+      "running": "실행 중…",
+      "sampleRecord": "샘플",
+      "searchFields": "필드 검색",
+      "starter": "// 연락처마다 이 열에 표시할 값을 반환합니다.\n// row. 를 입력하면 필드 목록이 표시됩니다.\nreturn ",
+      "suggestFix": "수정 제안",
+      "suggestions": "제안",
+      "summaryEmpty": "빈 값 {n}개",
+      "summaryErrors": "오류 {n}개",
+      "summaryErrorsOne": "오류 1개",
+      "summaryValues": "값 {n}개",
+      "summaryValuesOne": "값 1개",
+      "untitled": "이름 없는 동적 열",
+      "yes": "예"
+     },
+     "create": "새 동적 열",
+     "customFields": "커스텀 필드",
+     "deleteAlsoRules": "이 열로 색을 지정하는 색상 규칙({count}개)에서도 제거됩니다. 대상 열이 없어진 셀 규칙은 삭제됩니다.",
+     "helpers": {
+      "currency": "숫자를 계정 통화 금액으로 표시합니다(예: $12.50). 금액이 없으면 비워 둡니다.",
+      "daysSince": "날짜 이후 지난 일수(정수) 또는 null입니다.",
+      "daysUntil": "날짜까지 남은 일수(정수) 또는 null입니다.",
+      "includes": "목록 항목 중 값과 같은 것이 있거나 텍스트에 값이 포함되어 있으면 참입니다. 대소문자는 구분하지 않습니다.",
+      "isEmpty": "값이 없거나 텍스트·목록·객체가 비어 있으면 참입니다.",
+      "join": "목록을 구분자로 연결한 텍스트입니다.",
+      "link": "새 탭에서 열리는 링크입니다. 웹 주소, 이메일, 전화번호를 사용할 수 있습니다.",
+      "number": "숫자 또는 null입니다. \"1,200\", \"$80\", \"1e5\"를 숫자로 읽으며, 다른 단어가 섞인 텍스트는 null입니다.",
+      "pill": "색상 배지입니다: red, orange, amber, green, teal, blue, violet, pink, gray 중 하나 또는 #7c3aed 같은 16진수 색상.",
+      "round": "지정한 자릿수로 반올림한 숫자입니다.",
+      "text": "모든 값을 텍스트로 변환합니다. 목록과 객체는 연결됩니다."
+     },
+     "limit": "동적 열 최대 {n}개",
+     "menuTitle": "동적 열"
+    },
+    "freezeTooWide": "열을 더 고정할 공간이 부족합니다",
+    "freezeUpTo": "이 열까지 고정",
+    "frozenAlways": "항상 고정됨",
+    "inlineEdit": {
+     "addValue": "'{value}' 추가",
+     "createTag": "'{tag}' 만들기",
+     "dndUpdatedBy": "'{userName}'님이 {timestamp}에 업데이트함",
+     "duplicateEmail": "이미 이 연락처에 등록된 이메일입니다",
+     "duplicatePhone": "이미 이 연락처에 등록된 전화번호입니다",
+     "invalidEmail": "유효한 이메일 주소를 입력하세요",
+     "invalidPhone": "유효한 전화번호를 입력하세요",
+     "loading": "불러오는 중...",
+     "ownerRequired": "담당자는 변경만 할 수 있으며 비워 둘 수 없습니다",
+     "richTextLoadFailed": "내용을 불러오지 못했습니다",
+     "unableToSave": "변경 사항을 저장하지 못했습니다"
+    },
+    "listsLoad": {
+     "failed": "스마트 리스트를 불러오지 못했습니다.",
+     "retry": "다시 시도"
+    },
+    "newList": {
+     "blank": "빈 리스트",
+     "blankHint": "필터가 없는 “{all}” 리스트와 같습니다",
+     "copy": "현재 리스트 복사",
+     "copyHint": "“{name}”의 필터와 정렬을 그대로 사용합니다",
+     "copyName": "{name} 복사본",
+     "create": "스마트 리스트 만들기",
+     "defaultName": "새 스마트 리스트",
+     "name": "이름",
+     "startFrom": "시작 방식",
+     "title": "새 스마트 리스트"
+    },
+    "noRecordsFound": "{objectName} 항목을 찾을 수 없습니다",
+    "noSmartListsFound": "스마트 리스트를 찾을 수 없습니다",
+    "pageLoad": {
+     "failed": "리스트를 불러오지 못했습니다. 다시 시도하세요."
+    },
+    "preferences": "환경설정",
+    "preferencesTooltip": "환경설정",
+    "readOnlyColumn": "읽기 전용: 여기서 편집할 수 없습니다",
+    "rename": {
+     "action": "이름 변경",
+     "failed": "리스트 이름을 변경하지 못했습니다. 다시 시도하세요.",
+     "field": "스마트 리스트 이름",
+     "required": "리스트 이름을 입력하세요",
+     "tooLong": "{max}자 이하로 입력하세요"
+    },
+    "share": {
+     "access": "접근 권한",
+     "addUsers": "이름 또는 이메일로 사용자 추가",
+     "allAdded": "모든 사용자가 이미 추가되었습니다",
+     "discard": "변경 취소",
+     "discardTitle": "변경 사항을 버리시겠습니까?",
+     "emptyHint": "위에서 검색해 이 리스트를 열 수 있는 사용자를 추가하세요.",
+     "emptyTitle": "아직 추가된 사용자가 없습니다",
+     "everyone": "전체",
+     "everyoneFinal": "이 서브 계정의 모든 사용자가 리스트를 열고 편집할 수 있으며, 나중에 추가되는 사용자도 포함됩니다. 전체 공개한 리스트는 다시 비공개로 바꿀 수 없으므로 되돌릴 수 없습니다.",
+     "everyoneHint": "이 서브 계정의 모든 사용자",
+     "everyoneLocked": "이 리스트는 이 서브 계정의 모든 사용자에게 공유되어 있습니다. 전체 공개한 리스트는 다시 비공개로 바꿀 수 없습니다.",
+     "everyoneSummary": "이 서브 계정의 사용자 {count}명 전체 및 나중에 추가되는 사용자",
+     "hint": "이 스마트 리스트를 열고 편집할 수 있는 사용자를 선택하세요.",
+     "keepEditing": "계속 편집",
+     "loseAccess": "공유하고 나면 회원님은 이 리스트를 더 이상 볼 수 없습니다.",
+     "noUsers": "“{query}”와 일치하는 사용자가 없습니다",
+     "private": "비공개",
+     "privateHintAdmins": "관리자만",
+     "privateHintMe": "회원님만",
+     "privateHintOwner": "{name}님만",
+     "privateNote": "소유자만 열 수 있습니다. 관리자는 언제든 모든 스마트 리스트를 볼 수 있습니다.",
+     "remove": "{name} 제거",
+     "removeAll": "모두 제거",
+     "specific": "특정 사용자",
+     "specificHint": "선택한 사용자",
+     "specificNote": "추가한 사용자는 이 리스트를 보고 편집할 수 있습니다. 관리자는 모든 스마트 리스트에 접근할 수 있습니다.",
+     "title": "“{name}” 공유",
+     "unknownUser": "이전 사용자",
+     "unsaved": "저장하지 않은 변경 사항",
+     "users": "사용자",
+     "withAccess": "{count}명 접근 가능",
+     "you": "회원님"
+    },
+    "smartListPreferences": {
+     "allSmartLists": "전체",
+     "defaultSmartList": "기본 스마트 리스트",
+     "lastOpened": "마지막으로 연 스마트 리스트",
+     "rowHeight": {
+      "comfortable": "보통",
+      "compact": "좁게",
+      "spacious": "넓게"
+     },
+     "rowHeightLabel": "행 높이",
+     "rowStyle": {
+      "basic": "기본",
+      "striped": "줄무늬"
+     },
+     "rowStyleLabel": "행 스타일"
+    },
+    "unfreezeColumn": "열 고정 해제",
+    "viewMenu": {
+     "colors": "조건부 색상",
+     "formulas": "동적 열",
+     "viewOnly": "보기 전용"
+    },
+    "views": {
+     "allLoaded": "{total}개 중 {n}개 불러옴",
+     "availableViewTypes": "이 버전에서는 그리드, 칸반, 리스트 보기를 제공합니다.",
+     "collapseGroup": "그룹 접기",
+     "collapseStack": "스택 접기",
+     "columnMenu": "열 메뉴",
+     "expandGroup": "그룹 펼치기",
+     "expandStack": "스택 펼치기",
+     "grid": "그리드",
+     "group": "그룹",
+     "groupLoaded": "{n}/{total}",
+     "hiddenFields": "{n}개 숨김",
+     "hideFields": "필드 숨기기",
+     "kanban": "칸반",
+     "kanbanBoard": "칸반 보드",
+     "kanbanNeedsOption": "칸반 보기에는 {option} 설정이 필요합니다",
+     "listNeedsOption": "리스트 보기에는 {option} 설정이 필요합니다",
+     "loadFailed": "데이터를 불러오지 못했습니다",
+     "loadMore": "더 보기",
+     "loading": "불러오는 중",
+     "loadingMore": "더 불러오는 중…",
+     "more": "+{n}개 더",
+     "noCards": "카드 없음",
+     "noFieldsMatch": "일치하는 필드가 없습니다",
+     "noMatches": "일치 항목 없음",
+     "noSort": "적용된 정렬 없음",
+     "noSortHint": "하나 이상의 필드를 기준으로 행을 정렬하세요.",
+     "pagination": "페이지 이동",
+     "previous": "이전",
+     "rowsPerPage": "페이지당 행 수",
+     "searchFields": "필드 찾기",
+     "selectAllOnPage": "이 페이지의 모든 행 선택",
+     "selectCard": "카드 선택",
+     "selectRow": "행 선택",
+     "showAll": "모두 표시",
+     "showing": "{from}–{to} / 총 {total}개",
+     "uncategorized": "미분류",
+     "viewOptions": "보기 옵션",
+     "viewTypeUnavailable": "\"{type}\" 보기 유형은 아직 사용할 수 없습니다",
+     "views": "보기"
+    }
    }
   },
   "formSurveyApp": {
@@ -76059,7 +77471,8 @@
     "utmTracking": "UTM 트래킹",
     "whenToSend": "언제 보내야 할까요?",
     "winningVariationFailed": "우승 변형 처리에 실패했습니다. 기술적 사유: {reason}",
-    "yourCompanyDomain": "예: yourcompany.com"
+    "yourCompanyDomain": "예: yourcompany.com",
+    "noMatchingResults": "일치하는 결과가 없습니다"
    },
    "chatBot": {
     "attachmentPreview": {
@@ -77035,7 +78448,8 @@
     "userLocations": "사용자 서브 계정",
     "verificationCode": "인증 코드",
     "website": "웹사이트",
-    "AMPM": "오전/오후"
+    "AMPM": "오전/오후",
+    "meetingLocationName": "미팅 장소 이름"
    },
    "defaultEmails": {
     "remove": "제거",
@@ -78273,7 +79687,8 @@
     "webFonts": "웹 글꼴",
     "welcomeGuide": "환영 및 빠른 시작 가이드",
     "yesDelete": "예, 삭제합니다",
-    "faq": "자주 묻는 질문"
+    "faq": "자주 묻는 질문",
+    "linkSelectionChanged": "선택한 텍스트가 바뀌었습니다. 이 창을 닫고 텍스트를 다시 선택한 뒤 시도하세요."
    },
    "emailCampaign": {
     "abTestTable": {
@@ -80429,7 +81844,8 @@
       "description": "메뉴, 온라인 주문, 예약, 테이블 관리 등이 포함됩니다.",
       "otherPlaceholder": "예: 포인트 적립 프로그램, 행사 예약",
       "needsStep": "손님 응대",
-      "pageTitle": "외식업"
+      "pageTitle": "외식업",
+      "needsStepSubtitle": "{business} 매장의 고객 응대 방식을 모두 선택하세요."
      },
      "fieldServices": {
       "description": "요청, 견적, 작업, 기술자 일정 및 경로 배정, 타임시트 등을 포함합니다.",
@@ -80438,7 +81854,8 @@
       "pageTitle": "현장 서비스 업종",
       "selectLabel": "현장 서비스",
       "title": "현장 서비스",
-      "needsStep": "작업"
+      "needsStep": "작업",
+      "needsStepSubtitle": "{business}에서 작업을 처리하는 방식을 모두 선택하세요."
      },
      "businessCoaching": {
       "description": "이벤트 티켓, 라이브 세션, 코스, 커뮤니티, 클라이언트 포털 등이 포함됩니다",
@@ -80495,7 +81912,8 @@
      "cta": "업종별 서브 계정 생성",
      "description": "서브 계정을 만들 때 고객의 업종을 선택하면, 그 비즈니스의 실제 운영 방식에 맞춘 작업 공간이 제공됩니다.",
      "title": "이제 업종에 맞춰 준비된 서브 계정을 만들 수 있습니다",
-     "dismiss": "닫기"
+     "dismiss": "닫기",
+     "learnMore": "자세히 알아보기"
     },
     "details": {
      "businessDescription": "이 서브 계정의 비즈니스 이름, 주소, 연락 방법을 추가하세요.",
@@ -80637,7 +82055,12 @@
     "cancel": "취소",
     "continue": "계속",
     "new": "신규",
-    "create": "만들기"
+    "create": "만들기",
+    "upgraded": {
+     "description": "{industries} 업종이 활성화되었습니다.",
+     "list": "{items} 및 {last}",
+     "title": "Founder 플랜을 이용 중입니다"
+    }
    },
    "locationList": {
     "columns": {
@@ -80819,7 +82242,8 @@
      "noResults": {
       "clear": "태그 필터 지우기 | 태그 필터 지우기",
       "descriptionAll": "아직 이 태그가 있는 서브 계정이 없습니다. | 아직 이 태그들이 있는 서브 계정이 없습니다.",
-      "descriptionPage": "이 페이지에는 이 태그가 있는 서브 계정이 없습니다. 다른 페이지를 보거나 필터를 지우세요. | 이 페이지에는 이 태그들이 있는 서브 계정이 없습니다. 다른 페이지를 보거나 필터를 지우세요."
+      "descriptionPage": "이 페이지에는 이 태그가 있는 서브 계정이 없습니다. 다른 페이지를 보거나 필터를 지우세요. | 이 페이지에는 이 태그들이 있는 서브 계정이 없습니다. 다른 페이지를 보거나 필터를 지우세요.",
+      "title": "이 태그에 대한 결과가 없습니다 | 이 태그들에 대한 결과가 없습니다"
      },
      "untagged": "태그 없음"
     },
@@ -82573,7 +83997,9 @@
      "subtitle": "몇 초 정도 걸립니다.",
      "title": "{name} 만드는 중",
      "titleIndustry": "{name} 설정 중",
-     "tools": "{needs}용 도구"
+     "tools": "{needs}용 도구",
+     "createdFromContacts": "연락처 정보로 서브 계정을 만들었습니다",
+     "opening": "워크스페이스 여는 중…"
     },
     "details": {
      "fields": {
@@ -82596,7 +84022,8 @@
       "sampleData": "이 서브 계정에 샘플 데이터 포함",
       "timezone": "시간대",
       "timezonePlaceholder": "시간대 선택",
-      "website": "웹사이트"
+      "website": "웹사이트",
+      "nichePlaceholder": "업종 선택"
      }
     },
     "invitePreview": {
@@ -82606,7 +84033,10 @@
      "retry": "다시 시도",
      "subtitle": "{business} 을(를) 만들 때 {name} 님이 받는 이메일입니다. 모든 신규 고객이 같은 환영 이메일을 받습니다.",
      "subtitleNoBusiness": "서브 계정을 만들 때 {name} 님이 받는 이메일입니다. 모든 신규 고객이 같은 환영 이메일을 받습니다.",
-     "title": "초대 이메일"
+     "title": "초대 이메일",
+     "loading": "이메일을 불러오는 중",
+     "frameTitle": "초대 이메일 미리보기",
+     "link": "이메일 미리보기"
     },
     "nameStep": {
      "agencyTooltip": "에이전시 자체용 서브 계정을 만듭니다. 초대하거나 청구할 고객이 없습니다.",
@@ -82619,7 +84049,9 @@
      "tagsHelp": "틈새 분야·도시·팀 등 원하는 기준으로 서브 계정을 묶으세요.",
      "tagsPlaceholder": "태그 추가",
      "tagsPlaceholderEmpty": "이름을 입력해 태그를 만드세요",
-     "title": "이름 및 업종"
+     "title": "이름 및 업종",
+     "createTagFailed": "태그를 만들지 못했습니다. 다시 시도하세요.",
+     "switchToClient": "고객으로 전환"
     },
     "needsStep": {
      "otherDescription": "그 밖에 필요한 것을 알려 주세요",
@@ -82628,7 +84060,10 @@
     "ownerStep": {
      "sendInvite": "지금 {name} 님에게 초대 이메일 보내기",
      "sendInviteNoName": "지금 초대 이메일 보내기",
-     "subtitleNoName": "업체를 운영하는 사람입니다."
+     "subtitleNoName": "업체를 운영하는 사람입니다.",
+     "inviteDescription": "비밀번호를 설정하고 로그인할 수 있는 링크를 보냅니다.",
+     "subtitle": "{name} 사업체를 운영하는 사람입니다.",
+     "title": "사업주"
     },
     "ready": {
      "createAnother": "서브 계정 하나 더 만들기",
@@ -82681,7 +84116,12 @@
      "subtitleManual": "내용을 확인하고 틀린 부분이 있으면 수정하세요.",
      "tagsLine": "태그: {tags}",
      "title": "검토",
-     "usage": "사용량"
+     "usage": "사용량",
+     "planChooseLater": "서브 계정을 만든 뒤에 선택합니다.",
+     "planRow": "플랜",
+     "sampleNotIncluded": "포함 안 됨",
+     "subtitleContacts": "연락처의 {name} 정보로 채웠습니다. 확인하고 잘못된 내용은 수정하세요.",
+     "subtitleGoogle": "Google의 {name} 정보로 채웠습니다. 확인하고 잘못된 내용은 수정하세요."
     },
     "search": {
      "contacts": "내 연락처",
@@ -82692,7 +84132,9 @@
      "noResults": "일치하는 항목이 없습니다",
      "resultsFromGoogle": "Google 검색 결과",
      "sourceLabel": "검색 출처",
-     "useAsNewName": "“{query}” 을(를) 새 업체명으로 사용"
+     "useAsNewName": "“{query}” 을(를) 새 업체명으로 사용",
+     "failed": "지금은 검색을 사용할 수 없습니다. 정보를 직접 입력하세요.",
+     "label": "사업체 찾기"
     },
     "setup": {
      "actionFailed": "문제가 발생했습니다. 다시 시도해 주세요.",
@@ -82727,14 +84169,20 @@
       "setMarkups": "마크업 설정",
       "setMarkupsAction": "마크업 설정",
       "setMarkupsDescription": "{name} 님이 비용을 부담할 항목을 고르고 마크업을 설정하세요.",
-      "yourClient": "내 고객"
+      "yourClient": "내 고객",
+      "clientAddsCardDescription": "{name} 님이 카드를 등록하면 사용량 과금이 시작됩니다. 그 전까지 {business} 계정의 이용이 제한될 수 있습니다."
      },
      "title": "{name} 설정",
      "toast": {
       "createdAgency": "에이전시 서브 계정이 준비되었습니다.",
       "createdInvited": "{name} 님에게 초대 이메일을 보냈습니다.",
-      "createdNotInvited": "준비되면 {name} 님에게 초대를 보내세요."
-     }
+      "createdNotInvited": "준비되면 {name} 님에게 초대를 보내세요.",
+      "createdTitle": "서브 계정이 생성되었습니다",
+      "completeBody": "{name} 님이 카드를 등록했습니다. 사용량 과금이 시작되었습니다.",
+      "completeTitle": "설정 완료"
+     },
+     "createdToday": "오늘 생성됨",
+     "reminderSent": "리마인더를 보냈습니다"
     },
     "snapshot": {
      "all": "모든 스냅샷",
@@ -82746,7 +84194,8 @@
      "subtitle": "새 서브 계정에 복사할 스냅샷을 선택하세요. 스냅샷의 페이지·자동화·설정이 함께 복사됩니다.",
      "tabs": {
       "agency": "내 스냅샷",
-      "template": "스냅샷 템플릿 ({count})"
+      "template": "스냅샷 템플릿 ({count})",
+      "imported": "가져온 스냅샷"
      }
     },
     "start": {
@@ -82760,7 +84209,105 @@
      "snapshotDescription": "미리 만들어진 퍼널·워크플로우·파이프라인으로 시작합니다. 나중에 추가할 수도 있습니다.",
      "snapshotTitle": "스냅샷 사용",
      "subtitle": "처음부터 시작하거나, 스냅샷을 사용하거나, 고객 업종에 맞춘 설정을 사용하세요.",
-     "title": "서브 계정 만들기"
+     "title": "서브 계정 만들기",
+     "accountType": {
+      "label": "계정 유형",
+      "regular": "일반 계정",
+      "regularDescription": "직접 관리하며 플랜이 필요 없습니다",
+      "saas": "SaaS 계정",
+      "saasDescription": "고객이 에이전시의 플랜을 구독합니다"
+     },
+     "assets": {
+      "calendars": "캘린더",
+      "customFields": "커스텀 필드",
+      "customValues": "커스텀 값",
+      "emailTemplates": "이메일 템플릿",
+      "forms": "폼",
+      "funnels": "퍼널",
+      "pipelines": "파이프라인",
+      "surveys": "설문",
+      "tags": "태그",
+      "triggerLinks": "트리거 링크",
+      "websites": "웹사이트",
+      "workflows": "워크플로우"
+     },
+     "browseDescription": "내 라이브러리, 가져온 스냅샷, 업종별 하이퍼클래스 템플릿",
+     "browseTitle": "모든 스냅샷 둘러보기",
+     "cancel": "취소",
+     "cta": {
+      "blank": "빈 계정으로 계속",
+      "browse": "스냅샷 둘러보기",
+      "industry": "{name} 업종으로 계속",
+      "none": "계속",
+      "snapshot": "이 스냅샷으로 계속"
+     },
+     "features": {
+      "automation": "자동화",
+      "calendars": "캘린더",
+      "contacts": "연락처",
+      "conversations": "대화",
+      "forms": "폼",
+      "funnels": "퍼널",
+      "marketing": "마케팅",
+      "opportunities": "기회",
+      "payments": "결제",
+      "reporting": "리포팅",
+      "reputation": "평판",
+      "websites": "웹사이트 빌더"
+     },
+     "goTo": "자주 쓰는 항목",
+     "highLevelTemplate": "하이퍼클래스 템플릿",
+     "importedSnapshot": "가져온 스냅샷",
+     "lastUsed": "마지막 사용: {when}",
+     "mySnapshot": "내 스냅샷",
+     "preview": {
+      "assetsLoading": "구성 내용을 확인하는 중…",
+      "billing": "청구",
+      "blankBody": "아무것도 미리 설정되지 않은 하이퍼클래스 기본 작업 공간입니다. 이 고객에게 완전히 맞춤화된 구성이 필요할 때 적합합니다.",
+      "blankTitle": "원하는 대로 구성하는 빈 계정",
+      "coreFeatures": "하이퍼클래스의 모든 핵심 기능 포함",
+      "customValuesTip": "불러온 뒤 커스텀 값을 업데이트해 고객에게 맞게 바꾸세요.",
+      "features": "기능",
+      "howItWorks": "이 계정의 운영 방식",
+      "imported": "가져온 스냅샷",
+      "importedDescription": "다른 에이전시나 업체가 공유한 구성입니다.",
+      "includedEverywhere": "모든 서브 계정에 포함",
+      "industryTitle": "첫날부터 바로 쓸 수 있는 {name} 작업 공간",
+      "lastUpdated": "마지막 업데이트: {date}",
+      "libraryBody": "이름이나 고객의 업종으로 검색하고, 불러오기 전에 구성 내용을 미리 확인하세요.",
+      "libraryEyebrow": "스냅샷 라이브러리",
+      "libraryTitle": "모든 스냅샷을 한곳에서",
+      "moreFeatures": "+{count}개 더 보기",
+      "mySnapshots": "내 스냅샷",
+      "mySnapshotsDescription": "내 서브 계정에서 저장한 구성입니다.",
+      "notLockedIn": "나중에 바꿀 수 있습니다. 계정 스냅샷에서 언제든 이 계정에 스냅샷을 불러올 수 있습니다.",
+      "notSnapshotBody": "업종별 작업 공간은 고객에게 보이는 도구 자체를 바꿉니다. 스냅샷은 기본 작업 공간에 미리 만든 자산을 추가합니다.",
+      "notSnapshotTitle": "스냅샷과는 다릅니다.",
+      "placeholderDescription": "업종, 스냅샷 또는 빈 계정을 선택하면 고객이 받게 될 구성을 확인할 수 있습니다.",
+      "placeholderDescriptionNoIndustry": "스냅샷 또는 빈 계정을 선택하면 고객이 받게 될 구성을 확인할 수 있습니다.",
+      "placeholderTitle": "여기에 미리보기가 표시됩니다",
+      "regularBilling": "고객 구독이 없습니다. 요금은 원하는 방식으로 직접 청구합니다.",
+      "regularFeatures": "고객이 볼 수 있는 항목은 사용자 권한으로 정합니다.",
+      "regularIntro": "고객을 대신해 이 계정을 운영합니다. 고객이 구매할 플랜은 없습니다.",
+      "regularSwitch": "언제든 SaaS 계정으로 전환할 수 있습니다.",
+      "regularUsage": "통화, 문자, 이메일 비용은 고객에게 재청구하지 않는 한 에이전시가 부담합니다.",
+      "saasBilling": "고객이 에이전시의 SaaS 플랜 중 하나를 구독합니다.",
+      "saasFeatures": "고객의 플랜에 따라 사용할 수 있는 도구가 정해집니다.",
+      "saasIntro": "고객이 에이전시에 구독료를 내며, 플랜에 따라 사용할 수 있는 기능이 정해집니다.",
+      "saasUsage": "통화, 문자, 이메일 비용을 고객에게 재청구할 수 있습니다.",
+      "showAll": "{count}개 모두 보기",
+      "showLess": "접기",
+      "snapshotBody": "검증된 구성을 몇 초 만에 고객 계정에 복사합니다. 다시 만들거나 복사해 붙여넣을 필요가 없습니다.",
+      "templates": "하이퍼클래스 템플릿",
+      "templatesDescription": "하이퍼클래스가 업종별로 준비한 기본 구성입니다.",
+      "usage": "사용량",
+      "whatClientGets": "고객이 받게 되는 구성",
+      "whatsInside": "구성 내용"
+     },
+     "recommended": "추천",
+     "snapshotGroup": "스냅샷으로 시작",
+     "snapshotGroupDescription": "이미 완성해 둔 구성을 재사용하거나 하이퍼클래스 라이브러리의 구성을 가져와 쓰세요.",
+     "usedFor": "서브 계정 {count}개에 사용됨 | 서브 계정 {count}개에 사용됨"
     },
     "validation": {
      "blockedPhone": "이 지역의 전화번호는 사용할 수 없습니다. 다른 번호를 입력하세요.",
@@ -82770,20 +84317,24 @@
      "invalidPhone": "선택한 국가에 맞는 유효한 전화번호를 입력하세요",
      "lettersOnly": "문자만 입력하세요",
      "otherNeed": "그 밖에 필요한 것을 입력하거나 '기타' 선택을 해제하세요",
-     "required": "필수 입력 항목입니다"
+     "required": "필수 입력 항목입니다",
+     "blockedEmail": "이 지역의 이메일 주소는 사용할 수 없습니다. 다른 이메일을 입력하세요."
     },
     "wizard": {
      "actions": {
       "back": "뒤로",
       "cancel": "취소",
-      "next": "다음"
+      "next": "다음",
+      "create": "서브 계정 만들기"
      },
      "close": "닫기",
      "steps": {
       "label": "단계",
       "name": "이름 및 업종",
       "review": "검토",
-      "snapshot": "스냅샷"
+      "snapshot": "스냅샷",
+      "business": "사업체 정보",
+      "owner": "사업주"
      },
      "title": "새 서브 계정",
      "titleIndustry": "새 {industry} 서브 계정"
@@ -84209,7 +85760,32 @@
     "filterIs": "다음과 같음",
     "deletedLostReason": "삭제된 고객전환실패 사유",
     "primaryContactTags": "주 {contact}의 태그",
-    "or": "또는"
+    "or": "또는",
+    "stageTimeColumns": {
+     "cumulativeTimeIn": "\"{stage}\" 단계 누적 체류 시간",
+     "dateEntered": "\"{stage}\" 단계 진입일(최근) ({timezone})",
+     "day": "{n}일",
+     "days": "{n}일",
+     "group": "단계 체류 시간",
+     "hour": "{n}시간",
+     "hours": "{n}시간",
+     "latestTimeIn": "\"{stage}\" 단계 최근 체류 시간",
+     "minute": "{n}분",
+     "minutes": "{n}분",
+     "second": "{n}초",
+     "seconds": "{n}초",
+     "timeInCurrentStage": "현재 단계 체류 시간"
+    },
+    "stageTimeFilter": {
+     "from": "시작",
+     "invalidRange": "첫 번째 값은 두 번째 값보다 클 수 없습니다",
+     "isBetween": "범위 내",
+     "lastTimeInStage": "단계 내 최근 체류 시간",
+     "required": "값을 입력하세요",
+     "selectStage": "단계 선택",
+     "tooLarge": "{max} 이하로 입력하세요",
+     "totalTimeInStage": "단계 총 체류 시간"
+    }
    },
    "paymentsModal": {
     "actions": "작업",
@@ -88625,7 +90201,11 @@
       "createMessage": "지금 QR 코드를 만드세요",
       "modalTitle": "QR 코드 편집기",
       "qrName": "QR 이름",
-      "switchModeDescription": "편집기 모드를 바꾸면 추가한 구성 요소의 레이아웃, 배치, 위치가 흐트러집니다. 계속하시겠습니까?"
+      "switchModeDescription": "편집기 모드를 바꾸면 추가한 구성 요소의 레이아웃, 배치, 위치가 흐트러집니다. 계속하시겠습니까?",
+      "alerts": {
+       "switchModeDescription": "편집기 모드를 바꾸면 추가한 구성 요소의 레이아웃, 배치, 위치가 흐트러집니다. 계속하시겠습니까?",
+       "switchModeTitle": "편집기 모드 전환 알림"
+      }
      },
      "redirectMsg": "평판 관리 설정의 새 위치는 여기에서 확인하세요",
      "reviewLinkBalancing": {
@@ -95170,7 +96750,9 @@
      "empty": "발견된 활동 로그가 없습니다",
      "headerTitle": "활동 로그",
      "preparingReport": "리포트 준비 중",
-     "preparingReportDescription": "몇 분 정도 걸릴 수 있습니다"
+     "preparingReportDescription": "몇 분 정도 걸릴 수 있습니다",
+     "copyLocationId": "서브 계정 ID 복사",
+     "copyPlanId": "플랜 ID 복사"
     },
     "preview": {
      "activityLastMonth": "지난달 활동",
@@ -95239,7 +96821,9 @@
      "offerDiscountHint": "사용자가 취소하려 할 때 할인 제공",
      "otherAlwaysIncluded": "\"기타\" 항목은 자유 입력용으로 항상 포함됩니다.",
      "redirectExternalDesc": "기본 흐름 대신 직접 만든 커스텀 취소 페이지를 사용합니다.",
-     "redirectExternalTitle": "외부 페이지로 리디렉션"
+     "redirectExternalTitle": "외부 페이지로 리디렉션",
+     "deleteReason": "사유 삭제",
+     "editReason": "사유 수정"
     }
    },
    "categories": {
@@ -95642,7 +97226,8 @@
      "empty": "발견된 활동 로그가 없습니다",
      "headerTitle": "활동 로그",
      "preparingReport": "리포트 준비 중",
-     "preparingReportDescription": "몇 분 정도 걸릴 수 있습니다"
+     "preparingReportDescription": "몇 분 정도 걸릴 수 있습니다",
+     "copyLocationId": "서브 계정 ID 복사"
     },
     "settings": {
      "addNewReasonPlaceholder": "새 사유 추가",
@@ -95659,7 +97244,9 @@
      "headerTitle": "플랜 다운그레이드 설정",
      "manageReason": "다운그레이드 사유 관리",
      "notSupportedV2": "V2 플랜 구독자는 아직 지원되지 않습니다.",
-     "offerDiscountHint": "다운그레이드를 시도하는 사용자에게 할인 제공"
+     "offerDiscountHint": "다운그레이드를 시도하는 사용자에게 할인 제공",
+     "deleteReason": "사유 삭제",
+     "editReason": "사유 수정"
     }
    },
    "emailTemplates": {
@@ -98205,7 +99792,8 @@
      "undo": "실행 취소",
      "variables": "커스텀 값",
      "wordCount": "{count}단어",
-     "wordLimit": "{count}/{limit} 단어"
+     "wordLimit": "{count}/{limit} 단어",
+     "agentOptimizer": "에이전트 최적화 도구"
     },
     "publish": "저장",
     "publishFailed": "저장하지 못했습니다",
@@ -101432,7 +103020,16 @@
      "waitTimeTooltip": "봇은 연락처에 회신하기 전에 이 시간만큼 기다립니다. 이 시간 동안 봇은 모든 메시지를 모아서 한 번에 응답할 수 있습니다.",
      "additionalSettings": "추가 설정",
      "whatsappTypingIndicator": "WhatsApp에 입력 중 표시",
-     "whatsappTypingIndicatorTooltip": "봇이 답장을 준비하는 동안 연락처의 WhatsApp에 \"입력 중…\"이 표시됩니다. 이 표시가 나타나면 WhatsApp에서 연락처의 메시지가 읽음으로 처리됩니다. 누군가 답장할 때까지 메시지를 읽지 않음 상태로 두려면 이 설정을 끄세요."
+     "whatsappTypingIndicatorTooltip": "봇이 답장을 준비하는 동안 연락처의 WhatsApp에 \"입력 중…\"이 표시됩니다. 이 표시가 나타나면 WhatsApp에서 연락처의 메시지가 읽음으로 처리됩니다. 누군가 답장할 때까지 메시지를 읽지 않음 상태로 두려면 이 설정을 끄세요.",
+     "optimizerTrial": {
+      "loadFailed": "최적화 테스트 봇을 불러오지 못했습니다",
+      "loadFailedDescription": "최적화 테스트 봇을 불러오지 못했습니다. 다시 시도하세요.",
+      "loading": "최적화 테스트 봇 불러오는 중",
+      "openFailed": "에이전트 최적화 도구를 열지 못했습니다. 다시 시도하세요.",
+      "productionRefreshRequired": "운영 환경 변경 사항이 적용되었습니다. 페이지를 새로고침해 빌더를 업데이트하세요.",
+      "retry": "다시 시도",
+      "saveFailed": "에이전트 최적화 도구를 열기 전에 에이전트를 저장하세요. 오류가 있으면 확인한 뒤 다시 시도하세요."
+     }
     },
     "chatBuilder": {
      "actionTypes": {
@@ -104074,7 +105671,9 @@
      "windowsName": "Windows용 데스크톱 앱",
      "windowsVersion": "Windows 10 이상",
      "close": "닫기",
-     "downloadCta": "다운로드"
+     "downloadCta": "다운로드",
+     "macOSVersion": "macOS 11 이상",
+     "noDownloadAvailable": "아직 이 앱의 다운로드 파일이 없습니다."
     }
    },
    "confirm": {
@@ -104085,7 +105684,8 @@
    "cropper": {
     "apply": "자르기 적용",
     "cropping": "자르는 중...",
-    "hint": "{size}에 맞게 자르기 영역을 조정하세요"
+    "hint": "{size}에 맞게 자르기 영역을 조정하세요",
+    "title": "{label} 자르기"
    },
    "discovery": {
     "clientPromotion": {
@@ -104110,7 +105710,14 @@
     "imagePlaceholderHint": "캐릭터, 마스코트 또는 일러스트 · 600 x 800 크기로 조정됩니다",
     "subtitleHint": "로그인 화면에서 제목 아래에 표시되는 텍스트",
     "titleLabel": "제목",
-    "subtitleLabel": "부제목"
+    "subtitleLabel": "부제목",
+    "appNamePlaceholder": "예: 우리 가게 앱",
+    "backgroundImage": "배경 이미지",
+    "backgroundImageHint": "선택 사항 · 3840 x 2160 크기로 잘립니다",
+    "imagePlaceholder": "이미지 자리 표시",
+    "subtitlePlaceholder": "예: 웹 브라우저에서 로그인한 뒤 이 화면으로 다시 돌아옵니다.",
+    "titleHint": "로그인 화면의 큰 제목",
+    "titlePlaceholder": "예: 영업과 마케팅에 필요한 모든 도구를 한곳에서"
    },
    "header": {
     "subtitle": "화이트라벨 데스크톱 앱을 구성합니다",
@@ -104141,7 +105748,14 @@
     "validationError": "유효성 검사 오류",
     "buildConfirm": "빌드",
     "error": "오류",
-    "uploadingInfo": "업로드 중"
+    "uploadingInfo": "업로드 중",
+    "buildConfirmMessage": "빌드를 시작하면 앱 이름과 아이콘을 변경할 수 없습니다. 진행하기 전에 설정을 다시 한번 확인하세요.",
+    "buildInProgress": "빌드가 진행 중입니다. 빌드가 끝날 때까지 변경 사항을 저장할 수 없습니다.",
+    "buildWarning": "빌드 후에는 앱 이름과 아이콘이 영구적으로 고정됩니다.",
+    "loadError": "기존 데이터를 불러오지 못했습니다. 새로고침한 뒤 다시 시도하세요.",
+    "resetWarning": "초기화는 한 번만 할 수 있습니다. 다음 빌드 후에는 앱 이름과 아이콘이 영구적으로 고정됩니다.",
+    "uploadReuploadMessage": "일부 이미지를 업로드하지 못했습니다. 다시 업로드한 뒤 시도하세요.",
+    "uploadsInProgress": "이미지를 아직 업로드하는 중입니다."
    },
    "preview": {
     "appIconAlt": "앱 아이콘",
@@ -104155,7 +105769,10 @@
     "yourAppName": "앱 이름",
     "yourLogo": "로고",
     "valid": "유효함",
-    "labelSubtitle": "부제목"
+    "labelSubtitle": "부제목",
+    "defaultSubtitle": "웹 브라우저에서 로그인한 뒤 이 화면으로 다시 돌아옵니다.",
+    "labelBackgroundImage": "배경 이미지",
+    "labelTitleBar": "앱 이름(제목 표시줄)"
    },
    "status": {
     "buildingMessage": "최초 1회만 진행됩니다. 약 24시간 후에 다시 확인하세요. 다운로드 링크가 여기에 표시됩니다.",
@@ -104176,7 +105793,14 @@
     "stepSubmitted": "요청이 제출되었습니다",
     "downloadsSection": "다운로드",
     "promotionRecommended": "추천",
-    "tab": "상태"
+    "tab": "상태",
+    "copyLink": "링크 복사",
+    "downloadMac": "macOS용 다운로드",
+    "draftMessage": "설정을 저장했습니다. 준비되면 앱 빌드를 누르세요.",
+    "lockedAfterPublishing": "게시 후 고정됨",
+    "promotionEmptyHint": "고객에게 다운로드 안내가 표시되지 않습니다. 언제든 켤 수 있습니다.",
+    "stepBuilding": "앱 빌드 중",
+    "stepReady": "다운로드 준비 완료"
    },
    "theme": {
     "backgroundColor": "배경색",
@@ -104205,7 +105829,9 @@
     "gradient": "그라데이션",
     "gradientStart": "시작",
     "heading": "테마",
-    "gradientEnd": "끝"
+    "gradientEnd": "끝",
+    "customizeColors": "색상 개별 설정",
+    "stopColor": "그라데이션 색상"
    },
    "upload": {
     "autoFitHint": "대상 영역에 맞게 크기가 조정됩니다",
@@ -104224,7 +105850,11 @@
    "validation": {
     "appNameInvalidChars": "영문자, 숫자, 공백, 하이픈, 마침표, 밑줄만 사용할 수 있습니다",
     "maxChars": "최대 {max}자",
-    "required": "{field}은(는) 필수입니다"
+    "required": "{field}은(는) 필수입니다",
+    "appNameMustEndAlphanumeric": "앱 이름은 문자나 숫자로 끝나야 합니다",
+    "appNameMustStartAlphanumeric": "앱 이름은 문자나 숫자로 시작해야 합니다",
+    "appNameReserved": "Windows에서 예약된 이름이라 사용할 수 없습니다",
+    "mustBeImage": "이미지 파일만 사용할 수 있습니다"
    },
    "featureDiscovery": {
     "framework": {
@@ -104364,7 +105994,18 @@
     "assetsTab": "자산",
     "current": "현재",
     "old": "이전",
-    "removed": "제거됨"
+    "removed": "제거됨",
+    "refreshReviewAdd": "추가",
+    "refreshReviewAddCount": "{count}개 추가",
+    "refreshReviewApplyHint": "새로고침을 클릭하면 변경 사항이 적용됩니다.",
+    "refreshReviewRemove": "제거",
+    "refreshReviewRemoveCount": "{count}개 제거",
+    "refreshReviewUpdate": "업데이트",
+    "refreshReviewUpdateCount": "{count}개 업데이트",
+    "reviewSummary": "검토 요약",
+    "snapshotLoadingAlt": "스냅샷 불러오는 중",
+    "synced": "동기화됨",
+    "versionDetailTitle": "버전 기록 상세 - {name}"
    },
    "common": {
     "blankSnapshot": "빈 스냅샷",
@@ -104446,7 +106087,11 @@
     "found": "있음",
     "gridView": "그리드 보기",
     "listView": "목록 보기",
-    "load": "불러오기"
+    "load": "불러오기",
+    "below": "아래",
+    "moreActions": "작업 더 보기",
+    "refresh": "새로고침",
+    "yesDelete": "예, 삭제합니다"
    },
    "conflictStage": {
     "calendarGroups": "캘린더 그룹",
@@ -104502,7 +106147,8 @@
     "snapshotCreationSuccessDescription": "스냅샷 생성을 시작했습니다",
     "snapshotNamePlaceholder": "스냅샷 이름",
     "creationSuccessTitle": "성공",
-    "snapshotCreationSuccessTitle": "성공"
+    "snapshotCreationSuccessTitle": "성공",
+    "progress": "진행률"
    },
    "datePicker": {
     "endDate": "종료일",
@@ -104535,7 +106181,9 @@
     "details": "상세 정보",
     "editSnapshot": "편집",
     "save": "저장",
-    "saveSuccess": "성공"
+    "saveSuccess": "성공",
+    "notificationPreferences": "알림 설정",
+    "snapshot": "스냅샷"
    },
    "importedSnapshots": {
     "INVALID_AGENCY_RESTRICTED_SHARE_LINK": {
@@ -104559,14 +106207,16 @@
      "title": "공유 링크를 찾을 수 없습니다"
     },
     "SNAPSHOT_IS_BEING_PREPARED": {
-     "description": "이 링크의 스냅샷을 아직 준비하고 있습니다. 잠시 후 다시 시도하세요."
+     "description": "이 링크의 스냅샷을 아직 준비하고 있습니다. 잠시 후 다시 시도하세요.",
+     "title": "스냅샷을 준비하고 있습니다"
     },
     "assetProtectionEnabledDescription": "이 스냅샷의 자산은 재배포할 수 없습니다.",
     "assetProtectionEnabledTitle": "자산 보호가 활성화되어 있습니다.",
     "backToSnapshots": "스냅샷으로 돌아가기",
     "description": "가져온 스냅샷이 여기에 표시됩니다",
     "importErrorDefault": {
-     "title": "스냅샷 가져오기 - 오류"
+     "title": "스냅샷 가져오기 - 오류",
+     "description": "문제가 발생했습니다. 다시 시도하세요."
     },
     "importErrorForbidden": {
      "description": "스냅샷을 가져올 권한이 없습니다. 계속하려면 에이전시 관리자에게 문의하세요.",
@@ -104592,22 +106242,41 @@
     "useCustomName": "사용자 지정 이름 사용",
     "autoImport": {
      "importFailed": {
-      "title": "스냅샷을 가져오지 못했습니다"
+      "title": "스냅샷을 가져오지 못했습니다",
+      "continue": "스냅샷 없이 계속",
+      "description": "계정은 준비되었지만 {snapshot} 스냅샷을 가져오지 못했습니다. 지금 다시 시도하거나 나중에 스냅샷 링크를 다시 여세요."
      },
      "invalidLocation": {
       "cancel": "취소",
-      "title": "이 서브 계정을 찾을 수 없습니다"
+      "title": "이 서브 계정을 찾을 수 없습니다",
+      "description": "이 링크의 서브 계정이 없거나 내 에이전시 소속이 아니어서 {snapshot} 스냅샷을 가져오지 못했습니다. 에이전시에 직접 가져올 수는 있습니다.",
+      "importManually": "직접 가져오기"
      },
      "loadTimeout": {
-      "goToAccount": "계정으로 이동"
+      "goToAccount": "계정으로 이동",
+      "description": "평소보다 시간이 오래 걸리고 있습니다. 나머지 작업은 백그라운드에서 마무리됩니다.",
+      "title": "계정을 준비하고 있습니다"
      },
      "loadingAriaLabel": "계정 설정 중",
      "setup": {
       "description": "{agent} 로 {account} 을(를) 준비하는 중입니다. 몇 초 정도 걸립니다.",
       "descriptionNoLocation": "{agent} 로 계정을 준비하는 중입니다. 몇 초 정도 걸립니다.",
-      "fallbackLocation": "내 계정"
-     }
-    }
+      "fallbackLocation": "내 계정",
+      "importing": "스냅샷 가져오는 중…",
+      "loading": "{location} 계정에 불러오는 중…",
+      "loadingGeneric": "스냅샷 불러오는 중…",
+      "ready": "계정이 준비되었습니다. 이동하는 중…",
+      "step": "{total}단계 중 {current}단계",
+      "title": "계정 설정 중"
+     },
+     "loadFailed": {
+      "continue": "불러오지 않고 계속",
+      "description": "{snapshot} 스냅샷을 가져왔지만 {location} 계정에 불러오지 못했습니다. 지금 다시 시도하거나 나중에 계정 스냅샷 → 가져온 스냅샷에서 불러오세요.",
+      "title": "스냅샷을 불러오지 못했습니다"
+     },
+     "tryAgain": "다시 시도"
+    },
+    "customNamePlaceholder": "스냅샷 이름 입력"
    },
    "linkedAssets": {
     "calendarGroups": "캘린더 그룹",
@@ -104658,7 +106327,9 @@
     "sms": "스냅샷 푸시 완료 SMS",
     "title": "알림 및 환경설정",
     "typeOfNotification": "알림 유형",
-    "typeToSearchAdmins": "관리자를 검색하려면 입력하세요"
+    "typeToSearchAdmins": "관리자를 검색하려면 입력하세요",
+    "description": "이 스냅샷의 알림 및 기타 환경설정을 지정하세요",
+    "digestEnable": "일일 요약에 포함"
    },
    "progressBar": {
     "description": "서브 계정에서 자산을 불러오는 중",
@@ -104794,14 +106465,20 @@
     "conflictsDescription": "충돌하는 데이터 처리",
     "conflictsTitle": "충돌",
     "found": "있음",
-    "whatsappTemplatesTooltip": "서브 계정의 기본 WhatsApp 계정 템플릿만 포함되며, 각 서브 계정의 기본 WhatsApp 계정으로 불러옵니다."
+    "whatsappTemplatesTooltip": "서브 계정의 기본 WhatsApp 계정 템플릿만 포함되며, 각 서브 계정의 기본 WhatsApp 계정으로 불러옵니다.",
+    "dependenciesFilter": "종속 항목",
+    "filterAvailable": "사용 가능",
+    "noAvailableSubAccountsFound": "사용 가능한 서브 계정이 없습니다.",
+    "pushInProgressTitle": "이미 푸시가 진행 중입니다",
+    "pushSnapshot": "스냅샷 푸시"
    },
    "pushSnapshotActions": {
     "copy": "공유 링크 복사",
     "delete": "공유 링크 삭제",
     "edit": "공유 링크 편집",
     "modal": {
-     "description": "이 공유 링크를 삭제하시겠습니까?"
+     "description": "이 공유 링크를 삭제하시겠습니까?",
+     "title": "공유 링크 삭제"
     }
    },
    "refreshSnapshot": {
@@ -104825,7 +106502,9 @@
     "tryAgainDescription": "자산을 가져오는 데 문제가 있습니다. 강제 생성 버튼을 클릭하면 새로고침을 계속 진행할 수 있습니다",
     "tryAgainTitle": "자산 불러오기 실패",
     "progress": "진행률",
-    "snapshotRefreshSuccessTitle": "성공"
+    "snapshotRefreshSuccessTitle": "성공",
+    "fetchingAssets": "자산 불러오는 중...",
+    "snapshotRefreshSuccessDescription": "스냅샷 새로고침을 시작했습니다"
    },
    "shareSnapshot": {
     "arn": "에이전시 관계 번호",
@@ -104871,7 +106550,9 @@
     "restrictedAssetsContinue": "계속",
     "typeColumn": "유형",
     "arnHelp": "관계 번호마다 뒤에 쉼표(,)를 붙이세요",
-    "shareable": "공유 가능"
+    "shareable": "공유 가능",
+    "deleteShareLinkError": "공유 링크를 삭제하지 못했습니다. 다시 시도하세요.",
+    "emailPlaceholder": "이메일 주소 입력..."
    },
    "sharedSnapshots": {
     "agencyLink": "에이전시 제한 링크",
@@ -104913,7 +106594,11 @@
     "snapshotName": "스냅샷 이름",
     "tryAgainDescription": "자산을 가져오는 데 문제가 있습니다. 나중에 다시 시도해 주세요.",
     "tryAgainTitle": "자산 불러오기 실패",
-    "settings": "설정"
+    "settings": "설정",
+    "alert": "알림",
+    "create": "새 계정 만들기",
+    "push": "연결된 서브 계정에 업데이트 푸시",
+    "refreshLockedTransferred": "새로고침 불가 — 원본 서브 계정이 다른 에이전시로 이전되었습니다"
    },
    "snapshotAssetDetails": {
     "clearSearch": "검색 지우기",
@@ -104941,7 +106626,8 @@
     "legal": "법률",
     "medical": "의료",
     "other": "기타",
-    "services": "서비스"
+    "services": "서비스",
+    "restaurantAndBar": "음식점 및 바"
    },
    "snapshotPushHistory": {
     "account": "계정",
@@ -104987,7 +106673,10 @@
     "statusHeader": "상태",
     "statusProcessing": "처리 중",
     "title": "기록",
-    "pushedDate": "푸시 날짜"
+    "pushedDate": "푸시 날짜",
+    "locationViewDescription": "서브 계정별 상태 목록",
+    "retryAll": "모두 다시 시도",
+    "retryBatchFailed": "일괄 재시도에 실패했습니다. 잠시 후 다시 시도하세요."
    },
    "snapshotPushHistoryModal": {
     "errorLoading": "기록을 불러오지 못했습니다.",
@@ -105004,15 +106693,18 @@
     "statusProcessing": "처리 중",
     "statusSuccess": "성공",
     "unknown": "알 수 없음",
-    "version": "버전"
+    "version": "버전",
+    "loadedOn": "불러온 날짜"
    },
    "snapshotsOnboarding": {
     "cards": {
      "createSnapshot": {
-      "title": "스냅샷 만들기"
+      "title": "스냅샷 만들기",
+      "description": "새 스냅샷을 만드는 방법 보기"
      },
      "importSnapshot": {
-      "description": "스냅샷을 가져오는 방법 보기"
+      "description": "스냅샷을 가져오는 방법 보기",
+      "title": "스냅샷 가져오기"
      },
      "loadSnapshot": {
       "description": "여러 서브 계정에 스냅샷을 불러오는 방법 보기",
@@ -105047,7 +106739,8 @@
     "snapshotHelpDesk": "스냅샷 헬프 데스크",
     "snapshotOverview": "스냅샷 개요",
     "viewDocumentation": "문서 보기",
-    "whatsSnapshotsAbout": "스냅샷이란 무엇인가요?"
+    "whatsSnapshotsAbout": "스냅샷이란 무엇인가요?",
+    "howToUseSnapshots": "스냅샷은 어떻게 사용하나요?"
    },
    "subAccountSnapshotHistory": {
     "clearSearch": "검색 지우기",
@@ -105191,6 +106884,362 @@
    "warning": {
     "regexRedirectExists": "이 도메인은 {domain} 으로 리디렉션됩니다",
     "requestInProgress": "요청 처리 중..."
+   }
+  },
+  "conversationsV2App": {
+   "ConversationNotFound": "대화를 찾을 수 없습니다",
+   "accountName": "계정명",
+   "activity": {
+    "activityDetailsModal": {
+     "formSubmissionDetails": "폼 제출 상세 정보"
+    }
+   },
+   "addNewAutomation": "새 자동화 추가",
+   "addTags": "태그 추가",
+   "addedAComment": "님이 댓글을 남겼습니다",
+   "aiScheduledAt": "AI 예약됨",
+   "aiSuggestedReply": "AI 추천 답장",
+   "areYouSureYouWantToStopThisMessageFromBeingSent": "이 메시지의 발송을 중지하시겠습니까?",
+   "backendMessages": {
+    "voiceCallErrorMessages": {
+     "VOICE_CALL_TOO_MANY_INBOUND": "수신 통화가 너무 많습니다",
+     "VOICE_CALL_VOICEMAIL_DROP_FAILED": "음성 메시지 드롭 실패: {callStatus}"
+    }
+   },
+   "between": "사이",
+   "bookAppointment": "예약하기",
+   "botName": "봇 이름",
+   "bounced": "반송됨",
+   "bulkActions": "일괄 작업",
+   "callAnswered": "통화 응답됨",
+   "callContactPhone": "{contact}에게 전화 걸기(전화번호)",
+   "campaign": "캠페인",
+   "cannotRemovePrimaryEmail": "기본 이메일은 제거할 수 없습니다",
+   "canonicalCodes": {
+    "CONVERSATIONS_AI_COPILOT_EMPTY_OUTPUT": "작성하지 못했습니다. 다시 시도하세요.",
+    "CONVERSATIONS_AI_COPILOT_RATE_LIMIT_UNAVAILABLE": "작성하지 못했습니다. 다시 시도하세요.",
+    "CONVERSATIONS_AI_REVIEW_NOT_SUPPORTED": "이 메시지 유형은 아직 AI 검토 승인을 지원하지 않습니다",
+    "CONVERSATIONS_CAMPAIGN_INVALID_AD_ACCOUNT_FORMAT": "adAccountId 형식이 잘못되었습니다. 올바른 형식: act_XXXXX",
+    "CONVERSATIONS_CAMPAIGN_NO_TEMPLATE_TYPE": "이 채널에 구성된 템플릿 유형이 없습니다",
+    "CONVERSATIONS_CONVERSATION_PARTICIPANT_CREATE_FAILED": "대화 참여자를 생성하지 못했습니다",
+    "CONVERSATIONS_DRAFT_INVALID_ID": "잘못된 draftId입니다",
+    "CONVERSATIONS_EMAIL_UNSUBSCRIBE_FIELDS_REQUIRED": "이메일 또는 전화번호 중 하나를 입력해야 합니다",
+    "CONVERSATIONS_GROUP_DND_FAILED": "대화의 수신거부 여부를 확인하지 못했습니다",
+    "CONVERSATIONS_HANDLEBARS_EXPRESSION_FAILED": "템플릿 표현식을 해석하지 못했습니다",
+    "CONVERSATIONS_HIPAA_RESTRICTED": "HIPAA 준수 계정의 메시지는 가져올 수 없습니다",
+    "CONVERSATIONS_LOCATION_ID_REQUIRED": "locationId는 필수입니다",
+    "CONVERSATIONS_MAILGUN_LOCATION_NOT_FOUND": "서브 계정을 찾을 수 없습니다",
+    "CONVERSATIONS_MSG_ATTACHMENT_UPDATE_NOT_SUPPORTED": "이 메시지 유형은 첨부파일 업데이트를 지원하지 않습니다",
+    "CONVERSATIONS_MSG_FILE_METADATA_UNAVAILABLE": "파일 메타데이터를 가져올 수 없습니다. 파일이 삭제되었거나 접근할 수 없는 상태일 수 있습니다.",
+    "CONVERSATIONS_MSG_NOT_FOUND": "메시지를 찾을 수 없습니다",
+    "CONVERSATIONS_MSG_NO_SOCIAL_ID_FB": "연락처에 Facebook ID가 없어 건너뜁니다",
+    "CONVERSATIONS_MSG_OPTIN_EXISTS": "이 연락처의 수신 동의(opt-in)가 이미 있어 알림 메시지를 보낼 수 없습니다.",
+    "CONVERSATIONS_MSG_PHONE_MISMATCH": "연락처 전화번호가 toNumber와 일치하지 않습니다",
+    "CONVERSATIONS_MSG_SEARCH_QUERY_TOO_SHORT": "검색어는 3자 이상이어야 합니다",
+    "CONVERSATIONS_PREF_BULK_UPDATE_FAILED": "수신 설정 일괄 업데이트를 처리하지 못했습니다",
+    "CONVERSATIONS_SEARCH_QUERY_TOO_SHORT": "검색어는 3자 이상이어야 합니다",
+    "CONVERSATIONS_SLA_DASHBOARD_FAILED": "대시보드 데이터를 가져오지 못했습니다",
+    "CONVERSATIONS_TWILIO_COUNTRY_DISABLED": "Twilio 계정에서 해당 국가 코드를 활성화하세요",
+    "CONVERSATIONS_USER_AND_LOCATION_REQUIRED": "userId와 locationId는 필수입니다",
+    "CONVERSATIONS_VALIDATION_CALL_OBJECT_REQUIRED": "요청 본문에 call 객체가 전달되지 않았습니다",
+    "CONVERSATIONS_VALIDATION_USE_OUTBOUND_API": "외부 발신 통화를 추가하려면 conversations/messages/outbound API를 사용하세요"
+   },
+   "channelAccountNoResults": "검색과 일치하는 계정이 없습니다.",
+   "chatHistory": "채팅 기록",
+   "clearComposer": "작성기 지우기",
+   "compactActivity": {
+    "fromPipeline": "{pipeline}에서"
+   },
+   "compactAttachmentViewer": {
+    "zoomOut": "축소"
+   },
+   "compactAttachments": {
+    "audioLabel": "오디오 첨부파일: {name}"
+   },
+   "compactComposer": {
+    "attach": {
+     "more": "+{count}개 더 보기",
+     "showMore": "첨부파일 {count}개 더 보기",
+     "uploadError": "{name} 업로드 실패: {reason}"
+    },
+    "channelSubtitle": {
+     "tiktok": "TikTok 계정"
+    },
+    "mediaSendUnknown": "일부 파일의 발송 여부를 확인할 수 없습니다. 중복 발송을 피하려면 다시 시도하기 전에 대화를 확인하세요.",
+    "partRejected": "전달되지 않았습니다. 왓츠앱에서 파일을 거부했습니다.",
+    "sendLater": "나중에 보내기…",
+    "triggerLink": "트리거 링크",
+    "uploadFromComputerHint": "또는 작성기 아무 곳에나 파일을 끌어다 놓으세요"
+   },
+   "compactMessageErrors": {
+    "generic": "제공업체가 이 메시지를 전달하지 못했습니다. 자세한 내용은 세부 정보를 확인하세요."
+   },
+   "composerCopilot": {
+    "feedback": {
+     "includes": "피드백에는 작성 중인 초안과 AI 작성 문구가 함께 포함됩니다."
+    },
+    "shorten": "줄이기"
+   },
+   "conversationAIActivatedSuccessfully": "대화 AI가 활성화되었습니다",
+   "conversationSubjectUpdatedSuccessfully": "대화 제목이 업데이트되었습니다",
+   "countNoneOfTheAutomationMessagesAsValidResponse": "자동화 메시지는 유효한 응답으로 집계하지 않습니다. (담당자가 응답할 때까지 SLA 타이머 계속 진행)",
+   "customViewCreatedSuccessfully": "“{name}” 커스텀 보기가 생성되었습니다!",
+   "date": "날짜",
+   "dndSettingsUpdatedSuccessfully": "수신거부 설정이 업데이트되었습니다",
+   "downloadAudio": "오디오 다운로드",
+   "emailSyncNudge": {
+    "contacts": "CRM에 이미 있는 연락처와 주고받은 이메일을 동기화하고 있습니다"
+   },
+   "enterSubject": "제목 입력",
+   "errorMessage": "오류 메시지",
+   "failedToDeleteNote": "메모를 삭제하지 못했습니다. 다시 시도하세요.",
+   "failedToPutAIBotToSleepFor2HoursForThisContact": "이 연락처에 대해 AI 봇을 2시간 동안 휴면 상태로 전환하지 못했습니다",
+   "fbCommentReplyDm": "FB 댓글 답글 - DM",
+   "fetchOlderMessages": "이전 메시지 가져오기",
+   "fromToday": "오늘부터",
+   "getCalendarLink": "캘린더 링크 받기",
+   "grammarCheck": {
+    "reported": "감사합니다. 보내주신 신고는 추천 품질을 개선하는 데 활용됩니다.",
+    "title": "문법 교정"
+   },
+   "humanHandover": "상담원 전환",
+   "instagramNotConnected": "Instagram이 연결되지 않았습니다. Instagram을 연결하세요.",
+   "linkBehavior": "링크 동작",
+   "loadingFacebookChannel": "Facebook 채널 불러오는 중",
+   "loadingInstagramChannel": "Instagram 채널 불러오는 중",
+   "maximum9ParticipantsAllowed": "참여자는 최대 9명까지 추가할 수 있습니다",
+   "mentions": "멘션",
+   "messageAssociations": {
+    "backfill": {
+     "confirmCta": "메시지 연결"
+    },
+    "bulkSelectPrompt": "연결할 메시지를 선택하세요",
+    "exitSelection": "선택 종료",
+    "feed": {
+     "channel": {
+      "call": "통화",
+      "gmb": "Google 비즈니스"
+     },
+     "contactDeleted": "연락처 삭제됨",
+     "errorBody": "시스템에 문제가 발생했습니다. 다시 시도하세요.",
+     "errorTitle": "대화를 불러오지 못했습니다",
+     "noContactAccessTooltip": "이 연락처에 접근할 권한이 없습니다"
+    },
+    "noneSelectedTitle": "아직 선택된 연결이 없습니다",
+    "selectedTab": "선택됨"
+   },
+   "mmLiteMigration": {
+    "banner": {
+     "cta": "시작하기",
+     "newBadge": "신규"
+    }
+   },
+   "newCommentOn": "새 댓글:",
+   "noMatchingResultFor": "`{query}`와(과) 일치하는 결과가 없습니다",
+   "noPhoneNumberAdded": "추가된 전화번호 없음",
+   "openFollowersDropdown": "팔로워 드롭다운 열기",
+   "opportunityStage": "기회 단계",
+   "pageIsNotConnectedPleaseReconnectYourPageToSendMessages": "페이지가 연결되어 있지 않습니다. 메시지를 보내려면 페이지를 다시 연결하세요.",
+   "pipelineStage": "파이프라인 단계",
+   "pleaseEnterFirstName": "이름을 입력하세요",
+   "pleaseSelectUser": "사용자를 선택하세요",
+   "pleaseUseA": "대화를 시작하려면",
+   "post": "게시글",
+   "prompt": "프롬프트",
+   "purchaseNow": "지금 구매",
+   "rcsMessages": {
+    "replyToCard": "이전 카드에 답장함"
+   },
+   "rcsNudge": {
+    "coachmark": "여기에서 RCS 템플릿을 선택하고 미리 본 뒤 보낼 수 있습니다."
+   },
+   "rcsSnippetsModalTitle": "RCS 메시지 선택",
+   "rcsSnippetsPreviewEmptyText": "템플릿을 선택하면 여기에서 메시지를 미리 볼 수 있습니다.",
+   "requestContactDetails": "{contact} 정보 요청",
+   "selectWhatsappTemplate": "왓츠앱 템플릿 선택",
+   "socialComments": {
+    "composer": {
+     "switchChannel": "채널 전환"
+    },
+    "similarLeads": {
+     "questionsToggleAria": "질문이 포함된 댓글 우선 표시"
+    }
+   },
+   "spamWarning": "SMS 내용에 대마초, SHAFT, 전자담배 또는 기타 금지 주제에 대한 언급이 포함되어 있을 수 있습니다. 이러한 내용을 SMS로 보내는 것은 엄격히 금지되며 계정이 제한될 수 있습니다. 계속하기 전에 내용을 꼼꼼히 확인하세요.",
+   "strikethrough": "취소선",
+   "successfullyUpdatedSettings": "설정이 업데이트되었습니다",
+   "switchToContactSearch": "연락처 검색으로 전환",
+   "targetIsNeeded": "링크 대상이 필요합니다",
+   "theBotWillResumeAtWithApprox": "봇이 {time}에 활동을 재개합니다(약 {duration} 후)",
+   "theDocumentCannotBePreviewedInThisBrowser": "이 브라우저에서는 문서를 미리 볼 수 없습니다",
+   "thisIsAnAutomaticReply": "자동 답장입니다",
+   "today": "오늘",
+   "unread": "읽지 않음",
+   "value": "값",
+   "viewAll": "전체 보기",
+   "voiceAi": {
+    "tryNow": "지금 사용해 보기"
+   },
+   "voiceIntelligence": {
+    "bubble": {
+     "noSpeechDetected": "감지된 음성이 없습니다"
+    },
+    "coachingInsights": "코칭 인사이트",
+    "fieldSuggestionsTable": {
+     "saveUpdates": "업데이트 저장 ({count})"
+    },
+    "speakerLabel": "화자 {index}",
+    "viewFullDetails": "전체 세부 정보 보기"
+   },
+   "voicemail": "음성 메시지",
+   "webChat": "웹 채팅",
+   "whatsappTemplateStatusAppealRequested": "이의 제기 중",
+   "whatsappTemplateTypeAll": "전체",
+   "wordsLimitExceeded": "단어 수 제한을 초과했습니다",
+   "youDontHavePermissionToViewNotesContactYourAdminForAccess": "메모를 볼 권한이 없습니다. 관리자에게 접근 권한을 요청하세요."
+  },
+  "notificationApp": {
+   "builder": {
+    "agencyLevel": "에이전시 수준",
+    "availableVariables": "사용 가능한 변수",
+    "backgroundColor": "배경색",
+    "bannerPriority": "공지 우선순위",
+    "bodyText": "본문",
+    "buttonText": "버튼 텍스트",
+    "buttonTextColor": "버튼 텍스트 색상",
+    "closeNotificationBanner": "알림 배너 닫기",
+    "conditions": {
+     "addValues": "더 추가",
+     "advancedFilters": "고급 필터",
+     "allFields": "모든 필드",
+     "deletedValueFeedback": "삭제되어 더 이상 찾을 수 없는 {entity} 항목입니다. 필터가 정확하도록 제거하세요.",
+     "deletedValueLabel": "삭제된 {entity} ({id})",
+     "excludeMatches": "이 블록의 모든 필드가 일치하면 제외",
+     "factRequired": "필드를 비워 둘 수 없습니다",
+     "facts": {
+      "companyActive": "에이전시 상태",
+      "companyBetaFeaturesEnabled": "에이전시 베타 기능 사용",
+      "companyCountry": "에이전시 국가",
+      "companyHasLcEmail": "에이전시 하이퍼클래스 이메일 사용",
+      "companyTemporarilySuspended": "에이전시 일시 정지",
+      "locationAgencyAccount": "에이전시 계정",
+      "locationHasLcEmail": "하이퍼클래스 이메일 사용",
+      "locationId": "특정 서브 계정",
+      "locationNameLowercase": "서브 계정 이름(소문자)",
+      "locationPermissionAdPublishingEnabled": "서브 계정 광고 게시 권한 사용",
+      "locationPermissionQuizzesEnabled": "서브 계정 퀴즈 권한 사용",
+      "locationPostalCode": "우편번호",
+      "locationSaasMode": "SaaS 모드",
+      "locationTemporarilySuspended": "서브 계정 일시 정지",
+      "userId": "특정 사용자",
+      "userIdDescription": "기존 사용자를 한 명 이상 선택하세요",
+      "userLastNameLowercase": "사용자 성(소문자)",
+      "userPasswordPending": "사용자 비밀번호 미설정",
+      "userPermissionAdPublishingEnabled": "사용자 광고 게시 권한 사용"
+     },
+     "matchAllBlocks": "모든 블록 일치",
+     "matchAllFields": "이 블록의 모든 필드 일치",
+     "notGroup": "NOT 그룹",
+     "operators": {
+      "equal": "같음",
+      "greaterThanInclusive": "이상",
+      "in": "다음 중 하나",
+      "isAfter": "이후",
+      "isBefore": "이전",
+      "isNoneOf": "다음 중 해당 없음",
+      "isNot": "아님",
+      "isNotOn": "해당 날짜 아님",
+      "isOnOrAfter": "해당 날짜 또는 이후",
+      "isTrue": "참",
+      "lessThan": "미만",
+      "notEqual": "같지 않음"
+     },
+     "orGroup": "OR 그룹",
+     "quickSelect": "빠른 선택",
+     "typeAndEnter": "입력 후 Enter 키를 누르세요"
+    },
+    "customCssWarning": {
+     "description": "이 에이전시에 적용된 커스텀 CSS 때문에 스타일이 덮어쓰일 수 있습니다."
+    },
+    "frequencyIntervalPlaceholder": "값 입력(예: 30분)",
+    "openUrlInANewTab": "새 탭에서 URL 열기",
+    "openWithinTheApp": "앱 안에서 열기",
+    "scheduleTimezoneTooltip": "에이전시 시간대 기준",
+    "stopSendingLabel": "발송 중지",
+    "textColor": "텍스트 색상",
+    "validation": {
+     "bannerPriorityInvalid": "공지 우선순위가 올바르지 않습니다",
+     "buttonTextEmpty": "버튼 텍스트를 입력하세요",
+     "nameRequired": "이름을 입력하세요",
+     "repeatUnitRequired": "반복 단위를 선택하세요",
+     "stopTimeRequired": "발송 중지 시간을 입력하세요",
+     "titleMaxLength": "본문은 150자 미만이어야 합니다",
+     "urlInvalid": "URL이 올바르지 않습니다",
+     "urlStartWithSlash": "URL은 슬래시(/)로 시작해야 합니다"
+    },
+    "variables": {
+     "company": {
+      "id": "에이전시 · ID"
+     },
+     "location": {
+      "domain": "서브 계정 · 도메인",
+      "hipaa_compliance": "서브 계정 · HIPAA 준수",
+      "id": "서브 계정 · ID"
+     },
+     "user": {
+      "companyId": "사용자 · 에이전시 ID",
+      "email": "사용자 · 이메일",
+      "lastName": "사용자 · 성",
+      "name": "사용자 · 사용자 이름",
+      "role": "사용자 · 역할"
+     }
+    }
+   },
+   "common": {
+    "filterByValues": "값으로 필터",
+    "location": "서브 계정",
+    "noRecords": "기록 없음",
+    "rowsPerPage": "페이지당 행 수",
+    "setupPending": "설정 대기 중",
+    "somethingWentWrongPleaseTryAgain": "문제가 발생했습니다. 다시 시도하세요.",
+    "sortDescendingZA": "내림차순 정렬(Z-A)",
+    "startOfDay": "하루 시작"
+   },
+   "errors": {
+    "duplicateTemplateName": "같은 이름의 템플릿이 이미 있습니다"
+   },
+   "filter": {
+    "equals": "텍스트가 정확히 일치",
+    "isEmpty": "비어 있음",
+    "isNotEmpty": "비어 있지 않음"
+   },
+   "frequency": {
+    "alwaysDescription": "닫을 때까지 계속 표시",
+    "everyXDays": "{interval}일마다",
+    "everyXHours": "{interval}시간마다",
+    "everyXMonths": "{interval}개월마다",
+    "everyXWeeks": "{interval}주마다",
+    "repeatEveryXAfterDismissal": "닫은 후 일정 간격으로 반복"
+   },
+   "home": {
+    "confirmStatusChange": {
+     "errorNotification": "공지를 {status} 상태로 변경하지 못했습니다. 다시 시도하세요.",
+     "errorNotificationTitle": "업데이트 실패",
+     "successNotification": "공지가 {status} 상태로 변경되었습니다",
+     "successNotificationTitle": "상태 업데이트됨",
+     "titleDisable": "이 공지를 비활성화하시겠습니까?",
+     "titleEnable": "이 공지를 활성화하시겠습니까?"
+    },
+    "createAnnouncement": "커스텀 공지 추가",
+    "errorTemplateLoadMessage": "공지 템플릿을 불러오는 중 오류가 발생했습니다. 다시 시도하세요.",
+    "filterByName": "이름으로 필터",
+    "filterByStatus": "상태로 필터",
+    "noAnnouncementsAvailable": "공지가 없습니다"
+   },
+   "upgradeModal": {
+    "title": "플랜 한도 도달",
+    "trulyUnlimited": "완전 무제한",
+    "unlimitedAnnouncements": "앱 내 모든 페이지에서 커스텀 공지를 무제한으로 운영할 수 있습니다"
    }
   }
  },
