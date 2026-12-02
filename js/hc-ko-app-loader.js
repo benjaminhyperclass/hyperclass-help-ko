@@ -1,4 +1,8 @@
-/* Hyperclass 한글팩 — 메인 앱(GHL 화이트라벨) 로더 v4.21.26
+/* Hyperclass 한글팩 — 메인 앱(GHL 화이트라벨) 로더 v4.21.27
+ * v4.21.27: 설정 → 청구/결제 → 지갑 및 거래 내역(새 사용량 화면 .wallet-shell) — i18n 카탈로그 없이 영어가 박혀 있다(2026-12-02 벤자민 캡처).
+ *           문장·여러 단어는 사전 _text, 단어 1개는 이 화면 안에서만 WALLET_WORDS(전역 _textScoped 를 넓히지 않는다 — Delivery·Credit 등
+ *           다른 화면에서 뜻이 다르다) + 화면 안은 _textScoped 범위로 본다(셀 td 등 SCOPED_SKIP 제외). 숫자가 붙는 조각은 FIX_PATS
+ *           ('N Products'·'N% of bill'·'X · N runs'·'This sub-account · 월 연도'·'out of $X'·'Showing a–b transactions' 등). 차트 축은 캔버스라 그대로.
  * v4.21.26: 잠재고객 발굴(prod.analyzemy.business, 마케팅 → 잠재고객 발굴 탭·에이전시 /prospecting) iframe 중계(Worker v0.6.0 앱 키 pro).
  *           이 앱은 공유 리포트 주소를 자기 출처(location.host)로 만든다 → 중계 문서에선 app.hyperclass.ai/share/report/… 가 되어
  *           깨진 링크가 되므로, pro iframe 안에서만 그 접두어를 원래 출처로 되돌린다(클립보드·window.open·href/value 속성·input.value).
@@ -263,7 +267,7 @@
   // API 는 게이트보다 먼저 정의한다. 게이트에 막혔을 때 __hcKoApp 이 undefined 이면
   // "로더를 안 붙였다" 와 "게이트에 막혔다" 를 콘솔에서 구분할 수 없다.
   var API = window.__hcKoApp = {
-    version: '4.21.26',
+    version: '4.21.27',
     status: function () {
       var s = JSON.parse(JSON.stringify(stats));
       s.rev = REV;
@@ -750,8 +754,12 @@
       return ok;
     } catch (e) { return false; }
   }
+  // v4.21.27: 지갑·사용량 화면(.wallet-shell) — 단어 1개는 이 화면 안에서만. 화면 안 전체를 _textScoped 범위로 본다(셀 제외).
+  var WALLET_SEL = '.wallet-shell';
+  var WALLET_WORDS = { "Auto-recharge": "자동 충전", CONTRIBUTION: "비중", Communication: "커뮤니케이션", "Count/segments": "건수/세그먼트", Credit: "입금", Debit: "출금", Delivery: "전달", Execution: "실행", Id: "ID", Local: "지역 번호", Minute: "분", National: "전국 번호", Period: "기간", Pulse: "펄스", QUANTITY: "수량", Recognitions: "인식 횟수", Segment: "세그먼트", Spending: "지출", Token: "토큰", Transcription: "음성 텍스트 변환", UNIT: "단위", Wallet: "지갑" };
+  function inWallet(p) { try { return !!p && !!p.closest && !!p.closest(WALLET_SEL) && !p.closest(SCOPED_SKIP); } catch (e) { return false; } }
   function inScope(p) {
-    if (inChart(p)) return true;
+    if (inChart(p) || inWallet(p)) return true;
     try {
       var e = p, depth = 0;
       while (e && e.nodeType === 1 && depth < 8) {
@@ -885,7 +893,25 @@
     ['T', /^The connection for the following Social Planner (\S+(?: \S+)?) account\(s\) has expired: (.+?)\.?$/, function (m) {
       return '다음 소셜 플래너 ' + m[1] + ' 계정의 연결이 만료되었습니다: ' + m[2];
     }],
-    ['R', /^Re-integrate$/, function () { return '다시 연결'; }]
+    ['R', /^Re-integrate$/, function () { return '다시 연결'; }],
+    // v4.21.27: 지갑·사용량 화면(.wallet-shell) — 숫자·날짜가 붙어 사전 키와 맞지 않는 조각(2026-12-02 실측)
+    ['', /^(\d[\d,]*) Products?$/, function (m) { return '상품 ' + m[1] + '개'; }],
+    ['', /^(\d[\d,.]*)% of bill$/, function (m) { return '청구액의 ' + m[1] + '%'; }],
+    ['', /^(\d[\d,]*) days? covered$/, function (m) { return m[1] + '일 기간'; }],
+    ['o', /^out of (\S+)$/, function (m) { return '/ 전체 ' + m[1]; }],
+    ['S', /^Showing (\d[\d,]*)\s*[–-]\s*(\d[\d,]*) transactions$/, function (m) { return '거래 ' + m[1] + '–' + m[2] + '건 표시'; }],
+    ['T', /^This sub-account · (.+)$/, function (m) {
+      var parts = m[1].split(' → '), out = [];
+      for (var i = 0; i < parts.length; i++) { var d = kdCore(parts[i]); out.push(d === null ? parts[i] : d); }
+      return '이 서브 계정 · ' + out.join(' → ');
+    }],
+    ['T', /^Transactions since (.+) are accessible$/, function (m) {
+      var d = kdCore(m[1]); return d === null ? null : d + ' 이후 거래를 볼 수 있습니다';
+    }],
+    ['', /^(.{1,40}?) · (\d[\d,]*) runs?$/, function (m) {
+      var x = (T && typeof T[m[1]] === 'string') ? T[m[1]] : WALLET_WORDS.hasOwnProperty(m[1]) ? WALLET_WORDS[m[1]] : (TS && typeof TS[m[1]] === 'string') ? TS[m[1]] : /^[A-Z]{2,4}$/.test(m[1]) ? m[1] : null;
+      return x === null ? null : x + ' · ' + m[2] + '회 실행';
+    }]
   ];
   function kdPat(t) {
     if (t.length > 300) return null;   // v4.21.16: 120 → 300(배너 문장에 계정 이름이 여럿 붙는 경우)
@@ -1011,6 +1037,7 @@
     if (kdOn() && kdPanel(n, t)) return;                                    // v4.21.8 날짜 선택 패널(사전보다 먼저 — 'Nov' 는 _textScoped 에도 있다)
     var v = T ? T[t] : undefined, scoped = false, dated = false;
     if (v === undefined && PILL_WORDS.hasOwnProperty(t) && inPill(n.parentElement)) { v = PILL_WORDS[t]; scoped = true; }   // v4.21.12
+    if (v === undefined && WALLET_WORDS.hasOwnProperty(t) && inWallet(n.parentElement)) { v = WALLET_WORDS[t]; scoped = true; }   // v4.21.27
     if (v === undefined) {
       if (TS && (v = TS[t]) !== undefined) {
         if (inScope(n.parentElement) || inStatusTag(n.parentElement, t) || inEnumMenu(n.parentElement) || afterStatusLabel(n.parentElement, t)) scoped = true;
