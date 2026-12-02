@@ -1,4 +1,5 @@
-/* Hyperclass 한글팩 — 메인 앱(GHL 화이트라벨) 로더 v4.21.27
+/* Hyperclass 한글팩 — 메인 앱(GHL 화이트라벨) 로더 v4.21.28
+ * v4.21.28: 설정 → 이메일 서비스(ghl-isv-app-prod) 같은 출처 중계 — IFR_HOSTS 에 isv(Worker v0.7.0). 2026-12-03 벤자민 캡처.
  * v4.21.27: 설정 → 청구/결제 → 지갑 및 거래 내역(새 사용량 화면 .wallet-shell) — i18n 카탈로그 없이 영어가 박혀 있다(2026-12-02 벤자민 캡처).
  *           문장·여러 단어는 사전 _text, 단어 1개는 이 화면 안에서만 WALLET_WORDS(전역 _textScoped 를 넓히지 않는다 — Delivery·Credit 등
  *           다른 화면에서 뜻이 다르다) + 화면 안은 _textScoped 범위로 본다(셀 td 등 SCOPED_SKIP 제외). 숫자가 붙는 조각은 FIX_PATS
@@ -267,7 +268,7 @@
   // API 는 게이트보다 먼저 정의한다. 게이트에 막혔을 때 __hcKoApp 이 undefined 이면
   // "로더를 안 붙였다" 와 "게이트에 막혔다" 를 콘솔에서 구분할 수 없다.
   var API = window.__hcKoApp = {
-    version: '4.21.27',
+    version: '4.21.28',
     status: function () {
       var s = JSON.parse(JSON.stringify(stats));
       s.rev = REV;
@@ -1129,7 +1130,8 @@
   var IFR_HOSTS = { 'client-app-automation-workflows.leadconnectorhq.com': 'wf', 'client-app-crm-settings.leadconnectorhq.com': 'crm',
     'leadgen-vibe-ai-builder.leadconnectorhq.com': 'vibe',     // v4.21.17: AI 스튜디오(Worker v0.4.0)
     'leadgen-apps-form-survey-builder.leadconnectorhq.com': 'fsb',     // v4.21.20: 폼·설문·퀴즈 빌더(Worker v0.5.0)
-    'prod.analyzemy.business': 'pro' };                                  // v4.21.26: 잠재고객 발굴(Worker v0.6.0)
+    'prod.analyzemy.business': 'pro',                                    // v4.21.26: 잠재고객 발굴(Worker v0.6.0)
+    'ghl-isv-app-prod.leadconnectorhq.com': 'isv' };                     // v4.21.28: 설정 → 이메일 서비스(Worker v0.7.0)
   // v4.21.26: pro 앱 공유 리포트 주소 되돌리기 — 중계 문서의 location.origin 으로 만든 /share/report/ 링크를 원래 출처로.
   var PRO_ORIGIN = 'https://prod.analyzemy.business';
   function proFixStr(v) {
