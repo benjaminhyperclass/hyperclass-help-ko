@@ -23,8 +23,8 @@
    ───────────────────────────────────────────────────────────────────── */
 (() => {
   const EXPECT = {
-    version: '4.21.26',     // 포인터 loader.stable cdn 1f1f336 (= main 15abb25, 2026-11-26 — 잠재고객 발굴 iframe 중계)
-    revPrefix: '7e0ab42',   // 사전 v4.2.84 — cdn 커밋(원본 main 75bf5da, 2026-11-26 잠재고객 발굴 7,363)
+    version: '4.21.27',     // 포인터 loader.stable cdn cc3492b (= main 3aaadd5, 2026-12-02 — 지갑·사용량 화면)
+    revPrefix: 'cc3492b',   // 사전 v4.2.94 — cdn 커밋(원본 main 3aaadd5, 2026-12-02 지갑·사용량 화면)
     textEntries: 9383,      // _text — 배포된 core 건수(pretty 보다 C7 미배포분만큼 적다) (별도로 _textScoped 1,404 — status().scopedEntries)
   };
   const A = window.__hcKoApp;
