@@ -1,4 +1,4 @@
-# 하이퍼클래스 도움말
+# Table of contents
 
 * [하이퍼클래스 도움말 홈](README.md)
 
@@ -444,7 +444,7 @@
   * [Google 캘린더 연동이 끊기는 이유와 해결 방법](docs/04-캘린더-예약/트러블슈팅/why-google-calendar-integration-breaks.md)
   * [예약 가능 기간에 예약 가능한 날만 세기](docs/04-캘린더-예약/트러블슈팅/count-only-available-days-in-booking-windows.md)
   * [Google 캘린더 쓰기 권한 오류 해결](docs/04-캘린더-예약/google-calendar-writer-access-error.md)
-  * [`{{appointment.start_time}}` 등 예약 커스텀 값이 표시되지 않을 때](docs/04-캘린더-예약/when-appointment-start-time-or-any-other-appointment-custom-values-are-not-showi.md)
+  * [\{{appointment.start\_time\}} 등 예약 커스텀 값이 표시되지 않을 때](docs/04-캘린더-예약/when-appointment-start-time-or-any-other-appointment-custom-values-are-not-showi.md)
   * [캘린더 문제 해결 도구](docs/04-캘린더-예약/트러블슈팅/troubleshooting-tool-for-calendar.md)
   * [캘린더 중복 예약 문제 해결하기](docs/04-캘린더-예약/트러블슈팅/troubleshoot-and-fix-calendar-double-booking-in-hyperclass.md)
   * [캘린더에 예약 시간 슬롯이 보이지 않을 때 확인할 것](docs/04-캘린더-예약/why-appointment-time-slots-are-missing-on-your-calendar.md)
@@ -753,7 +753,7 @@
   * [WordPress 사이트를 하이퍼클래스로 옮기기](docs/06-사이트/워드프레스/how-to-migrate-a-wordpress-site-to-hyperclass.md)
   * [WordPress 사이트에 SFTP 연결하기](docs/06-사이트/워드프레스/how-to-setup-sftp-for-your-wordpress-site.md)
   * [WordPress 사이트에 도메인 연결하기](docs/06-사이트/워드프레스/wordpress-how-to-add-domains-to-sites.md)
-  * [WordPress 사이트의 PHP 업로드 용량 제한 늘리기 (post_max_size, upload_max_filesize)](docs/06-사이트/워드프레스/how-to-increase-php-upload-limits-on-your-wordpress-site-post-max-size-upload-ma.md)
+  * [WordPress 사이트의 PHP 업로드 용량 제한 늘리기 (post\_max\_size, upload\_max\_filesize)](docs/06-사이트/워드프레스/how-to-increase-php-upload-limits-on-your-wordpress-site-post-max-size-upload-ma.md)
   * [WordPress 사이트의 SEO 색인 끄기](docs/06-사이트/how-to-disable-seo-indexing-for-wordpress-sites.md)
   * [WordPress 스테이징 환경 사용하기](docs/06-사이트/워드프레스/wordpress-staging-environment-access.md)
   * [WordPress 업타임 모니터](docs/06-사이트/워드프레스/wordpress-uptime-monitor.md)
@@ -1606,7 +1606,7 @@
   * [워크플로우에서 GPT-5 사용하기 — GPT powered by OpenAI 액션](docs/07-워크플로우/기타/gpt-5-in-hyperclass-workflows.md)
   * [워크플로우에서 Jira 트리거·액션 사용하기](docs/10-마케팅/jira-actions-and-triggers-in-workflows.md)
   * [워크플로우에서 사용자 지정 객체 트리거·액션 사용하기](docs/07-워크플로우/기타/using-custom-objects-in-workflow-actions-and-triggers.md)
-  * [워크플로우에서 폼·설문·퀴즈 이용약관 동의 필터 — T&C Filter(이용약관 필터)](docs/07-워크플로우/기타/t-c-filter-for-forms-surveys-quizzes-in-workflows.md)
+  * [워크플로우에서 폼·설문·퀴즈 이용약관 동의 필터 — T\&C Filter(이용약관 필터)](docs/07-워크플로우/기타/t-c-filter-for-forms-surveys-quizzes-in-workflows.md)
   * [웹훅 사용하기 — Inbound Webhook(수신 웹훅) 트리거와 Webhook(웹훅 전송) 액션 (Zapier 예시)](docs/07-워크플로우/기타/how-to-use-webhooks-in-hyperclass-zapier.md)
   * [회사·사용자 지정 객체 워크플로우의 Send Email(이메일 보내기) 액션](docs/07-워크플로우/email-actions-for-company-custom-object-workflows.md)
 
