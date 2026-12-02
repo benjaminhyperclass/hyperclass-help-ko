@@ -1,4 +1,7 @@
-/* Hyperclass 한글팩 — 엣지 주입 Worker v0.4.0 (2026-10-31)
+/* Hyperclass 한글팩 — 엣지 주입 Worker v0.4.1 (2026-12-02)
+ * v0.4.1: 결제 앱 포인터를 고정 300ms 대신 '오리진 응답 + 짧은 유예(최소 300ms 창)'까지 기다리고, 못 받으면 같은 isolate 가
+ *         마지막으로 받은 포인터(6시간 이내)를 쓴다. 쉬고 난 첫 방문에 포인터(GitHub raw) 읽기가 300ms 를 넘어
+ *         한글팩 없이 영어·'FastPayDirect' 제목으로 뜨던 문제(2026-12-02 실측). HTML 은 오리진 뒤 최대 150ms 만 더 기다린다.
  * v0.4: links.hyperclass.ai 결제 앱(작업지시서 v1 8절 E3). 결제 앱 경로(PAY_PATH_RE)의 200 text/html GET 에만
  *       짧은 베일(≤1.5초) + window.__hcPayPtr(data/hc-pay-rev.json 60초 캐시) + preload + 결제 로더(고정 SHA)를 넣는다.
  *       3xx(트리거 링크 리다이렉트)·4xx/5xx·비HTML·POST·다른 경로·포인터 실패/off 는 **아무것도 안 하고 통과**.
@@ -107,6 +110,9 @@ function payExcluded(ptr, url) {
   const ex = Array.isArray(ptr.excludePaths) ? ptr.excludePaths : [];
   return ex.some((x) => typeof x === 'string' && x.length >= 6 && url.pathname.includes(x));
 }
+export const PAY_PTR_GRACE_MS = 150;            // 오리진 응답 뒤 포인터를 더 기다리는 상한
+export const PAY_PTR_MEMO_MS = 6 * 3600 * 1000;  // isolate 메모리의 마지막 포인터 유효 시간
+const PAY_MEMO = { ptr: null, at: 0 };            // 운영: isolate 단위 공유(요청마다 새로 만들지 않음)
 function withTimeout(p, ms) {
   return Promise.race([Promise.resolve(p).catch(() => null), new Promise((r) => setTimeout(() => r(null), ms))]);
 }
@@ -130,7 +136,7 @@ export function buildPayHead(env, ptr, url) {
   // 베일은 CSS 애니메이션만으로 veilMs 뒤 보이지 않게(클릭도 통과) 된다 — 인라인 스크립트가 막혀도 결제 화면을 가리지 않는다.
   // 아래 타이머·로더는 노드를 치우는 정리용이다(div 먼저, CSS 나중 — 반대로 하면 스타일 없는 글자가 남는다).
   return `<style id="hc-pay-veil-css">#hc-pay-veil{position:fixed;inset:0;z-index:2147483647;background:#fff;display:flex;align-items:center;justify-content:center;font:500 14px/1.4 -apple-system,"Apple SD Gothic Neo","Noto Sans KR",sans-serif;color:#6b7280;animation:hcpayveil 0s ${veilMs}ms forwards}#hc-pay-veil i{display:inline-block;width:14px;height:14px;margin-right:8px;border:2px solid #d1d5db;border-top-color:#2563eb;border-radius:50%;animation:hcspin .8s linear infinite;vertical-align:-2px}@keyframes hcspin{to{transform:rotate(360deg)}}@keyframes hcpayveil{to{visibility:hidden;pointer-events:none}}@media (prefers-reduced-motion:reduce){#hc-pay-veil{display:none}}</style>` +
-    `<script>window.__hcPayEdge={v:'0.4.0',veilMs:${veilMs},t0:Date.now()};setTimeout(function(){var v=document.getElementById('hc-pay-veil');if(v)v.remove();var c=document.getElementById('hc-pay-veil-css');if(c)c.remove();},${veilMs + 300});</script>` +
+    `<script>window.__hcPayEdge={v:'0.4.1',veilMs:${veilMs},t0:Date.now()};setTimeout(function(){var v=document.getElementById('hc-pay-veil');if(v)v.remove();var c=document.getElementById('hc-pay-veil-css');if(c)c.remove();},${veilMs + 300});</script>` +
     `<script>window.__hcPayPtr=${JSON.stringify(snap).replace(/</g, '\\u003c')};</script>` +
     `<link rel="preload" as="fetch" crossorigin="anonymous" href="${CDN}${ptr.rev}/data/hc-ko-payments.json">` +
     `<script async src="${CDN}${loader}/js/hc-pay-loader.js"${sriAttr}></script>`;
@@ -143,8 +149,17 @@ export async function handle(request, env, deps) {
   const host = deps.host || url.hostname;
   if (host === PAY_HOST) {
     const want = payTarget(request, null, env, url);
-    // 포인터는 300ms 상한 — 넘거나 실패하면 결제 HTML 을 기다리게 하지 않고 그대로 통과
-    const [res, ptr] = await Promise.all([deps.fetchOrigin(request), want ? withTimeout(deps.readPayPtr(), PAY_PTR_TIMEOUT_MS) : null]);
+    // 포인터는 오리진과 동시에 읽는다. 오리진이 오면 '시작부터 300ms' 와 '오리진 뒤 150ms' 중 늦은 쪽까지만 더 기다린다.
+    // 못 받으면 이 isolate 가 마지막으로 받은 포인터(6시간 이내, off 포함)를 쓴다 — 결제 HTML 은 오래 붙잡지 않는다.
+    const memo = deps.payMemo || PAY_MEMO;
+    const t0 = Date.now();
+    const ptrP = want ? Promise.resolve(deps.readPayPtr()).then((p) => { if (p) { memo.ptr = p; memo.at = Date.now(); } return p; }).catch(() => null) : null;
+    const res = await deps.fetchOrigin(request);
+    let ptr = null;
+    if (want) {
+      ptr = await withTimeout(ptrP, Math.max(PAY_PTR_GRACE_MS, PAY_PTR_TIMEOUT_MS - (Date.now() - t0)));
+      if (!ptr && memo.ptr && Date.now() - memo.at < PAY_PTR_MEMO_MS) ptr = memo.ptr;
+    }
     if (!want || !ptr || ptr.off === true || payExcluded(ptr, url) || !payTarget(request, res, env, url)) return res;
     return new HTMLRewriter()
       .on('head', { element(el) { el.prepend(buildPayHead(env, ptr, url), { html: true }); } })
