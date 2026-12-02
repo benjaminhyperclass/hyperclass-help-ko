@@ -116,19 +116,24 @@
   "Support for Meta marketing messages in Conversations: Send Paid Messenger Campaigns to Opted-in Subscribers": "2026-12-01",
   "Mobile App: 🕐 Know Your Lead’s Local Time": "2026-12-01",
   "AI Studio | Connectors": "2026-12-01",
-  "Mobile App: 📞 WhatsApp Call Recordings & Transcripts in Chat": "2026-12-01"
+  "Mobile App: 📞 WhatsApp Call Recordings & Transcripts in Chat": "2026-12-01",
+  "⚡ Introducing Custom Value Updated Trigger in Managed Agents!": "2026-12-02",
+  "📁 Introducing Media Storage Folder Triggers in Managed Agents!": "2026-12-02",
+  "⚙️ Loyalty & Referral: Workflow Triggers and Actions": "2026-12-02",
+  "🚀 Field Services: Now Live on the Founder's Plan!": "2026-12-02",
+  "Agency Dashboard — Consistent Filters on Every View, Plus Fixes": "2026-12-02"
  },
- "updated": "2026-12-01",
+ "updated": "2026-12-02",
  "slugs": [
-  "ai-studio-connectors",
-  "conditional-colors-for-smart-lists",
-  "dynamic-columns-for-smart-lists-1",
+  "agency-dashboard-consistent-filters-on-every-view-plus-fixes",
+  "field-services-now-live-on-the-founders-plan",
   "highlevel-for-restaurants-is-now-live-founders-plan-exclusive",
   "highlevel-industries-sub-accounts-built-for-restaurants-and-field-services-found",
-  "kanban-board-view-for-smart-lists",
-  "mobile-app-know-your-leads-local-time",
-  "mobile-app-whatsapp-call-recordings-transcripts-in-chat",
+  "introducing-custom-value-updated-trigger-in-managed-agents",
+  "introducing-media-storage-folder-triggers-in-managed-agents",
+  "loyalty-referral-workflow-triggers-and-actions",
   "secure-conversation-attachments-now-live-across-more-channels",
+  "secure-conversation-attachments-now-live-across-more-channels-1",
   "support-for-meta-marketing-messages-in-conversations-send-paid-messenger-campaig"
  ]
 }
