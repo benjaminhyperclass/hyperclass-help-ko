@@ -1,4 +1,7 @@
-/* Hyperclass 한글팩 — 메인 앱(GHL 화이트라벨) 로더 v4.21.28
+/* Hyperclass 한글팩 — 메인 앱(GHL 화이트라벨) 로더 v4.21.29
+ * v4.21.29: 중계 iframe 앱 중 메시지 컴파일러 없는 빌드(이메일 서비스 isv — 카탈로그 값이 전부 컴파일된 함수)는
+ *           한국어 문자열을 그대로 넣으면 {name} 이 글자 그대로 보인다(2026-12-03 실측). 그런 앱이면 자리표시자가 있는 값만
+ *           같은 꼴의 함수(ctx.normalize/interpolate/named·list)로 바꿔 병합한다 — rtCompile. 자리표시자 없는 값은 문자열 그대로.
  * v4.21.28: 설정 → 이메일 서비스(ghl-isv-app-prod) 같은 출처 중계 — IFR_HOSTS 에 isv(Worker v0.7.0). 2026-12-03 벤자민 캡처.
  * v4.21.27: 설정 → 청구/결제 → 지갑 및 거래 내역(새 사용량 화면 .wallet-shell) — i18n 카탈로그 없이 영어가 박혀 있다(2026-12-02 벤자민 캡처).
  *           문장·여러 단어는 사전 _text, 단어 1개는 이 화면 안에서만 WALLET_WORDS(전역 _textScoped 를 넓히지 않는다 — Delivery·Credit 등
@@ -268,7 +271,7 @@
   // API 는 게이트보다 먼저 정의한다. 게이트에 막혔을 때 __hcKoApp 이 undefined 이면
   // "로더를 안 붙였다" 와 "게이트에 막혔다" 를 콘솔에서 구분할 수 없다.
   var API = window.__hcKoApp = {
-    version: '4.21.28',
+    version: '4.21.29',
     status: function () {
       var s = JSON.parse(JSON.stringify(stats));
       s.rev = REV;
@@ -636,6 +639,47 @@
     var ix = d && d.__hcIfrTx; if (!ix) return;
     try { var els = d.querySelectorAll(ix.sel); for (var i = 0; i < els.length; i++) pass(els[i]); } catch (e) {}
   }
+  // v4.21.29: 런타임 전용(컴파일러 없는) vue-i18n — 카탈로그 첫 값이 함수면 그렇게 본다.
+  function isRuntimeOnly(g) {
+    try {
+      var c = catalogOf(g), stack = [c], n = 0;
+      while (stack.length && n < 200) {
+        var o = stack.pop(); n++;
+        for (var k in o) { var v = o[k]; if (typeof v === 'function') return true; if (typeof v === 'string') return false; if (v && typeof v === 'object') stack.push(v); }
+      }
+    } catch (e) {}
+    return false;
+  }
+  var RT_PH = /\{\s*([A-Za-z_][\w.-]*|\d+)\s*\}/g;
+  function rtFn(str) {
+    var parts = [], last = 0, m;
+    RT_PH.lastIndex = 0;
+    while ((m = RT_PH.exec(str))) {
+      if (m.index > last) parts.push(str.slice(last, m.index));
+      parts.push(/^\d+$/.test(m[1]) ? { l: +m[1] } : { n: m[1] });
+      last = RT_PH.lastIndex;
+    }
+    if (last < str.length) parts.push(str.slice(last));
+    return function (ctx) {
+      var out = [];
+      for (var i = 0; i < parts.length; i++) {
+        var p = parts[i];
+        out.push(typeof p === 'string' ? p : ctx.interpolate(p.n !== undefined ? ctx.named(p.n) : ctx.list(p.l)));
+      }
+      return ctx.normalize(out);
+    };
+  }
+  function rtCompile(o) {
+    var r = {};
+    for (var k in o) {
+      var v = o[k];
+      if (v && typeof v === 'object') r[k] = rtCompile(v);
+      else if (typeof v === 'string' && v.indexOf('{') >= 0 && RT_PH.test(v)) r[k] = rtFn(v);
+      else r[k] = v;
+      RT_PH.lastIndex = 0;
+    }
+    return r;
+  }
   function handleIfrApp(el, app) {
     var n = attempts.get(app) || 0;
     if (n === -1 || n >= MAX_TRY) return;
@@ -646,7 +690,7 @@
     if (ifrDict[fp] && !merged.has(g)) {
       var sel = IFR_TEXT[fp], d = el.ownerDocument;
       if (sel && d && d !== document) ifrTextPrep(d, g, ifrDict[fp], sel);   // 병합 전에 영어 값을 뜬다
-      merged.add(g); mergeInto(g, ifrDict[fp], 'ifr-app'); stats.apps++; attempts.set(app, -1);
+      merged.add(g); mergeInto(g, isRuntimeOnly(g) ? rtCompile(ifrDict[fp]) : ifrDict[fp], 'ifr-app'); stats.apps++; attempts.set(app, -1);
       if (sel && d && d !== document) ifrTextPass(d);
       return;
     }
