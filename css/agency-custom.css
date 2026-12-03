@@ -436,4 +436,18 @@ body:not(:has(.hl_login)) #sidebar-v2{background:#F5F4EE!important;border-right:
 .account-type__tabs-btn{color:#8B3155!important}.account-type__tabs-btn.active{background:#8B3155!important;color:#fff!important}
 .btn-primary,.btn-blue{background-color:#8B3155!important;border-color:#8B3155!important;color:#fff!important}
 html body .tabulator .tabulator-page.active,html body .tabulator-page.active{color:#792b4a!important;border-color:#8B3155!important;background:#fff!important}
+/* 보정 12-03: 사이드바 배지 대비 · 탭 · 본문 바탕 아이보리 */
+#sidebar-v2 nav a span.hl_moved_badge{background:#8B3155!important;color:#FFFFFF!important}
+#sidebar-v2 nav a span.hl_new_badge{background:#FFBC00!important;color:#203E33!important}
+body #sidebar-v2 nav a{opacity:.85!important}
+body #sidebar-v2 nav a.active,body #sidebar-v2 nav a:hover{opacity:1!important}
+.n-tabs .n-tabs-tab.n-tabs-tab--active,.n-tabs .n-tabs-tab.n-tabs-tab--active .n-tabs-tab__label{color:#792b4a!important}
+.n-tabs .n-tabs-bar{background-color:#8B3155!important}
+html body a.btn.btn-primary{background-color:#8B3155!important;border-color:#8B3155!important;color:#fff!important}
+body:not(:has(.hl_login)) .hl_header,body:not(:has(.hl_login)) .hl_topbar-tabs,body:not(:has(.hl_login)) .hl_header--controls,#social-planner-mf,.sp-page-header,.sp-tab-content-wrapper{background-color:#F5F4EE!important}
+.tab-content-layout__card,.hr-card,.n-card,.hl-card,.card{background-color:#FBFAF6!important}
+.tab-content-layout__card .hr-wrapper-container,.hr-card .hr-wrapper-container,.n-card .hr-wrapper-container,.hr-wrapper-container .hr-wrapper-container{background-color:transparent!important}
+.hr-data-table thead tr,.hr-data-table__header,.hr-data-table__header th,.hr-data-table thead th{background-color:#F2F0E8!important}
+.hr-data-table tbody tr,.hr-data-table tbody td{background-color:#FBFAF6!important}
+.hr-data-table tbody tr:hover td{background-color:#F6F4EC!important}
 /* ============================ 테마 A 끝 ============================ */
