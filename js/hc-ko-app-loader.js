@@ -1,4 +1,5 @@
-/* Hyperclass 한글팩 — 메인 앱(GHL 화이트라벨) 로더 v4.21.29
+/* Hyperclass 한글팩 — 메인 앱(GHL 화이트라벨) 로더 v4.21.30
+ * v4.21.30: 마케팅 → 제휴 관리자(client-app-affiliate-manager) 같은 출처 중계 — IFR_HOSTS 에 afm(Worker v0.8.0). 2026-12-03 벤자민 캡처.
  * v4.21.29: 중계 iframe 앱 중 메시지 컴파일러 없는 빌드(이메일 서비스 isv — 카탈로그 값이 전부 컴파일된 함수)는
  *           한국어 문자열을 그대로 넣으면 {name} 이 글자 그대로 보인다(2026-12-03 실측). 그런 앱이면 자리표시자가 있는 값만
  *           같은 꼴의 함수(ctx.normalize/interpolate/named·list)로 바꿔 병합한다 — rtCompile. 자리표시자 없는 값은 문자열 그대로.
@@ -271,7 +272,7 @@
   // API 는 게이트보다 먼저 정의한다. 게이트에 막혔을 때 __hcKoApp 이 undefined 이면
   // "로더를 안 붙였다" 와 "게이트에 막혔다" 를 콘솔에서 구분할 수 없다.
   var API = window.__hcKoApp = {
-    version: '4.21.29',
+    version: '4.21.30',
     status: function () {
       var s = JSON.parse(JSON.stringify(stats));
       s.rev = REV;
@@ -1175,7 +1176,8 @@
     'leadgen-vibe-ai-builder.leadconnectorhq.com': 'vibe',     // v4.21.17: AI 스튜디오(Worker v0.4.0)
     'leadgen-apps-form-survey-builder.leadconnectorhq.com': 'fsb',     // v4.21.20: 폼·설문·퀴즈 빌더(Worker v0.5.0)
     'prod.analyzemy.business': 'pro',                                    // v4.21.26: 잠재고객 발굴(Worker v0.6.0)
-    'ghl-isv-app-prod.leadconnectorhq.com': 'isv' };                     // v4.21.28: 설정 → 이메일 서비스(Worker v0.7.0)
+    'ghl-isv-app-prod.leadconnectorhq.com': 'isv',                       // v4.21.28: 설정 → 이메일 서비스(Worker v0.7.0)
+    'client-app-affiliate-manager.leadconnectorhq.com': 'afm' };         // v4.21.30: 마케팅 → 제휴 관리자(Worker v0.8.0)
   // v4.21.26: pro 앱 공유 리포트 주소 되돌리기 — 중계 문서의 location.origin 으로 만든 /share/report/ 링크를 원래 출처로.
   var PRO_ORIGIN = 'https://prod.analyzemy.business';
   function proFixStr(v) {
