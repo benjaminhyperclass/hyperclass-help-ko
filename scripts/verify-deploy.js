@@ -23,8 +23,8 @@
    ───────────────────────────────────────────────────────────────────── */
 (() => {
   const EXPECT = {
-    version: '4.21.29',     // 포인터 loader.stable cdn 219cf4c (2026-12-03 — 이메일 서비스 카탈로그·rtCompile)
-    revPrefix: '219cf4c',   // 사전 v4.2.96 — 이메일 서비스 앱 카탈로그 1,513키
+    version: '4.21.31',     // 포인터 loader.stable cdn f1771a9 (2026-12-03 — 제휴 관리자 중계 afm·맞춤 용어·조사)
+    revPrefix: 'f1771a9',   // 사전 v4.2.99 — 제휴 관리자 카탈로그
     textEntries: 9383,      // _text — 배포된 core 건수(pretty 보다 C7 미배포분만큼 적다) (별도로 _textScoped 1,404 — status().scopedEntries)
   };
   const A = window.__hcKoApp;
