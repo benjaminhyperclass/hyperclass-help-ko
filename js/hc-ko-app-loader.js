@@ -1,4 +1,7 @@
-/* Hyperclass 한글팩 — 메인 앱(GHL 화이트라벨) 로더 v4.21.30
+/* Hyperclass 한글팩 — 메인 앱(GHL 화이트라벨) 로더 v4.21.31
+ * v4.21.31: ① 제휴 관리자(afm) 맞춤 용어(customAffiliateName 'Affiliate' 등, 서버 저장값)가 영어 기본값이면 Pinia 스토어에서
+ *           한국어로 바꾼다(sync 구독, 사용자가 바꾼 값은 그대로) — afmNames. ② 한글 뒤 '을(를)·이(가)·은(는)·과(와)·(으)로' 를
+ *           받침에 맞는 조사 하나로 고른다(텍스트 노드, 앞 글자가 한글일 때만) — josa.
  * v4.21.30: 마케팅 → 제휴 관리자(client-app-affiliate-manager) 같은 출처 중계 — IFR_HOSTS 에 afm(Worker v0.8.0). 2026-12-03 벤자민 캡처.
  * v4.21.29: 중계 iframe 앱 중 메시지 컴파일러 없는 빌드(이메일 서비스 isv — 카탈로그 값이 전부 컴파일된 함수)는
  *           한국어 문자열을 그대로 넣으면 {name} 이 글자 그대로 보인다(2026-12-03 실측). 그런 앱이면 자리표시자가 있는 값만
@@ -272,7 +275,7 @@
   // API 는 게이트보다 먼저 정의한다. 게이트에 막혔을 때 __hcKoApp 이 undefined 이면
   // "로더를 안 붙였다" 와 "게이트에 막혔다" 를 콘솔에서 구분할 수 없다.
   var API = window.__hcKoApp = {
-    version: '4.21.30',
+    version: '4.21.31',
     status: function () {
       var s = JSON.parse(JSON.stringify(stats));
       s.rev = REV;
@@ -1072,8 +1075,22 @@
     if (core) kdFlag = on;
     return on;
   }
+  // v4.21.31: 변수 뒤 '을(를)' 같은 겸용 조사를 받침에 맞춰 하나로(앞 글자가 한글 음절일 때만)
+  var JOSA_RE = /([\uAC00-\uD7A3])(을\(를\)|이\(가\)|은\(는\)|과\(와\)|\(으\)로)/g;
+  var JOSA_PAIR = { '을(를)': ['을', '를'], '이(가)': ['이', '가'], '은(는)': ['은', '는'], '과(와)': ['과', '와'], '(으)로': ['으로', '로'] };
+  function josa(s) {
+    if (s.indexOf(')') < 0) return s;
+    JOSA_RE.lastIndex = 0;
+    return s.replace(JOSA_RE, function (m, ch, p) {
+      var jong = (ch.charCodeAt(0) - 0xAC00) % 28, pr = JOSA_PAIR[p];
+      if (p === '(으)로') return ch + (jong === 0 || jong === 8 ? pr[1] : pr[0]);
+      return ch + (jong ? pr[0] : pr[1]);
+    });
+  }
   function trText(n) {
     var s = n.nodeValue; if (!s || (!T && !TS)) return;
+    if (s.indexOf(')') >= 0 && JOSA_RE.test(s) && !skipNode(n)) { var js = josa(s); if (js !== s) { n.nodeValue = js; s = js; } }   // v4.21.31
+    JOSA_RE.lastIndex = 0;
     var t = s.trim(); if (!t) return;
     var od = n.ownerDocument;
     if (od !== document && od && od.__hcIfrTx) {                            // v4.21.21 중계 iframe 모듈 상수 라벨(범위 안만)
@@ -1185,6 +1202,31 @@
     var a = location.origin + '/share/';
     return v.indexOf(a) >= 0 ? v.split(a).join(PRO_ORIGIN + '/share/') : v;
   }
+  // v4.21.31: 제휴 관리자 맞춤 용어 — 서버 저장값이 영어 기본값일 때만 한국어로(사용자가 정한 이름은 건드리지 않는다)
+  var AFM_NAMES = { customAffiliateName: ['Affiliate', '제휴 파트너'], customTitleName: ['Affiliate Manager', '제휴 관리자'],
+    customPayoutName: ['Payout', '지급'], customCampaignName: ['Campaign', '캠페인'], customMediaName: ['Media', '미디어'] };
+  function afmNames(w) {
+    if (!w || w.__hcAfm) return; w.__hcAfm = 1;
+    var tries = 0;
+    (function poll() {
+      try {
+        var el = w.document.querySelector('#app'), app = el && el.__vue_app__;
+        var pin = app && app.config && app.config.globalProperties && app.config.globalProperties.$pinia;
+        var st = pin && pin._s && pin._s.get && pin._s.get('affiliateManageStore');
+        if (st) {
+          var busy = false;
+          var fix = function () {
+            if (busy) return; var p = {}, n = 0;
+            for (var k in AFM_NAMES) if (st.$state[k] === AFM_NAMES[k][0]) { p[k] = AFM_NAMES[k][1]; n++; }
+            if (n) { busy = true; try { st.$patch(p); } finally { busy = false; } }
+          };
+          fix(); st.$subscribe(fix, { flush: 'sync', detached: true });
+          return;
+        }
+      } catch (e) {}
+      if (++tries < 200) setTimeout(poll, 50);
+    })();
+  }
   function ifrProFix(w) {
     try {
       if (!w || w.__hcProFix) return; w.__hcProFix = 1;
@@ -1230,7 +1272,7 @@
       var d = ifrDoc(el);
       if (!d || d.__hcKoIfr) return;
       d.__hcKoIfr = 1; ifr.frames++;
-      try { var iw = d.defaultView; if (iw && iw.__hcIfr && iw.__hcIfr.app === 'pro') ifrProFix(iw); } catch (e) {}
+      try { var iw = d.defaultView; if (iw && iw.__hcIfr && iw.__hcIfr.app === 'pro') ifrProFix(iw); if (iw && iw.__hcIfr && iw.__hcIfr.app === 'afm') afmNames(iw); } catch (e) {}
       if (ifrDocs.indexOf(d) < 0) ifrDocs.push(d);   // ⑩ 카탈로그 병합 대상
       loadIfrDict();
       // iframe 앱은 load 뒤 인증을 거쳐 늦게 마운트된다 — 마운트 루트(#app)는 이미 있던 노드라 mo 가 새 앱을 못 본다
