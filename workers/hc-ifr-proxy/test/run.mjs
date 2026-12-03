@@ -2,12 +2,12 @@
 import worker from '../src/index.js';
 let ok = 0, bad = 0; const chk = (c, m) => { if (c) ok++; else { bad++; console.log('  ✗ ' + m); } };
 const calls = [];
-const have = { wf: new Set(['/assets/wf-a.js', '/v2/x', '/assets/index-V8vU7Pxn.js', '/assets/index.976028e2.js', '/assets/automation-workflows.js']), crm: new Set(['/assets/crm-b.css']), vibe: new Set(['/assets/vibe-c.js']), pro: new Set([]), fsb: new Set(['/assets/index-926c79d3.js', '/form-builder-v2/F1']), isv: new Set(['/assets/main.c2f96e5a.js', '/location/L1/settings/smtp_service/dedicated-domains']) };
+const have = { wf: new Set(['/assets/wf-a.js', '/v2/x', '/assets/index-V8vU7Pxn.js', '/assets/index.976028e2.js', '/assets/automation-workflows.js']), crm: new Set(['/assets/crm-b.css']), vibe: new Set(['/assets/vibe-c.js']), pro: new Set([]), fsb: new Set(['/assets/index-926c79d3.js', '/form-builder-v2/F1']), isv: new Set(['/assets/main.c2f96e5a.js', '/location/L1/settings/smtp_service/dedicated-domains']), afm: new Set(['/assets/index.0f730ea4.js', '/v2/location/L1/marketing/affiliate-manager']) };
 globalThis.fetch = async (input, init) => {
   const u = new URL(typeof input === 'string' ? input : input.url);
   calls.push(u.host + u.pathname);
   if (u.host === 'app.hyperclass.ai') return new Response('origin', { status: 200, headers: { 'x-origin': '1' } });
-  const k = u.host.startsWith('client-app-automation-workflows') ? 'wf' : u.host.startsWith('client-app-crm-settings') ? 'crm' : u.host.startsWith('leadgen-vibe-ai-builder') ? 'vibe' : u.host.startsWith('leadgen-apps-form-survey-builder') ? 'fsb' : u.host === 'prod.analyzemy.business' ? 'pro' : u.host.startsWith('ghl-isv-app-prod') ? 'isv' : null;
+  const k = u.host.startsWith('client-app-automation-workflows') ? 'wf' : u.host.startsWith('client-app-crm-settings') ? 'crm' : u.host.startsWith('leadgen-vibe-ai-builder') ? 'vibe' : u.host.startsWith('leadgen-apps-form-survey-builder') ? 'fsb' : u.host === 'prod.analyzemy.business' ? 'pro' : u.host.startsWith('ghl-isv-app-prod') ? 'isv' : u.host.startsWith('client-app-affiliate-manager') ? 'afm' : null;
   if (k === 'pro' && u.pathname === '/') return new Response('<!doctype html><html><head><script type="module" src="https://prod.analyzemy.business/165/assets/js/index-X1b165.js"></script></head><body><div id="app"></div></body></html>', { status: 200, headers: { 'content-type': 'text/html; charset=utf-8' } });
   if (!k) throw new Error('unexpected host ' + u.host);
   if (u.pathname === '/v2/x') return new Response('<html><head><title>t</title></head><body><script src="/assets/wf-a.js"></script><a href="//cdn.example/x">x</a></body></html>', { status: 200, headers: { 'content-type': 'text/html', 'set-cookie': 'a=1', 'content-security-policy': "default-src 'self'", 'x-frame-options': 'DENY' } });
@@ -28,7 +28,7 @@ chk((await r.text()) === 'asset:crm' && calls.length === 1, 'assets: referer crm
 calls.length = 0; r = await worker.fetch(R('/assets/crm-b.css', { referer: 'https://app.hyperclass.ai/assets/some.css' }));
 chk((await r.text()) === 'asset:crm' && calls.length === 2, 'assets: wrong guess → other app');
 calls.length = 0; r = await worker.fetch(R('/assets/main-app.js'));
-chk((await r.text()) === 'origin' && r.headers.get('x-origin') === '1' && calls.length === 6, 'assets: none → origin passthrough');
+chk((await r.text()) === 'origin' && r.headers.get('x-origin') === '1' && calls.length === 7, 'assets: none → origin passthrough');
 calls.length = 0; r = await worker.fetch(R('/assets/vibe-c.js', { referer: 'https://app.hyperclass.ai/__ifr/vibe/v2/location/L/vibe' }));
 chk((await r.text()) === 'asset:vibe' && calls.length === 1, 'assets: referer vibe hit first (v0.4.0)');
 calls.length = 0; r = await worker.fetch(R('/assets/x.js', {}, 'POST'));
@@ -52,7 +52,7 @@ chk((await r.text()) === 'asset:fsb' && calls.length === 1, 'assets: referer sur
 r = await worker.fetch(R('/__ifr/fsb/form-builder-v2/F1'));
 chk(r.status === 200 && r.headers.get('x-hc-ifr') === 'fsb', 'fsb relay (v0.5.0)');
 calls.length = 0; r = await worker.fetch(R('/assets/main-app.js'));
-chk((await r.text()) === 'origin' && calls.length === 6, 'assets: none → origin passthrough (5 apps + origin)');
+chk((await r.text()) === 'origin' && calls.length === 7, 'assets: none → origin passthrough (6 apps + origin)');
 r = await worker.fetch(R('/__ifr/pro/?locationId=L#/prospecting'));
 t = await r.text();
 chk(r.status === 200 && r.headers.get('x-hc-ifr') === 'pro' && t.includes('window.__hcIfr={app:"pro"') && t.includes('src="https://prod.analyzemy.business/165/assets/js/index-X1b165.js"'), 'pro relay — HTML only, absolute assets untouched (v0.6.0)');
@@ -72,5 +72,13 @@ chk((await r.text()) === 'asset:crm', 'assets: isv miss → falls back to crm');
 calls.length = 0;
 r = await worker.fetch(R('/assets/main.c2f96e5a.js', { referer: 'https://app.hyperclass.ai/v2/location/L1/automation/workflows' }));
 chk((await r.text()) === 'asset:isv', 'assets: other referer → isv reached last');
-console.log(`케이스 24 · ok 단언 ${ok} · 실패 ${bad}`);
+
+// v0.8.0: 제휴 관리자(afm)
+calls.length = 0;
+r = await worker.fetch(R('/__ifr/afm/v2/location/L1/marketing/affiliate-manager'));
+chk(r.status === 200 && r.headers.get('x-hc-ifr') === 'afm', 'afm relay (v0.8.0)');
+calls.length = 0;
+r = await worker.fetch(R('/assets/index.0f730ea4.js', { referer: 'https://app.hyperclass.ai/v2/location/L1/marketing/affiliate-manager' }));
+chk((await r.text()) === 'asset:afm' && calls.length === 1, 'assets: referer affiliate-manager → afm first (v0.8.0)');
+console.log(`케이스 26 · ok 단언 ${ok} · 실패 ${bad}`);
 process.exit(bad ? 1 : 0);
