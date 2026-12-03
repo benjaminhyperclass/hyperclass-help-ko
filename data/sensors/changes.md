@@ -774,3 +774,43 @@
 - `usersApp` 3165 → 3197
 - `voiceAiApp` 1035 → 1045
 
+## 2026-12-03 07:54 UTC — main 2292 → 2306 · manifest 2292.8376 → 2306.0
+- `agencyDashboardApp` 2402 → 2460
+- `agentBuilderApp` 1043 → 1061
+- `aiGrowthApp` 1036 → 1064
+- `appointmentModalApp` 665 → 684
+- `bladePlatformApp` 89 → 90
+- `bulkActionsApp` 3197 → 3222
+- `calendarComponentsApp` 668 → 677
+- `calendarServicesApp` 670 → 678
+- `calendarSettingsApp` 673 → 679
+- `contactsApp` 3189 → 3212
+- `contactsHighriseApp` 3211 → 3218
+- `conversationsV2App` 3211 → 3218
+- `copilotApp` 1040 → 1054
+- `crmObjectsSettingsApp` 3197 → 3215
+- `customObjectsApp` 3211 → 3218
+- `desktopCustomizerApp` 2393 → 2439
+- `emailBuilderMfaApp` 437 → 443
+- `emailHomeV2App` 442 → 444
+- `emailPreviewApp` 437 → 443
+- `emailSequenceApp` 439 → 443
+- `fieldServicesApp` 672 → 685
+- `funnelAiPreviewApp` 7 → 8
+- `i18nFeedbackApp` -feedback/v6/remoteEntry.js?nocache=true → 49
+- `knowledgeBaseApp` 979 → 1059
+- `leadconnectorIntegrationsApp` 3164 → 3217
+- `locationsApp` 2408 → 2456
+- `marketplaceApp` 211 → 212
+- `notesAiApp` 1039 → 1063
+- `opportunitiesApp` 3211 → 3218
+- `performanceAiApp` 1033 → 1066
+- `phoneIntegrationApp` 2434 → 2461
+- `resellingApp` 2430 → 2455
+- `socialPlannerApp` 394 → 397
+- `switchyardApp` 31 → 33
+- 🆕 `tasksApp` - → 3219
+- `templateLibraryApp` 182 → 183
+- `vibeEditorApp` 441 → 443
+- `voiceAiApp` 1045 → 1058
+
