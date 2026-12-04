@@ -1,4 +1,7 @@
-/* Hyperclass 한글팩 — 메인 앱(GHL 화이트라벨) 로더 v4.21.31
+/* Hyperclass 한글팩 — 메인 앱(GHL 화이트라벨) 로더 v4.21.32
+ * v4.21.32: 중계 iframe(자동화 워크플로우 등) 문서에 에이전시 사용자 지정 CSS(호스트 #customCss — 앱 테마)를 복사해 넣는다.
+ *           GHL 은 그 CSS 를 최상위 문서에만 넣어 같은 출처가 된 iframe 안은 흰 바탕·파란 버튼 그대로였다(2026-12-04 벤자민 캡처).
+ *           호스트 CSS 가 바뀌면(저장 뒤 재주입) 따라 갱신 — ifrThemeSync. 끄기: localStorage.hcKoIfrCss='0'.
  * v4.21.31: ① 제휴 관리자(afm) 맞춤 용어(customAffiliateName 'Affiliate' 등, 서버 저장값)가 영어 기본값이면 Pinia 스토어에서
  *           한국어로 바꾼다(sync 구독, 사용자가 바꾼 값은 그대로) — afmNames. ② 한글 뒤 '을(를)·이(가)·은(는)·과(와)·(으)로' 를
  *           받침에 맞는 조사 하나로 고른다(텍스트 노드, 앞 글자가 한글일 때만) — josa.
@@ -275,7 +278,7 @@
   // API 는 게이트보다 먼저 정의한다. 게이트에 막혔을 때 __hcKoApp 이 undefined 이면
   // "로더를 안 붙였다" 와 "게이트에 막혔다" 를 콘솔에서 구분할 수 없다.
   var API = window.__hcKoApp = {
-    version: '4.21.31',
+    version: '4.21.32',
     status: function () {
       var s = JSON.parse(JSON.stringify(stats));
       s.rev = REV;
@@ -1267,6 +1270,32 @@
     if (T || TS) pass(d.body);
     if (!suspended) mo.observe(d.documentElement, IFR_MO);
   }
+  // v4.21.32: 호스트의 에이전시 사용자 지정 CSS(#customCss)를 중계 iframe 문서에 복사 — 앱 테마가 iframe 안에도 서게.
+  function ifrTheme(d) {
+    try {
+      if (lsGet('hcKoIfrCss') === '0') return;
+      var src = document.getElementById('customCss'), t = src ? src.textContent : '';
+      var el = d.getElementById('hcKoThemeCss');
+      if (!t) { if (el) el.textContent = ''; return; }
+      if (!el) { el = d.createElement('style'); el.id = 'hcKoThemeCss'; (d.head || d.documentElement).appendChild(el); }
+      if (el.textContent !== t) el.textContent = t;
+    } catch (e) { ifr.fail = 'theme: ' + (e && e.message || e); }
+  }
+  function ifrThemeSync() {    // 호스트 CSS 가 바뀌거나 늦게 들어오면 붙어 있는 iframe 문서 전부에 다시
+    for (var k = 0; k < ifrDocs.length; k++) { var d = ifrDocs[k]; if (d && d.documentElement) ifrTheme(d); }
+  }
+  var ifrThemeMo = null;
+  function ifrThemeWatch() {
+    if (ifrThemeMo || !window.MutationObserver) return;
+    ifrThemeMo = new MutationObserver(function (ms) {
+      for (var i = 0; i < ms.length; i++) {
+        var m = ms[i], tg = m.target;
+        if ((tg && tg.id === 'customCss') || (tg && tg.parentNode && tg.parentNode.id === 'customCss')) { ifrThemeSync(); return; }
+        for (var j = 0; j < m.addedNodes.length; j++) { if (m.addedNodes[j].id === 'customCss') { ifrThemeSync(); return; } }
+      }
+    });
+    try { ifrThemeMo.observe(document.head, { childList: true, subtree: true, characterData: true }); } catch (e) {}
+  }
   function ifrAttach(el) {     // iframe 문서가 (다시) 뜰 때마다
     try {
       var d = ifrDoc(el);
@@ -1279,6 +1308,7 @@
       [400, 1500, 4000, 10000].forEach(function (t) { setTimeout(scanApps, t); });
       var css = d.createElement('style'); css.textContent = 'body{word-break:keep-all;overflow-wrap:anywhere}';
       (d.head || d.documentElement).appendChild(css);
+      ifrTheme(d); ifrThemeWatch();
       ifrHook(d);
     } catch (e) { ifr.fail = 'attach: ' + (e && e.message || e); }
   }
