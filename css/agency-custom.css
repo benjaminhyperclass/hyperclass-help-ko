@@ -507,4 +507,6 @@ html body .pipeline-ribbon .kanban.active{background-color:#f6eff1!important}
 .hr-tag.ui-primary,.hr-tag.ui-primary .hr-tag__content,.hr-tag.ui-primary .hr-tag__content *{color:#792b4a!important}.hr-tag.ui-primary{background-color:#f6eff1!important}.hr-tag.ui-primary .hr-tag__border{border-color:#d8b9c5!important}
 html body .internal-source-link{color:#792b4a!important}
 .border-b-blue-600,.border-b-blue-500{border-bottom-color:#8B3155!important}
+/* 보정 12-04d: 드롭다운 선택 항목·창 안 링크 */
+.n-base-select-option--selected,.hr-base-select-option--selected,.n-base-select-option--selected .n-base-select-option__content *,.hr-base-select-option--selected .hr-base-select-option__content *,.n-base-select-option__check,.hr-base-select-option__check,.new-pipeline-title,.manage-fields-button-text{color:#792b4a!important}
 /* ============================ 테마 A 끝 ============================ */
