@@ -1,4 +1,5 @@
-/* Hyperclass 한글팩 — 메인 앱(GHL 화이트라벨) 로더 v4.21.32
+/* Hyperclass 한글팩 — 메인 앱(GHL 화이트라벨) 로더 v4.21.33
+ * v4.21.33: 설정 → 캘린더(calendar-app) · 설정 → 대화 제공업체(client-app-crm-conversations) 같은 출처 중계 — IFR_HOSTS 에 cal·conv(Worker v0.9.0).
  * v4.21.32: 중계 iframe(자동화 워크플로우 등) 문서에 에이전시 사용자 지정 CSS(호스트 #customCss — 앱 테마)를 복사해 넣는다.
  *           GHL 은 그 CSS 를 최상위 문서에만 넣어 같은 출처가 된 iframe 안은 흰 바탕·파란 버튼 그대로였다(2026-12-04 벤자민 캡처).
  *           호스트 CSS 가 바뀌면(저장 뒤 재주입) 따라 갱신 — ifrThemeSync. 끄기: localStorage.hcKoIfrCss='0'.
@@ -278,7 +279,7 @@
   // API 는 게이트보다 먼저 정의한다. 게이트에 막혔을 때 __hcKoApp 이 undefined 이면
   // "로더를 안 붙였다" 와 "게이트에 막혔다" 를 콘솔에서 구분할 수 없다.
   var API = window.__hcKoApp = {
-    version: '4.21.32',
+    version: '4.21.33',
     status: function () {
       var s = JSON.parse(JSON.stringify(stats));
       s.rev = REV;
@@ -1197,7 +1198,9 @@
     'leadgen-apps-form-survey-builder.leadconnectorhq.com': 'fsb',     // v4.21.20: 폼·설문·퀴즈 빌더(Worker v0.5.0)
     'prod.analyzemy.business': 'pro',                                    // v4.21.26: 잠재고객 발굴(Worker v0.6.0)
     'ghl-isv-app-prod.leadconnectorhq.com': 'isv',                       // v4.21.28: 설정 → 이메일 서비스(Worker v0.7.0)
-    'client-app-affiliate-manager.leadconnectorhq.com': 'afm' };         // v4.21.30: 마케팅 → 제휴 관리자(Worker v0.8.0)
+    'client-app-affiliate-manager.leadconnectorhq.com': 'afm',           // v4.21.30: 마케팅 → 제휴 관리자(Worker v0.8.0)
+    'calendar-app.leadconnectorhq.com': 'cal',                           // v4.21.33: 설정 → 캘린더(Worker v0.9.0)
+    'client-app-crm-conversations.leadconnectorhq.com': 'conv' };        // v4.21.33: 설정 → 대화 제공업체(Worker v0.9.0)
   // v4.21.26: pro 앱 공유 리포트 주소 되돌리기 — 중계 문서의 location.origin 으로 만든 /share/report/ 링크를 원래 출처로.
   var PRO_ORIGIN = 'https://prod.analyzemy.business';
   function proFixStr(v) {
