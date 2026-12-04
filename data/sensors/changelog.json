@@ -124,19 +124,24 @@
   "Agency Dashboard — Consistent Filters on Every View, Plus Fixes": "2026-12-02",
   "💬 Your First Rich RCS Message, Made Easier!": "2026-12-03",
   "Deleting a task now deletes its subtasks, and restoring brings them back": "2026-12-03",
-  "Good news: Email Domain Warm-Up stays free until December 31, 2026 🎉": "2026-12-03"
+  "Good news: Email Domain Warm-Up stays free until December 31, 2026 🎉": "2026-12-03",
+  "Can’t Find the Phone Number You Need? Submit a Request": "2026-12-04",
+  "AI Studio Apps Security Updates & CVE Patches": "2026-12-04",
+  "Affiliate Webhooks (Beta) - Support Article": "2026-12-04",
+  "Meeting Room: Default notifications & settings": "2026-12-04",
+  "Loyalty & Referral is now available in Labs for Founder's Plan agencies": "2026-12-04"
  },
- "updated": "2026-12-03",
+ "updated": "2026-12-04",
  "slugs": [
-  "agency-dashboard-consistent-filters-on-every-view-plus-fixes",
+  "affiliate-webhooks-beta-support-article",
+  "ai-studio-apps-security-updates-cve-patches",
+  "cant-find-the-phone-number-you-need-submit-a-request",
   "deleting-a-task-now-deletes-its-subtasks-and-restoring-brings-them-back",
-  "field-services-now-live-on-the-founders-plan",
   "good-news-email-domain-warm-up-stays-free-until-december-31-2026",
-  "highlevel-industries-sub-accounts-built-for-restaurants-and-field-services-found",
   "introducing-custom-value-updated-trigger-in-managed-agents",
   "introducing-media-storage-folder-triggers-in-managed-agents",
-  "loyalty-referral-workflow-triggers-and-actions",
-  "secure-conversation-attachments-now-live-across-more-channels-1",
+  "loyalty-referral-is-now-available-in-labs-for-founders-plan-agencies",
+  "meeting-room-default-notifications-settings",
   "your-first-rich-rcs-message-made-easier"
  ]
 }

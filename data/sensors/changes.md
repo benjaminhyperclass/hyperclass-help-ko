@@ -814,3 +814,41 @@
 - `vibeEditorApp` 441 → 443
 - `voiceAiApp` 1045 → 1058
 
+## 2026-12-04 08:04 UTC — main 2306 → 2320 · manifest 2306.0 → 2320.8476
+- `actionsPlatformApp` 1018 → 1070
+- `agentBuilderApp` 1061 → 1068
+- `agentStudioApp` 1046 → 1069
+- `aiEmployeesApp` 3209 → 3229
+- `calendarComponentsApp` 677 → 687
+- `clientPortalBuilder` 2392 → 2476
+- `contactsApp` 3212 → 3226
+- `contactsHighriseApp` 3218 → 3228
+- `conversationsV2App` 3218 → 3234
+- `customObjectsApp` 3218 → 3228
+- `emailBuilderMfaApp` 443 → 448
+- `funnelWebsiteApp` 259 → 260
+- `integrationsApp` 205 → 214
+- `knowledgeBaseApp` 1059 → 1065
+- `kollabSupportApp` 2348 → 2476
+- `locationBillingApp` 2424 → 2463
+- `locationsApp` 2456 → 2463
+- `marketplaceApp` 212 → 213
+- `mediaCenterApp` 194 → 198
+- `meetingsApp` 2388 → 2467
+- `opportunitiesApp` 3218 → 3228
+- `performanceAiApp` 1066 → 1072
+- `phoneIntegrationApp` 2461 → 2475
+- `restaurantsApp` 3205 → 3232
+- `saasApp` 2424 → 2463
+- `snapshotsApp` 2438 → 2473
+- `socialPlannerApp` 397 → 398
+- `storeCatalogApp` 61 → 64
+- `storeWidgetApp` 55 → 65
+- `superagentsApp` 1048 → 1071
+- `switchyardApp` 33 → 36
+- `tasksApp` 3219 → 3230
+- `templateLibraryApp` 183 → 184
+- `vibeEditorApp` 443 → 448
+- `walletKitApp` 2208 → 2463
+- `wordpressApp` 2407 → 2466
+
