@@ -456,4 +456,12 @@ body:not(:has(.hl_login)) .hl_header,body:not(:has(.hl_login)) .hl_topbar-tabs,b
 #canny_logs-toggle{background-color:#6D7A72!important;border-color:#6D7A72!important}
 #recent_activities-toggle{background-color:#203E33!important;border-color:#203E33!important}
 #hl_header--help-icon{box-shadow:inset 0 0 0 40px #6D7A72!important;border-color:#6D7A72!important}
+/* 보정 12-04b: 중계 iframe(자동화 워크플로우 등) 안 — 로더가 이 CSS를 iframe에도 복사함 */
+.bg-gray-50.min-h-screen{background-color:#F5F4EE!important}
+.ui-table-container{background-color:#FBFAF6!important}
+.hr-data-table-thead,.hr-data-table-thead tr,.hr-data-table-thead th{background-color:#F2F0E8!important}
+.hr-data-table-tbody tr,.hr-data-table-tbody td{background-color:#FBFAF6!important}
+.hr-pagination-item--active{color:#792b4a!important;border-color:#8B3155!important}
+.wf-custom-build-wth-ai-button{background-color:#f6eff1!important}
+.wf-custom-build-wth-ai-button,.wf-custom-build-wth-ai-button .hr-button__content,.wf-custom-build-wth-ai-button svg,.wf-custom-build-wth-ai-button .hr-button__border{color:#8B3155!important;border-color:#8B3155!important}
 /* ============================ 테마 A 끝 ============================ */
