@@ -450,4 +450,10 @@ body:not(:has(.hl_login)) .hl_header,body:not(:has(.hl_login)) .hl_topbar-tabs,b
 .hr-data-table thead tr,.hr-data-table__header,.hr-data-table__header th,.hr-data-table thead th{background-color:#F2F0E8!important}
 .hr-data-table tbody tr,.hr-data-table tbody td{background-color:#FBFAF6!important}
 .hr-data-table tbody tr:hover td{background-color:#F6F4EC!important}
+/* 보정 12-04: 상단 헤더 아이콘 버튼 브랜드 색 (도움말 버튼은 인라인 색이라 inset 그림자로 덮음) */
+.hl_header .platform-ui__highrise button.bg-success-600{background-color:#203E33!important}
+#hl_header--copilot-icon{background:#8B3155!important;background-image:none!important;border-color:#8B3155!important}
+#canny_logs-toggle{background-color:#6D7A72!important;border-color:#6D7A72!important}
+#recent_activities-toggle{background-color:#203E33!important;border-color:#203E33!important}
+#hl_header--help-icon{box-shadow:inset 0 0 0 40px #6D7A72!important;border-color:#6D7A72!important}
 /* ============================ 테마 A 끝 ============================ */
