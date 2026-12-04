@@ -464,4 +464,47 @@ body:not(:has(.hl_login)) .hl_header,body:not(:has(.hl_login)) .hl_topbar-tabs,b
 .hr-pagination-item--active{color:#792b4a!important;border-color:#8B3155!important}
 .wf-custom-build-wth-ai-button{background-color:#f6eff1!important}
 .wf-custom-build-wth-ai-button,.wf-custom-build-wth-ai-button .hr-button__content,.wf-custom-build-wth-ai-button svg,.wf-custom-build-wth-ai-button .hr-button__border{color:#8B3155!important;border-color:#8B3155!important}
+/* 보정 12-04c: 앱 전체 순회(사이드바 29개 메뉴·하위 탭) 뒤 공통 부품 — 네이티브 UI 부품·링크·칩·로딩 */
+#sidebar-v2 .hl_collapse-button,.hl_collapse-button{background-color:#F5F4EE!important;color:#6D7A72!important}
+a.btn.btn-circle.hl_header--copy-link:not(#hl_header--copilot-icon){box-shadow:inset 0 0 0 40px #6D7A72!important;border-color:#6D7A72!important}
+.n-loading-bar--starting,.n-loading-bar--finishing{background-color:#8B3155!important;box-shadow:none!important}
+.n-base-loading__icon,.hr-base-loading__icon{color:#8B3155!important}
+.v-moon2{background-color:#8B3155!important}.v-moon3{border-color:#8B3155!important}
+.n-pagination-item--active,.hr-pagination-item--active{color:#792b4a!important;border-color:#8B3155!important}
+.n-switch--active .n-switch__rail,.hr-switch--active .hr-switch__rail{background-color:#8B3155!important}
+.n-checkbox--checked .n-checkbox-box,.hr-checkbox--checked .hr-checkbox-box,.n-checkbox--indeterminate .n-checkbox-box,.hr-checkbox--indeterminate .hr-checkbox-box{background-color:#8B3155!important}
+.n-checkbox--checked .n-checkbox-box__border,.hr-checkbox--checked .hr-checkbox-box__border,.n-checkbox--indeterminate .n-checkbox-box__border,.hr-checkbox--indeterminate .hr-checkbox-box__border{border-color:#8B3155!important}
+.n-radio--checked .n-radio__dot,.hr-radio--checked .hr-radio__dot{box-shadow:inset 0 0 0 1px #8B3155!important}
+.n-radio--checked .n-radio__dot::before,.hr-radio--checked .hr-radio__dot::before{background:#8B3155!important}
+.n-radio-button--checked,.hr-radio-button--checked{border-color:#8B3155!important;color:#792b4a!important}
+.n-button--primary-type:not(.n-button--disabled),.hr-button--primary-type:not(.hr-button--disabled){background-color:#8B3155!important;color:#fff!important}
+.n-button--primary-type:not(.n-button--disabled):hover,.hr-button--primary-type:not(.hr-button--disabled):hover{background-color:#792b4a!important}
+.n-button--primary-type .n-button__border,.n-button--primary-type .n-button__state-border,.hr-button--primary-type .hr-button__border,.hr-button--primary-type .hr-button__state-border{border-color:#8B3155!important}
+.n-base-selection--focus .n-base-selection__state-border,.n-base-selection--active .n-base-selection__state-border,.hr-base-selection--focus .hr-base-selection__state-border,.hr-base-selection--active .hr-base-selection__state-border,.n-input--focus .n-input__state-border,.hr-input--focus .hr-input__state-border{border-color:#c394a7!important;box-shadow:0 0 0 2px rgba(139,49,85,.15)!important}
+.hr-tag--primary-type,.hr-tag--blue,.n-tag--info-type,.n-tag--primary-type{color:#792b4a!important;background-color:#f6eff1!important}
+.hr-tag--primary-type .hr-tag__border,.hr-tag--blue .hr-tag__border,.n-tag--info-type .n-tag__border,.n-tag--primary-type .n-tag__border{border-color:#d8b9c5!important}
+.primary-email,.extra-count,.internal-source-link,.documentation-link,.text-blue-500,.text-blue-400,.text-blue-800,.text-blue-900{color:#792b4a!important}
+.btn-outline-primary{color:#8B3155!important;border-color:#8B3155!important}
+.btn-outline-primary:hover{background-color:#8B3155!important;color:#fff!important}
+.border-blue-500,.border-blue-600,.border-blue-700,.\!border-primary-600,.\!border-blue-500,.\!border-blue-600,[class*="border-[#1570ef]" i],[class*="border-[#2563eb]" i]{border-color:#8B3155!important}
+.border-blue-100,.border-blue-200,.border-blue-300,.\!border-blue-200,.\!border-blue-300,[class*="border-[#b2ccff]" i],[class*="border-[#d1e0ff]" i]{border-color:#d8b9c5!important}
+.bg-blue-500,.bg-blue-600,.\!bg-blue-500,.\!bg-blue-600{background-color:#8B3155!important}
+.\!bg-blue-50,.\!bg-blue-100,.bg-blue-25,[class*="bg-[#F7F9FD]" i],[class*="bg-[#eaeffc]" i]{background-color:#f6eff1!important}
+.chat-bubble-outbound{background-color:#f6eff1!important;border-color:#eadae0!important}
+.hl-info.n-alert{background-color:#f6eff1!important}.hl-info .n-alert__border{border-color:#eadae0!important}
+.kanban.active,.d-flex.button,.mam-newbtn,.askai-banner__pill,.fd-slippage-summary-chip,.count{background-color:#f6eff1!important}
+.d-flex.button,.mam-newbtn,.askai-banner__pill,.askai-banner--sparkle{border-color:#d8b9c5!important}
+.mam-newbtn,.mam-newbtn__ic,.askai-banner__pill,.count,.fd-slippage-summary-chip-label,.fd-slippage-summary-chip-count,.fd-readiness-icon,.fd-summary-total-cell,.view-tab--active,.view-tab--active .view-tab-icon,.view-tab--active .view-tab-label,.ui-text-md-normal.text-primary-600{color:#792b4a!important}
+.view-tab--active{border-color:#8B3155!important}
+.fd-slippage-summary-chip-count,.fd-readiness-icon-blue,.mhome__send{background-color:#eadae0!important}
+.statistic-card-wrapper.selected{border-color:#8B3155!important}
+.beta-badge,.tpl-header__eyebrow{color:#8B3155!important;border-color:#d8b9c5!important}
+.tpl-browse-all__btn{background-color:#8B3155!important}
+.topmenu-navitem.active,.topmenu-navitem.router-link-active,.topmenu-navitem.router-link-exact-active{border-bottom-color:#8B3155!important}
+.topmenu-navitem.active span,.topmenu-navitem.router-link-active span{color:#792b4a!important}
+.pipeline-ribbon .hr-button--default-type,.pipeline-ribbon .hr-button--default-type .hr-button__content,.d-flex.button.active,.d-flex.button.active span{color:#792b4a!important}
+html body .pipeline-ribbon .kanban.active{background-color:#f6eff1!important}
+.hr-tag.ui-primary,.hr-tag.ui-primary .hr-tag__content,.hr-tag.ui-primary .hr-tag__content *{color:#792b4a!important}.hr-tag.ui-primary{background-color:#f6eff1!important}.hr-tag.ui-primary .hr-tag__border{border-color:#d8b9c5!important}
+html body .internal-source-link{color:#792b4a!important}
+.border-b-blue-600,.border-b-blue-500{border-bottom-color:#8B3155!important}
 /* ============================ 테마 A 끝 ============================ */
