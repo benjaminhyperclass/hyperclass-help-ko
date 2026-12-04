@@ -129,19 +129,25 @@
   "AI Studio Apps Security Updates & CVE Patches": "2026-12-04",
   "Affiliate Webhooks (Beta) - Support Article": "2026-12-04",
   "Meeting Room: Default notifications & settings": "2026-12-04",
-  "Loyalty & Referral is now available in Labs for Founder's Plan agencies": "2026-12-04"
+  "Loyalty & Referral is now available in Labs for Founder's Plan agencies": "2026-12-04",
+  "Calling improvements: contact names on desk phones, plus fixes": "2026-12-04",
+  "Keep your numbers out of spam with Best choice (Labs)": "2026-12-04",
+  "Know when your internet or mic is hurting a call": "2026-12-04",
+  "Know when your dialer is ready for calls": "2026-12-04",
+  "WhatsApp business usernames, now in HighLevel": "2026-12-04",
+  "Ask AI now answers your agency dashboard revenue questions": "2026-12-04"
  },
  "updated": "2026-12-04",
  "slugs": [
   "affiliate-webhooks-beta-support-article",
   "ai-studio-apps-security-updates-cve-patches",
+  "ask-ai-now-answers-your-agency-dashboard-revenue-questions",
+  "calling-improvements-contact-names-on-desk-phones-plus-fixes",
   "cant-find-the-phone-number-you-need-submit-a-request",
-  "deleting-a-task-now-deletes-its-subtasks-and-restoring-brings-them-back",
-  "good-news-email-domain-warm-up-stays-free-until-december-31-2026",
-  "introducing-custom-value-updated-trigger-in-managed-agents",
-  "introducing-media-storage-folder-triggers-in-managed-agents",
-  "loyalty-referral-is-now-available-in-labs-for-founders-plan-agencies",
+  "keep-your-numbers-out-of-spam-with-best-choice-labs",
+  "know-when-your-dialer-is-ready-for-calls",
+  "know-when-your-internet-or-mic-is-hurting-a-call",
   "meeting-room-default-notifications-settings",
-  "your-first-rich-rcs-message-made-easier"
+  "whatsapp-business-usernames-now-in-highlevel"
  ]
 }
