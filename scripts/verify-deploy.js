@@ -23,8 +23,8 @@
    ───────────────────────────────────────────────────────────────────── */
 (() => {
   const EXPECT = {
-    version: '4.21.31',     // 포인터 loader.stable cdn f1771a9 (2026-12-03 — 제휴 관리자 중계 afm·맞춤 용어·조사)
-    revPrefix: 'f1771a9',   // 사전 v4.2.99 — 제휴 관리자 카탈로그
+    version: '4.21.33',     // 포인터 loader.stable cdn ec1fc75 (2026-12-04 — 캘린더·대화 제공업체 중계 cal·conv)
+    revPrefix: 'ec1fc75',   // 사전 v4.2.101 — 캘린더·대화 제공업체 카탈로그
     textEntries: 9383,      // _text — 배포된 core 건수(pretty 보다 C7 미배포분만큼 적다) (별도로 _textScoped 1,404 — status().scopedEntries)
   };
   const A = window.__hcKoApp;

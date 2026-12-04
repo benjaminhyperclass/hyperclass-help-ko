@@ -492,3 +492,8 @@ superagentsApp(Managed Agents 빌더·목록·채팅 레이어)의 제품명 표
 - 데이터(이메일·이름·ID·코드), 타사 결제·연동 앱 이름과 설명, 샘플 인보이스·견적서 문구는 번역하지 않음.
 - 사전 v4.2.97: _text 524(설정 → Labs 새 기능 소개 437줄 포함) + _textScoped 15. 실측: Labs 화면 826노드 중 영어 33(제품명·조각).
 - 남은 것: AI 성과 화면이 GHL 쪽 번역 키(evals.aiSupervisor.*)를 그대로 노출 — 단어 1개 키라 사전 규칙(C12·C13)상 넣지 않음.
+
+## 2026-12-04 — 설정 → 캘린더·대화 제공업체 같은 출처 중계 (로더 v4.21.33 전 고객)
+- Worker hc-ifr-proxy v0.9.0(대시보드 배포 5ed060d9): cal(calendar-app)·conv(client-app-crm-conversations). 둘 다 루트 /assets/, 깊은 경로는 원래도 404 + 앱 HTML(그대로 둔다).
+- 사전 v4.2.101: ifrApps 캘린더 1,673키(Reserve with Google 옛 업종 lsa.* 는 화면에 안 쓰여 제외), 대화 제공업체 10키.
+- 실측(r6JD, ?hcch=next): 캘린더 목록·서비스 캘린더·환경설정·내 예약 가능 시간·캘린더 편집(기본 정보·예약 규칙·양식·결제) 한국어. 남은 영어 = 편집기 'Paragraph', 색상 이름 툴팁, 가용 요약 'Mon, Tue… 12:00 AM to 11:55 PM', 데이터(이름·Google Meet·KakaoTalk).
