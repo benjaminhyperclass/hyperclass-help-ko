@@ -497,3 +497,7 @@ superagentsApp(Managed Agents 빌더·목록·채팅 레이어)의 제품명 표
 - Worker hc-ifr-proxy v0.9.0(대시보드 배포 5ed060d9): cal(calendar-app)·conv(client-app-crm-conversations). 둘 다 루트 /assets/, 깊은 경로는 원래도 404 + 앱 HTML(그대로 둔다).
 - 사전 v4.2.101: ifrApps 캘린더 1,673키(Reserve with Google 옛 업종 lsa.* 는 화면에 안 쓰여 제외), 대화 제공업체 10키.
 - 실측(r6JD, ?hcch=next): 캘린더 목록·서비스 캘린더·환경설정·내 예약 가능 시간·캘린더 편집(기본 정보·예약 규칙·양식·결제) 한국어. 남은 영어 = 편집기 'Paragraph', 색상 이름 툴팁, 가용 요약 'Mon, Tue… 12:00 AM to 11:55 PM', 데이터(이름·Google Meet·KakaoTalk).
+
+## 2026-12-04 — GHL 지원 전화번호 숨김 (로더 v4.21.34 전 고객)
+- 벤자민 '숨겨줘': 청구/결제 구독 카드 '결제 관련 문의가 있으신가요? 문의처 +1 (888)…' 를 카드째 숨김(.hr-dash-card:has(tel 링크)) + 그 번호 tel: 링크 어디서든 숨김. 번역이 아니라 CSS — 앱이 카드 구조를 바꾸면 다시 확인.
+- 같은 날: 매일 신규 계정 자동 한글화 대상에 최근 4개 계정 포함(벤자민 승인) — 처리 목록 baseline 에서 뺌.
