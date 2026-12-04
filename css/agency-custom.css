@@ -509,4 +509,10 @@ html body .internal-source-link{color:#792b4a!important}
 .border-b-blue-600,.border-b-blue-500{border-bottom-color:#8B3155!important}
 /* 보정 12-04d: 드롭다운 선택 항목·창 안 링크 */
 .n-base-select-option--selected,.hr-base-select-option--selected,.n-base-select-option--selected .n-base-select-option__content *,.hr-base-select-option--selected .hr-base-select-option__content *,.n-base-select-option__check,.hr-base-select-option__check,.new-pipeline-title,.manage-fields-button-text{color:#792b4a!important}
+/* 보정 12-04e: 화면 아래 흰 띠·페이지 바탕(회색 25/50·흰색)·스크롤바 길 → 아이보리, 표·목록 바탕 → 카드 아이보리 */
+section:has(> #marketplace-app),.pagination-wrapper,.tabulator-footer,#location-dashboard,#launchpad-micro-app,.opportunityPage,#pipeline-page,#clientportal-builder,.app-root.bg-gray-50,.askai-page,.askai-sidebar,.sa-shell-host,.agents-shell__body,.mam-chat,.hl-wrapper-container.bg-gray-25,.hl_wrapper--inner.email-builder,.email-marketing-chrome__bar,#smart-list-views-bar,.askai-sidebar__main,.mam-host,.mam,.mhome{background-color:#F5F4EE!important}
+.ui-card,.crm-marketplace-app-details-card,.hr-data-table-wrapper,.ui-table-container__wrapper,.hr-data-table-table,.n-data-table-table,.table-container,.ghl-table-container,.tabulator,.tabulator-table,.tabulator-tableholder,.my-table,#table-container,#fc-calendar-container-v2,#mediaCenter .bg-white,#bulkActionsList .bg-white,#dashboard-layout-container,#location-custom-reports .bg-white,#clientportal-builder .bg-gray-50{background-color:#FBFAF6!important}
+.n-data-table-thead,.n-data-table-th,.tabulator-header,.tabulator-header .tabulator-col{background-color:#F2F0E8!important}
+html,body,.hl_wrapper,#marketplace-app,.overflow-y-scroll,.overflow-y-auto,.overflow-auto,.overflow-scroll{scrollbar-color:#CFCBBE transparent}
+.tabulator-row,.tabulator-row .tabulator-cell{background-color:#FBFAF6!important}.tabulator-row:hover,.tabulator-row:hover .tabulator-cell{background-color:#F6F4EC!important}.tabulator-row.tabulator-selected,.tabulator-row.tabulator-selected .tabulator-cell{background-color:#f6eff1!important}
 /* ============================ 테마 A 끝 ============================ */
