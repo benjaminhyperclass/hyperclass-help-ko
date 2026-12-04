@@ -1,4 +1,6 @@
-/* Hyperclass 한글팩 — 메인 앱(GHL 화이트라벨) 로더 v4.21.33
+/* Hyperclass 한글팩 — 메인 앱(GHL 화이트라벨) 로더 v4.21.34
+ * v4.21.34: 에이전시 설정 → 청구/결제 → 구독 카드 '결제 관련 문의가 있으신가요? 문의처 +1 (888) 732-4197'(GHL 지원 전화) 숨김 —
+ *           카드(.hr-dash-card) 통째로 + 어디서든 그 번호 tel: 링크. 화이트라벨 규칙(GHL 전화번호 노출 금지), 2026-12-04 벤자민 '숨겨줘'.
  * v4.21.33: 설정 → 캘린더(calendar-app) · 설정 → 대화 제공업체(client-app-crm-conversations) 같은 출처 중계 — IFR_HOSTS 에 cal·conv(Worker v0.9.0).
  * v4.21.32: 중계 iframe(자동화 워크플로우 등) 문서에 에이전시 사용자 지정 CSS(호스트 #customCss — 앱 테마)를 복사해 넣는다.
  *           GHL 은 그 CSS 를 최상위 문서에만 넣어 같은 출처가 된 iframe 안은 흰 바탕·파란 버튼 그대로였다(2026-12-04 벤자민 캡처).
@@ -279,7 +281,7 @@
   // API 는 게이트보다 먼저 정의한다. 게이트에 막혔을 때 __hcKoApp 이 undefined 이면
   // "로더를 안 붙였다" 와 "게이트에 막혔다" 를 콘솔에서 구분할 수 없다.
   var API = window.__hcKoApp = {
-    version: '4.21.33',
+    version: '4.21.34',
     status: function () {
       var s = JSON.parse(JSON.stringify(stats));
       s.rev = REV;
@@ -321,7 +323,9 @@
     if (document.getElementById('hc-ko-app-style')) return;
     var css = document.createElement('style');
     css.id = 'hc-ko-app-style';
-    css.textContent = 'html[lang="ko"] body{word-break:keep-all;overflow-wrap:anywhere}';
+    css.textContent = 'html[lang="ko"] body{word-break:keep-all;overflow-wrap:anywhere}' +
+      // v4.21.34: GHL 지원 전화번호(화이트라벨 금지) — 청구/결제 구독 카드 통째로, 그 밖의 곳은 링크만
+      '.hr-dash-card:has(a[href^="tel:+1888732"]),a[href^="tel:+1888732"],a[href^="tel:18887324197"]{display:none!important}';
     (document.head || document.documentElement).appendChild(css);
   }
 
