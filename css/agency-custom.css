@@ -388,3 +388,125 @@ div.hl_login--body {
 #tb_prospecting:not([href*="1r0pJRd1cQQ5DZsjSbc9"]) {
   display: none !important;
 }
+
+/* ==============================================================
+   Hyperclass 앱 테마 A — 아이보리 사이드바 + 버건디 버튼 (캐러셀 밝은 장)
+   기준: Hyperclass_CRM_Carousel_4x5 (아이보리 #F5F4EE · 숲색 #203E33/#162F27 · 버건디 #8B3155)
+   적용 위치: 에이전시 설정 > 회사 > 화이트라벨 > 사용자 지정 CSS 의 맨 아래에 덧붙임
+   기존 로그인 화면 CSS(:has(.hl_login) 스코프)는 그대로 둔다.
+   되돌리기: 이 블록만 지우고 저장하면 원래 파란 테마로 돌아간다.
+   ============================================================== */
+
+/* 1. HighLevel 기본 파랑 → 브랜드 색 (CSS 변수) */
+:root{--primary-25:#faf7f8;--primary-50:#f6eff1;--primary-100:#eadae0;--primary-200:#d8b9c5;--primary-300:#c394a7;--primary-400:#ab6b85;--primary-500:#994a69;--primary-600:#8B3155;--primary-700:#792b4a;--primary-800:#692540;--primary-900:#591f37;--blue-dark-500:#994a69;--blue-dark-600:#8B3155;--blue-dark-700:#792b4a;--blue-dark-800:#692540;--app-shell-brand:#8B3155;--primary:#8B3155;--blue:#8B3155;--custom-primary:#8B3155}
+.hr-config-provider,.hr-wrapper-container,#app,body{--primary-25:#faf7f8!important;--primary-50:#f6eff1!important;--primary-100:#eadae0!important;--primary-200:#d8b9c5!important;--primary-300:#c394a7!important;--primary-400:#ab6b85!important;--primary-500:#994a69!important;--primary-600:#8B3155!important;--primary-700:#792b4a!important;--primary-800:#692540!important;--primary-900:#591f37!important;}
+
+/* 2. 본문 바탕을 캐러셀 아이보리로 */
+body:not(:has(.hl_login)),.hl_wrapper,.hr-wrapper-container,#launchpad-app-v2{background-color:#F5F4EE!important}
+
+/* 사이드바: 아이보리 바탕 · 숲색 글자 · 선택 항목은 버건디 */
+body:not(:has(.hl_login)) #sidebar-v2{background:#F5F4EE!important;border-right:1px solid #E6E8E1!important}
+#sidebar-v2 nav a,#sidebar-v2 nav a span{color:#203E33!important}
+#sidebar-v2 nav a.active{background:#EAE8DE!important;opacity:1!important;box-shadow:inset 3px 0 0 #8B3155}
+#sidebar-v2 nav a.active span,#sidebar-v2 nav a.active svg{color:#8B3155!important}
+
+/* 3. 파랑이 직접 박혀 있는 화면 조각들 */
+.bg-primary-25{background-color:#faf7f8!important}.text-primary-25{color:#faf7f8!important}.border-primary-25{border-color:#faf7f8!important}.hover\:bg-primary-25:hover{background-color:#faf7f8!important}
+.bg-primary-50{background-color:#f6eff1!important}.text-primary-50{color:#f6eff1!important}.border-primary-50{border-color:#f6eff1!important}.hover\:bg-primary-50:hover{background-color:#f6eff1!important}
+.bg-primary-100{background-color:#eadae0!important}.text-primary-100{color:#eadae0!important}.border-primary-100{border-color:#eadae0!important}.hover\:bg-primary-100:hover{background-color:#eadae0!important}
+.bg-primary-200{background-color:#d8b9c5!important}.text-primary-200{color:#d8b9c5!important}.border-primary-200{border-color:#d8b9c5!important}.hover\:bg-primary-200:hover{background-color:#d8b9c5!important}
+.bg-primary-300{background-color:#c394a7!important}.text-primary-300{color:#c394a7!important}.border-primary-300{border-color:#c394a7!important}.hover\:bg-primary-300:hover{background-color:#c394a7!important}
+.bg-primary-400{background-color:#ab6b85!important}.text-primary-400{color:#ab6b85!important}.border-primary-400{border-color:#ab6b85!important}.hover\:bg-primary-400:hover{background-color:#ab6b85!important}
+.bg-primary-500{background-color:#994a69!important}.text-primary-500{color:#994a69!important}.border-primary-500{border-color:#994a69!important}.hover\:bg-primary-500:hover{background-color:#994a69!important}
+.bg-primary-600{background-color:#8B3155!important}.text-primary-600{color:#8B3155!important}.border-primary-600{border-color:#8B3155!important}.hover\:bg-primary-600:hover{background-color:#8B3155!important}
+.bg-primary-700{background-color:#792b4a!important}.text-primary-700{color:#792b4a!important}.border-primary-700{border-color:#792b4a!important}.hover\:bg-primary-700:hover{background-color:#792b4a!important}
+.bg-primary-800{background-color:#692540!important}.text-primary-800{color:#692540!important}.border-primary-800{border-color:#692540!important}.hover\:bg-primary-800:hover{background-color:#692540!important}
+.bg-primary-900{background-color:#591f37!important}.text-primary-900{color:#591f37!important}.border-primary-900{border-color:#591f37!important}.hover\:bg-primary-900:hover{background-color:#591f37!important}
+[class*="text-[#004eeb]" i],[class*="text-[#155eef]" i],[class*="text-[#2970ff]" i],[class*="text-[#0040c1]" i],[class*="text-[#175cd3]" i],[class*="text-[#1570ef]" i],[class*="text-[#2e90fa]" i],[class*="text-[#188bf6]" i],[class*="text-[#38a0db]" i],[class*="text-[#00359e]" i]{color:#792b4a!important}
+[class*="bg-[#004eeb]" i],[class*="bg-[#155eef]" i],[class*="bg-[#2970ff]" i],[class*="bg-[#0040c1]" i],[class*="bg-[#175cd3]" i],[class*="bg-[#1570ef]" i],[class*="bg-[#2e90fa]" i],[class*="bg-[#188bf6]" i],[class*="bg-[#38a0db]" i],[class*="bg-[#00359e]" i]{background-color:#8B3155!important}
+[class*="border-[#004eeb]" i],[class*="border-[#155eef]" i],[class*="border-[#2970ff]" i],[class*="border-[#0040c1]" i],[class*="border-[#175cd3]" i],[class*="border-[#1570ef]" i],[class*="border-[#2e90fa]" i],[class*="border-[#188bf6]" i],[class*="border-[#38a0db]" i],[class*="border-[#00359e]" i]{border-color:#8B3155!important}
+[class*="bg-[#eff4ff]" i],[class*="bg-[#d1e0ff]" i],[class*="bg-[#eff8ff]" i],[class*="bg-[#f5f8ff]" i]{background-color:#f6eff1!important}
+[class*="text-blue-6"],[class*="text-blue-7"],[class*="text-curious-blue"],.text-004eeb,.text-004EEB{color:#792b4a!important}
+[class*="bg-blue-6"],[class*="bg-blue-7"],[class*="bg-curious-blue-5"]{background-color:#8B3155!important}
+.bg-blue-50,.bg-blue-100{background-color:#f6eff1!important}
+.hl-tabs__tab--active,.hl-tabs__tab--active .hl-tabs__label,.hr-tabs-tab--active,.hr-tabs-tab--active .hr-tabs-tab__label,.inner-count,.data-count-badge{color:#792b4a!important}
+.hl-tabs__tab--active::after,.hl-tabs__active-bar,.hl-tabs__bar,.n-tabs-bar,.hr-tabs-bar,.hr-progress-graph-line-fill{background-color:#8B3155!important}
+.topmenu-nav a.router-link-active,[class*="topmenu"] a.router-link-active,[class*="topmenu"] a.router-link-active span{color:#792b4a!important;border-bottom-color:#8B3155!important}
+.data-count-badge,.bulk-action,.account-type__tabs{background-color:#f6eff1!important}
+.account-type__tabs-btn{color:#8B3155!important}.account-type__tabs-btn.active{background:#8B3155!important;color:#fff!important}
+.btn-primary,.btn-blue{background-color:#8B3155!important;border-color:#8B3155!important;color:#fff!important}
+html body .tabulator .tabulator-page.active,html body .tabulator-page.active{color:#792b4a!important;border-color:#8B3155!important;background:#fff!important}
+/* 보정 12-03: 사이드바 배지 대비 · 탭 · 본문 바탕 아이보리 */
+#sidebar-v2 nav a span.hl_moved_badge{background:#8B3155!important;color:#FFFFFF!important}
+#sidebar-v2 nav a span.hl_new_badge{background:#FFBC00!important;color:#203E33!important}
+body #sidebar-v2 nav a{opacity:.85!important}
+body #sidebar-v2 nav a.active,body #sidebar-v2 nav a:hover{opacity:1!important}
+.n-tabs .n-tabs-tab.n-tabs-tab--active,.n-tabs .n-tabs-tab.n-tabs-tab--active .n-tabs-tab__label{color:#792b4a!important}
+.n-tabs .n-tabs-bar{background-color:#8B3155!important}
+html body a.btn.btn-primary{background-color:#8B3155!important;border-color:#8B3155!important;color:#fff!important}
+body:not(:has(.hl_login)) .hl_header,body:not(:has(.hl_login)) .hl_topbar-tabs,body:not(:has(.hl_login)) .hl_header--controls,#social-planner-mf,.sp-page-header,.sp-tab-content-wrapper{background-color:#F5F4EE!important}
+.tab-content-layout__card,.hr-card,.n-card,.hl-card,.card{background-color:#FBFAF6!important}
+.tab-content-layout__card .hr-wrapper-container,.hr-card .hr-wrapper-container,.n-card .hr-wrapper-container,.hr-wrapper-container .hr-wrapper-container{background-color:transparent!important}
+.hr-data-table thead tr,.hr-data-table__header,.hr-data-table__header th,.hr-data-table thead th{background-color:#F2F0E8!important}
+.hr-data-table tbody tr,.hr-data-table tbody td{background-color:#FBFAF6!important}
+.hr-data-table tbody tr:hover td{background-color:#F6F4EC!important}
+/* 보정 12-04: 상단 헤더 아이콘 버튼 브랜드 색 (도움말 버튼은 인라인 색이라 inset 그림자로 덮음) */
+.hl_header .platform-ui__highrise button.bg-success-600{background-color:#203E33!important}
+#hl_header--copilot-icon{background:#8B3155!important;background-image:none!important;border-color:#8B3155!important}
+#canny_logs-toggle{background-color:#6D7A72!important;border-color:#6D7A72!important}
+#recent_activities-toggle{background-color:#203E33!important;border-color:#203E33!important}
+#hl_header--help-icon{box-shadow:inset 0 0 0 40px #6D7A72!important;border-color:#6D7A72!important}
+/* 보정 12-04b: 중계 iframe(자동화 워크플로우 등) 안 — 로더가 이 CSS를 iframe에도 복사함 */
+.bg-gray-50.min-h-screen{background-color:#F5F4EE!important}
+.ui-table-container{background-color:#FBFAF6!important}
+.hr-data-table-thead,.hr-data-table-thead tr,.hr-data-table-thead th{background-color:#F2F0E8!important}
+.hr-data-table-tbody tr,.hr-data-table-tbody td{background-color:#FBFAF6!important}
+.hr-pagination-item--active{color:#792b4a!important;border-color:#8B3155!important}
+.wf-custom-build-wth-ai-button{background-color:#f6eff1!important}
+.wf-custom-build-wth-ai-button,.wf-custom-build-wth-ai-button .hr-button__content,.wf-custom-build-wth-ai-button svg,.wf-custom-build-wth-ai-button .hr-button__border{color:#8B3155!important;border-color:#8B3155!important}
+/* 보정 12-04c: 앱 전체 순회(사이드바 29개 메뉴·하위 탭) 뒤 공통 부품 — 네이티브 UI 부품·링크·칩·로딩 */
+#sidebar-v2 .hl_collapse-button,.hl_collapse-button{background-color:#F5F4EE!important;color:#6D7A72!important}
+a.btn.btn-circle.hl_header--copy-link:not(#hl_header--copilot-icon){box-shadow:inset 0 0 0 40px #6D7A72!important;border-color:#6D7A72!important}
+.n-loading-bar--starting,.n-loading-bar--finishing{background-color:#8B3155!important;box-shadow:none!important}
+.n-base-loading__icon,.hr-base-loading__icon{color:#8B3155!important}
+.v-moon2{background-color:#8B3155!important}.v-moon3{border-color:#8B3155!important}
+.n-pagination-item--active,.hr-pagination-item--active{color:#792b4a!important;border-color:#8B3155!important}
+.n-switch--active .n-switch__rail,.hr-switch--active .hr-switch__rail{background-color:#8B3155!important}
+.n-checkbox--checked .n-checkbox-box,.hr-checkbox--checked .hr-checkbox-box,.n-checkbox--indeterminate .n-checkbox-box,.hr-checkbox--indeterminate .hr-checkbox-box{background-color:#8B3155!important}
+.n-checkbox--checked .n-checkbox-box__border,.hr-checkbox--checked .hr-checkbox-box__border,.n-checkbox--indeterminate .n-checkbox-box__border,.hr-checkbox--indeterminate .hr-checkbox-box__border{border-color:#8B3155!important}
+.n-radio--checked .n-radio__dot,.hr-radio--checked .hr-radio__dot{box-shadow:inset 0 0 0 1px #8B3155!important}
+.n-radio--checked .n-radio__dot::before,.hr-radio--checked .hr-radio__dot::before{background:#8B3155!important}
+.n-radio-button--checked,.hr-radio-button--checked{border-color:#8B3155!important;color:#792b4a!important}
+.n-button--primary-type:not(.n-button--disabled),.hr-button--primary-type:not(.hr-button--disabled){background-color:#8B3155!important;color:#fff!important}
+.n-button--primary-type:not(.n-button--disabled):hover,.hr-button--primary-type:not(.hr-button--disabled):hover{background-color:#792b4a!important}
+.n-button--primary-type .n-button__border,.n-button--primary-type .n-button__state-border,.hr-button--primary-type .hr-button__border,.hr-button--primary-type .hr-button__state-border{border-color:#8B3155!important}
+.n-base-selection--focus .n-base-selection__state-border,.n-base-selection--active .n-base-selection__state-border,.hr-base-selection--focus .hr-base-selection__state-border,.hr-base-selection--active .hr-base-selection__state-border,.n-input--focus .n-input__state-border,.hr-input--focus .hr-input__state-border{border-color:#c394a7!important;box-shadow:0 0 0 2px rgba(139,49,85,.15)!important}
+.hr-tag--primary-type,.hr-tag--blue,.n-tag--info-type,.n-tag--primary-type{color:#792b4a!important;background-color:#f6eff1!important}
+.hr-tag--primary-type .hr-tag__border,.hr-tag--blue .hr-tag__border,.n-tag--info-type .n-tag__border,.n-tag--primary-type .n-tag__border{border-color:#d8b9c5!important}
+.primary-email,.extra-count,.internal-source-link,.documentation-link,.text-blue-500,.text-blue-400,.text-blue-800,.text-blue-900{color:#792b4a!important}
+.btn-outline-primary{color:#8B3155!important;border-color:#8B3155!important}
+.btn-outline-primary:hover{background-color:#8B3155!important;color:#fff!important}
+.border-blue-500,.border-blue-600,.border-blue-700,.\!border-primary-600,.\!border-blue-500,.\!border-blue-600,[class*="border-[#1570ef]" i],[class*="border-[#2563eb]" i]{border-color:#8B3155!important}
+.border-blue-100,.border-blue-200,.border-blue-300,.\!border-blue-200,.\!border-blue-300,[class*="border-[#b2ccff]" i],[class*="border-[#d1e0ff]" i]{border-color:#d8b9c5!important}
+.bg-blue-500,.bg-blue-600,.\!bg-blue-500,.\!bg-blue-600{background-color:#8B3155!important}
+.\!bg-blue-50,.\!bg-blue-100,.bg-blue-25,[class*="bg-[#F7F9FD]" i],[class*="bg-[#eaeffc]" i]{background-color:#f6eff1!important}
+.chat-bubble-outbound{background-color:#f6eff1!important;border-color:#eadae0!important}
+.hl-info.n-alert{background-color:#f6eff1!important}.hl-info .n-alert__border{border-color:#eadae0!important}
+.kanban.active,.d-flex.button,.mam-newbtn,.askai-banner__pill,.fd-slippage-summary-chip,.count{background-color:#f6eff1!important}
+.d-flex.button,.mam-newbtn,.askai-banner__pill,.askai-banner--sparkle{border-color:#d8b9c5!important}
+.mam-newbtn,.mam-newbtn__ic,.askai-banner__pill,.count,.fd-slippage-summary-chip-label,.fd-slippage-summary-chip-count,.fd-readiness-icon,.fd-summary-total-cell,.view-tab--active,.view-tab--active .view-tab-icon,.view-tab--active .view-tab-label,.ui-text-md-normal.text-primary-600{color:#792b4a!important}
+.view-tab--active{border-color:#8B3155!important}
+.fd-slippage-summary-chip-count,.fd-readiness-icon-blue,.mhome__send{background-color:#eadae0!important}
+.statistic-card-wrapper.selected{border-color:#8B3155!important}
+.beta-badge,.tpl-header__eyebrow{color:#8B3155!important;border-color:#d8b9c5!important}
+.tpl-browse-all__btn{background-color:#8B3155!important}
+.topmenu-navitem.active,.topmenu-navitem.router-link-active,.topmenu-navitem.router-link-exact-active{border-bottom-color:#8B3155!important}
+.topmenu-navitem.active span,.topmenu-navitem.router-link-active span{color:#792b4a!important}
+.pipeline-ribbon .hr-button--default-type,.pipeline-ribbon .hr-button--default-type .hr-button__content,.d-flex.button.active,.d-flex.button.active span{color:#792b4a!important}
+html body .pipeline-ribbon .kanban.active{background-color:#f6eff1!important}
+.hr-tag.ui-primary,.hr-tag.ui-primary .hr-tag__content,.hr-tag.ui-primary .hr-tag__content *{color:#792b4a!important}.hr-tag.ui-primary{background-color:#f6eff1!important}.hr-tag.ui-primary .hr-tag__border{border-color:#d8b9c5!important}
+html body .internal-source-link{color:#792b4a!important}
+.border-b-blue-600,.border-b-blue-500{border-bottom-color:#8B3155!important}
+/* 보정 12-04d: 드롭다운 선택 항목·창 안 링크 */
+.n-base-select-option--selected,.hr-base-select-option--selected,.n-base-select-option--selected .n-base-select-option__content *,.hr-base-select-option--selected .hr-base-select-option__content *,.n-base-select-option__check,.hr-base-select-option__check,.new-pipeline-title,.manage-fields-button-text{color:#792b4a!important}
+/* ============================ 테마 A 끝 ============================ */
