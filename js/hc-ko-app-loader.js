@@ -1,4 +1,6 @@
-/* Hyperclass 한글팩 — 메인 앱(GHL 화이트라벨) 로더 v4.21.35
+/* Hyperclass 한글팩 — 메인 앱(GHL 화이트라벨) 로더 v4.21.36
+ * v4.21.36: 타자식 예시를 실제로 그리는 곳은 placeholder 속성이 아니라 div.hr-input__placeholder 글자(속성 쪽 글자는 투명) — 그 텍스트 노드도 phTyping.
+ *           (전에는 'After' 같은 앞부분이 사전 단어와 맞으면 '이후'로 바뀌던 것도 함께 막힌다.)
  * v4.21.35: 중계 iframe 의 '타자 치듯' 바뀌는 자리표시자(자동화 → AI로 만들기 입력칸 예시 문장 — 앱이 모듈을 읽을 때 영어로 한 번 떠 둔 값을
  *           한 글자씩 placeholder 에 넣는다, 2026-12-05 벤자민 캡처) — 병합 직전 카탈로그의 placeholder_* 키(영어 25자 이상)로 영어→한국어 표를 떠서,
  *           placeholder 가 그 영어의 앞부분이면 같은 비율만큼의 한국어 앞부분으로 바꾼다(ifrPhPrep·phTyping). 카탈로그 밖에 박힌 예시 10개(PH_EN)는 사전 _text 로.
@@ -284,7 +286,7 @@
   // API 는 게이트보다 먼저 정의한다. 게이트에 막혔을 때 __hcKoApp 이 undefined 이면
   // "로더를 안 붙였다" 와 "게이트에 막혔다" 를 콘솔에서 구분할 수 없다.
   var API = window.__hcKoApp = {
-    version: '4.21.35',
+    version: '4.21.36',
     status: function () {
       var s = JSON.parse(JSON.stringify(stats));
       s.rev = REV;
@@ -1135,6 +1137,9 @@
     JOSA_RE.lastIndex = 0;
     var t = s.trim(); if (!t) return;
     var od = n.ownerDocument;
+    // v4.21.36: 새 디자인 시스템 입력칸은 placeholder 를 div(.hr-input__placeholder) 글자로 그린다 — 타자식 예시도 여기서.
+    var pe = n.parentNode;
+    if (pe && pe.classList && pe.classList.contains('hr-input__placeholder') && s.length >= 2) { var pv = phTyping(pe, s); if (pv !== null) { if (pv !== s) n.nodeValue = pv; return; } }
     if (od !== document && od && od.__hcIfrTx) {                            // v4.21.21 중계 iframe 모듈 상수 라벨(범위 안만)
       var ix = od.__hcIfrTx, iv = ix.m[t], pe = n.parentElement;
       if (iv !== undefined && pe && pe.closest && pe.closest(ix.sel) && !pe.closest(IFR_TEXT_SKIP) && !skipNode(n)) { n.nodeValue = repl(s, t, iv); stats.ifrTextHits++; return; }
