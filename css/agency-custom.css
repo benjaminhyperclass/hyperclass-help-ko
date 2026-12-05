@@ -518,5 +518,6 @@ html,body,.hl_wrapper,#marketplace-app,.overflow-y-scroll,.overflow-y-auto,.over
 /* 보정 12-05: 대화 화면 목록 패널 핑크 → 뉴트럴 웜그레이 (GHL 연파랑 바탕 #F7F9FD, 호버 #EFF4FF) */
 [class*="bg-[#F7F9FD]" i]{background-color:#F2F0E8!important}
 [class~="hover:bg-[#eff4ff]" i]:hover,[class~="hover:bg-[#F7F9FD]" i]:hover{background-color:#EAE8DE!important}
-#conversations-messages [class*="bg-[#F7F9FD]" i],#conversations-messages .bg-white{background-color:#FDFCF9!important}
+#conversations-content [class*="bg-[#F7F9FD]" i],#conversations-content .bg-white,#conversations-content #record-details-lhs,#conversations-content #record-details-lhs .bg-white,#conversations-content .hr-collapse-item__content-inner{background-color:#FDFCF9!important}
+#conversations-content [class~="hover:bg-[#eff4ff]" i]:hover,#conversations-content [class~="hover:bg-[#F7F9FD]" i]:hover,#conversations-content [class~="hover:bg-gray-50" i]:hover{background-color:#F2F0E8!important}
 /* ============================ 테마 A 끝 ============================ */
