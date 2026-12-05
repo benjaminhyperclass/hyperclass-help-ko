@@ -865,3 +865,8 @@
 - `resellingApp` 2455 → 2477
 - `voiceAiApp` 1058 → 1075
 
+## 2026-12-05 20:43 UTC — main 2320 → 2320 · manifest 2320.8484 → 2320.8487
+- 🆕 `emailBuilderMfApp` - → 450
+- `emailBuilderMfaApp` 448 → 450
+- `vibeEditorApp` 448 → 450
+
