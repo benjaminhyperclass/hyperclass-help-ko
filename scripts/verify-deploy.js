@@ -23,8 +23,8 @@
    ───────────────────────────────────────────────────────────────────── */
 (() => {
   const EXPECT = {
-    version: '4.21.34',     // 포인터 loader.stable cdn 59c65df (2026-12-04 — GHL 지원 전화번호 숨김)
-    revPrefix: 'ec1fc75',   // 사전 v4.2.101 — 캘린더·대화 제공업체 카탈로그
+    version: '4.21.37',     // 포인터 loader.stable cdn b4d27de (2026-12-05 — AI로 만들기 예시 문장 한국어)
+    revPrefix: 'a1f2cf5',   // 사전 v4.2.102 — AI로 만들기 예시 10문장
     textEntries: 9383,      // _text — 배포된 core 건수(pretty 보다 C7 미배포분만큼 적다) (별도로 _textScoped 1,404 — status().scopedEntries)
   };
   const A = window.__hcKoApp;

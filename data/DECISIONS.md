@@ -501,3 +501,8 @@ superagentsApp(Managed Agents 빌더·목록·채팅 레이어)의 제품명 표
 ## 2026-12-04 — GHL 지원 전화번호 숨김 (로더 v4.21.34 전 고객)
 - 벤자민 '숨겨줘': 청구/결제 구독 카드 '결제 관련 문의가 있으신가요? 문의처 +1 (888)…' 를 카드째 숨김(.hr-dash-card:has(tel 링크)) + 그 번호 tel: 링크 어디서든 숨김. 번역이 아니라 CSS — 앱이 카드 구조를 바꾸면 다시 확인.
 - 같은 날: 매일 신규 계정 자동 한글화 대상에 최근 4개 계정 포함(벤자민 승인) — 처리 목록 baseline 에서 뺌.
+
+## 2026-12-05 — 자동화 AI로 만들기 예시 문장 (로더 v4.21.37 · 사전 v4.2.102 전 고객)
+- 벤자민 캡처: 'When form is submitted, send SMS…' 가 입력칸에 타자 치듯 영어로 나옴. 예시는 useAiBuilderUI 모듈 상수(i18n 밖) + 카탈로그 placeholder_*(모듈 로드 때 영어로 떠 둠).
+- 표시는 placeholder 속성이 아니라 div.hr-input__placeholder 글자 — 앞부분 비율만큼 한국어 앞부분으로. 칩을 누르면 들어가는 입력값은 예시와 정확히 같을 때만 바꾸고 input 이벤트로 알린다(사용자 글은 그대로).
+- 모바일 앱 화면(mobile-whitelabel-customizer, Flutter·CanvasKit)은 진행 중: Worker 에 mwc 키만 배포(로더 미적용 — 화면 영향 없음). ParagraphBuilder.addText 를 감싸는 방식 실측 통과.
