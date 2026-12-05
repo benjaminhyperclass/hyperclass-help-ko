@@ -1,4 +1,5 @@
-/* Hyperclass 한글팩 — 메인 앱(GHL 화이트라벨) 로더 v4.21.36
+/* Hyperclass 한글팩 — 메인 앱(GHL 화이트라벨) 로더 v4.21.37
+ * v4.21.37: AI로 만들기 예시 칩을 누르면 들어가는 영어 예시 문장(입력칸 값)을 한국어로 — 값이 예시와 정확히 같을 때만(exValue).
  * v4.21.36: 타자식 예시를 실제로 그리는 곳은 placeholder 속성이 아니라 div.hr-input__placeholder 글자(속성 쪽 글자는 투명) — 그 텍스트 노드도 phTyping.
  *           (전에는 'After' 같은 앞부분이 사전 단어와 맞으면 '이후'로 바뀌던 것도 함께 막힌다.)
  * v4.21.35: 중계 iframe 의 '타자 치듯' 바뀌는 자리표시자(자동화 → AI로 만들기 입력칸 예시 문장 — 앱이 모듈을 읽을 때 영어로 한 번 떠 둔 값을
@@ -286,7 +287,7 @@
   // API 는 게이트보다 먼저 정의한다. 게이트에 막혔을 때 __hcKoApp 이 undefined 이면
   // "로더를 안 붙였다" 와 "게이트에 막혔다" 를 콘솔에서 구분할 수 없다.
   var API = window.__hcKoApp = {
-    version: '4.21.36',
+    version: '4.21.37',
     status: function () {
       var s = JSON.parse(JSON.stringify(stats));
       s.rev = REV;
@@ -1316,6 +1317,20 @@
   function ifrHook(d) {        // 번역 + 감시. 사전이 아직 없으면 감시만 — start() 가 ifrRefresh() 로 다시 부른다
     if (T || TS) pass(d.body);
     if (!suspended) mo.observe(d.documentElement, IFR_MO);
+    if (!d.__hcKoExV) { d.__hcKoExV = 1; d.addEventListener('click', function () { setTimeout(function () { exValue(d); }, 0); setTimeout(function () { exValue(d); }, 120); }, true); }
+  }
+  // v4.21.37: 예시 칩(리드 육성 등)을 누르면 앱이 영어 예시 문장을 입력칸 값으로 넣는다 — 값이 예시 영어와 '정확히' 같을 때만 한국어로 바꾸고
+  // input 이벤트로 앱 상태(v-model)에 알린다. 사용자가 친 글은 건드리지 않는다.
+  function exValue(d) {
+    try {
+      if (!T || suspended) return;
+      var L = (d.__hcIfrPh || []).concat(phStatic || []), tas = d.querySelectorAll('textarea');
+      if (!L.length || !tas.length) return;
+      for (var i = 0; i < tas.length; i++) {
+        var v = tas[i].value; if (!v || v.length < 25) continue;
+        for (var j = 0; j < L.length; j++) if (L[j].en === v) { tas[i].value = L[j].ko; tas[i].dispatchEvent(new d.defaultView.Event('input', { bubbles: true })); break; }
+      }
+    } catch (e) {}
   }
   // v4.21.32: 호스트의 에이전시 사용자 지정 CSS(#customCss)를 중계 iframe 문서에 복사 — 앱 테마가 iframe 안에도 서게.
   function ifrTheme(d) {
