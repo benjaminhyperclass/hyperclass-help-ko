@@ -1,4 +1,7 @@
-/* Hyperclass 한글팩 — 메인 앱(GHL 화이트라벨) 로더 v4.21.34
+/* Hyperclass 한글팩 — 메인 앱(GHL 화이트라벨) 로더 v4.21.35
+ * v4.21.35: 중계 iframe 의 '타자 치듯' 바뀌는 자리표시자(자동화 → AI로 만들기 입력칸 예시 문장 — 앱이 모듈을 읽을 때 영어로 한 번 떠 둔 값을
+ *           한 글자씩 placeholder 에 넣는다, 2026-12-05 벤자민 캡처) — 병합 직전 카탈로그의 placeholder_* 키(영어 25자 이상)로 영어→한국어 표를 떠서,
+ *           placeholder 가 그 영어의 앞부분이면 같은 비율만큼의 한국어 앞부분으로 바꾼다(ifrPhPrep·phTyping). 카탈로그 밖에 박힌 예시 10개(PH_EN)는 사전 _text 로.
  * v4.21.34: 에이전시 설정 → 청구/결제 → 구독 카드 '결제 관련 문의가 있으신가요? 문의처 +1 (888) 732-4197'(GHL 지원 전화) 숨김 —
  *           카드(.hr-dash-card) 통째로 + 어디서든 그 번호 tel: 링크. 화이트라벨 규칙(GHL 전화번호 노출 금지), 2026-12-04 벤자민 '숨겨줘'.
  * v4.21.33: 설정 → 캘린더(calendar-app) · 설정 → 대화 제공업체(client-app-crm-conversations) 같은 출처 중계 — IFR_HOSTS 에 cal·conv(Worker v0.9.0).
@@ -281,7 +284,7 @@
   // API 는 게이트보다 먼저 정의한다. 게이트에 막혔을 때 __hcKoApp 이 undefined 이면
   // "로더를 안 붙였다" 와 "게이트에 막혔다" 를 콘솔에서 구분할 수 없다.
   var API = window.__hcKoApp = {
-    version: '4.21.34',
+    version: '4.21.35',
     status: function () {
       var s = JSON.parse(JSON.stringify(stats));
       s.rev = REV;
@@ -647,6 +650,36 @@
       if (n > 0) d.__hcIfrTx = { sel: sel, m: m, n: n };
     } catch (e) { log('ifr text prep 실패', e && e.message); }
   }
+  // v4.21.35: 타자식 자리표시자 — 키 마지막 마디가 placeholder 로 시작하는 긴 예시 문장만.
+  function ifrPhPrep(d, g, ko) {
+    try {
+      var L = d.__hcIfrPh || [];
+      (function walk(o, pre) {
+        for (var k in o) {
+          var v = o[k], key = pre ? pre + '.' + k : k;
+          if (v && typeof v === 'object') { walk(v, key); continue; }
+          if (typeof v !== 'string' || !/^placeholder/i.test(k) || /[{}@|]/.test(v)) continue;
+          var en = g.t(key);
+          if (typeof en !== 'string' || en === key || en.length < 25 || !/[A-Za-z]/.test(en) || en === v) continue;
+          L.push({ en: en, ko: v });
+        }
+      })(ko, '');
+      if (L.length) d.__hcIfrPh = L;
+    } catch (e) { log('ifr placeholder prep 실패', e && e.message); }
+  }
+  // 카탈로그 밖에 박힌 예시 문장(자동화 → AI로 만들기 '더 보기' 예시, useAiBuilderUI) — 한국어는 사전 _text 에서 찾는다.
+  var PH_EN = ["After sending a proposal, wait 24 hours then send SMS follow-up, wait 2 more days for email follow-up, create a call task after 3 days, and move to cold stage if no response in 7 days", "Create a 7-day SMS follow-up drip for missed calls", "When contact form is submitted, create contact record, send confirmation email to submitter, notify team via SMS, and create follow-up task due in 2 days", "When form is submitted, send SMS to lead, wait 5 minutes for response - if no response create call task, if they respond add tag", "Set up welcome series with 5 emails over 21 days introducing brand story, best sellers, customer testimonials, and exclusive member benefits", "Set up automated birthday greetings via SMS 3 days before birthday and special offer email on the actual birthday", "Send SMS and email reminders 1 week, 3 days, 1 day, and 1 hour before appointments, make sure to use the wait step wherever required", "If appointment status changes to no-show, wait 15 minutes then send SMS asking to reschedule, add customer reply trigger and if no reply in 48 hours, tag as \"no-show-no-response\"", "When contact replies with STOP or UNSUBSCRIBE, mark as do not disturb and remove from all active workflows", "When contact moves to a different pipeline stage, send internal notification via email and sms, then create call task for contact owner"];
+  var phStatic = null;
+  function phTyping(el, s) {
+    if (s.length < 2) return null;
+    if (phStatic === null && T) { phStatic = []; for (var j = 0; j < PH_EN.length; j++) if (typeof T[PH_EN[j]] === 'string') phStatic.push({ en: PH_EN[j], ko: T[PH_EN[j]] }); }
+    var L = ((el.ownerDocument && el.ownerDocument.__hcIfrPh) || []).concat(phStatic || []); if (!L.length) return null;
+    for (var i = 0; i < L.length; i++) {
+      var x = L[i];
+      if (x.en.lastIndexOf(s, 0) === 0) return s.length >= x.en.length ? x.ko : x.ko.slice(0, Math.max(1, Math.round(s.length / x.en.length * x.ko.length)));
+    }
+    return null;
+  }
   function ifrTextPass(d) {
     var ix = d && d.__hcIfrTx; if (!ix) return;
     try { var els = d.querySelectorAll(ix.sel); for (var i = 0; i < els.length; i++) pass(els[i]); } catch (e) {}
@@ -702,6 +735,7 @@
     if (ifrDict[fp] && !merged.has(g)) {
       var sel = IFR_TEXT[fp], d = el.ownerDocument;
       if (sel && d && d !== document) ifrTextPrep(d, g, ifrDict[fp], sel);   // 병합 전에 영어 값을 뜬다
+      if (d && d !== document) ifrPhPrep(d, g, ifrDict[fp]);   // v4.21.35: 타자식 자리표시자 표(병합 전 영어)
       merged.add(g); mergeInto(g, isRuntimeOnly(g) ? rtCompile(ifrDict[fp]) : ifrDict[fp], 'ifr-app'); stats.apps++; attempts.set(app, -1);
       if (sel && d && d !== document) ifrTextPass(d);
       return;
@@ -1142,6 +1176,7 @@
       if (v === undefined && (a === 'title' || a === 'aria-label') && kdPre(s.trim()) && kdOn()) {   // D3(v4.21)
         var dv = koDate(s.trim()); if (dv !== null) { el.setAttribute(a, dv); stats.dateHits++; continue; }
       }
+      if (v === undefined && a === 'placeholder') { var pv = phTyping(el, s); if (pv !== null) { if (pv !== s) el.setAttribute(a, pv); continue; } }   // v4.21.35
       if (v !== undefined) { el.setAttribute(a, v); if (sc) stats.scopedHits++; else stats.textHits++; }
     }
   }
@@ -1493,7 +1528,7 @@
       }).catch(function (e) { stats.pointerFail++; log('포인터 갱신 실패 — 현재 REV 유지', e && e.message); });
     } catch (e) {}
   }
-  function onCoreStale(nd) { core = nd; kdFlag = null; T = nd._text || null; TS = nd._textScoped || null; hostDone = false; setupHost(); }
+  function onCoreStale(nd) { core = nd; kdFlag = null; phStatic = null; T = nd._text || null; TS = nd._textScoped || null; hostDone = false; setupHost(); }
   // 포인터가 가리키는 REV 의 사전을 CDN·raw 양쪽에서 못 받으면(가리키는 커밋에 파일이 없거나
   // 삭제된 경우) 포인터를 버리고 내장 REV 로 한 번 더 간다. 내장 REV 까지 실패하면 그대로 실패.
   function loadCore() {
