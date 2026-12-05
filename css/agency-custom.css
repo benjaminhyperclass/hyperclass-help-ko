@@ -490,7 +490,7 @@ a.btn.btn-circle.hl_header--copy-link:not(#hl_header--copilot-icon){box-shadow:i
 .border-blue-100,.border-blue-200,.border-blue-300,.\!border-blue-200,.\!border-blue-300,[class*="border-[#b2ccff]" i],[class*="border-[#d1e0ff]" i]{border-color:#d8b9c5!important}
 .bg-blue-500,.bg-blue-600,.\!bg-blue-500,.\!bg-blue-600{background-color:#8B3155!important}
 .\!bg-blue-50,.\!bg-blue-100,.bg-blue-25,[class*="bg-[#eaeffc]" i]{background-color:#f6eff1!important}
-.chat-bubble-outbound{background-color:#DDE6CE!important;border-color:#CBD6B8!important}
+.chat-bubble-outbound{background-color:#E9EEE0!important;border-color:#DCE3D0!important}.chat-bubble-inbound{background-color:#F1F1EE!important;border-color:#E6E6E1!important}.chat-bubble-internal-comment{background-color:#FBF5E4!important;border-color:#F1E8CC!important}
 .hl-info.n-alert{background-color:#f6eff1!important}.hl-info .n-alert__border{border-color:#eadae0!important}
 .kanban.active,.d-flex.button,.mam-newbtn,.askai-banner__pill,.fd-slippage-summary-chip,.count{background-color:#f6eff1!important}
 .d-flex.button,.mam-newbtn,.askai-banner__pill,.askai-banner--sparkle{border-color:#d8b9c5!important}
