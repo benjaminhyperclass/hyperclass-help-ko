@@ -211,5 +211,14 @@
  "templateList.matchedField.name": "name",
  "templateList.matchedField.tags": "tags",
  "templateList.matchedField.useCases": "use case",
- "templateList.matchesLabel": "Matches: {fields}"
+ "templateList.matchesLabel": "Matches: {fields}",
+ "templatePreviewPage.steps.announce": "Step {n} of {total}",
+ "templatePreviewPage.steps.collapse": "Collapse steps",
+ "templatePreviewPage.steps.expand": "Expand steps",
+ "templatePreviewPage.steps.label": "Steps ({count})",
+ "templatePreviewPage.steps.listAria": "Funnel steps",
+ "templatePreviewPage.steps.loading": "Loading step…",
+ "templatePreviewPage.steps.stepN": "Step {n}",
+ "templatePreviewPage.steps.tabAria": "Step {n}: {name}",
+ "templatePreviewPage.steps.thumbnailAlt": "Preview of step {n}: {name}"
 }

@@ -1,4 +1,8 @@
 {
+ "bulkActions.actionWarningModal.restore.alreadyRestoredText": "The tasks and subtasks in this record have already been restored. No further action is required.",
+ "bulkActions.actionWarningModal.restore.alreadyRestoredTitle": "Already restored",
+ "bulkActions.actionWarningModal.restore.gotIt": "Got it",
+ "bulkActions.actionWarningModal.restore.taskNote": "Restoring these subtasks will restore their parent tasks as well. The subtasks will appear under their respective parent tasks.",
  "bulkActions.filters.actions.bulk-ops-v2": "bulk-ops-v2",
  "bulkActions.filters.actions.bulk-review-request": "bulk-review-request",
  "bulkActions.filters.actions.bulk-sms-v2": "bulk-sms-v2",
@@ -35,6 +39,7 @@
  "config.rcs.shortChannelLabel": "RCS / SMS",
  "config.stats.completed": "Completed",
  "config.stats.contactId": "contactId",
+ "config.stats.contactIdLabel": "Contact ID",
  "config.stats.initiated": "Initiated",
  "config.stats.verified": "Verified",
  "config.status.next-drip": "next-drip",
