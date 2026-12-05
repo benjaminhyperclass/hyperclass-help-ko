@@ -425,7 +425,7 @@ body:not(:has(.hl_login)) #sidebar-v2{background:#F5F4EE!important;border-right:
 [class*="text-[#004eeb]" i],[class*="text-[#155eef]" i],[class*="text-[#2970ff]" i],[class*="text-[#0040c1]" i],[class*="text-[#175cd3]" i],[class*="text-[#1570ef]" i],[class*="text-[#2e90fa]" i],[class*="text-[#188bf6]" i],[class*="text-[#38a0db]" i],[class*="text-[#00359e]" i]{color:#792b4a!important}
 [class*="bg-[#004eeb]" i],[class*="bg-[#155eef]" i],[class*="bg-[#2970ff]" i],[class*="bg-[#0040c1]" i],[class*="bg-[#175cd3]" i],[class*="bg-[#1570ef]" i],[class*="bg-[#2e90fa]" i],[class*="bg-[#188bf6]" i],[class*="bg-[#38a0db]" i],[class*="bg-[#00359e]" i]{background-color:#8B3155!important}
 [class*="border-[#004eeb]" i],[class*="border-[#155eef]" i],[class*="border-[#2970ff]" i],[class*="border-[#0040c1]" i],[class*="border-[#175cd3]" i],[class*="border-[#1570ef]" i],[class*="border-[#2e90fa]" i],[class*="border-[#188bf6]" i],[class*="border-[#38a0db]" i],[class*="border-[#00359e]" i]{border-color:#8B3155!important}
-[class*="bg-[#eff4ff]" i],[class*="bg-[#d1e0ff]" i],[class*="bg-[#eff8ff]" i],[class*="bg-[#f5f8ff]" i]{background-color:#f6eff1!important}
+[class~="bg-[#eff4ff]" i],[class~="bg-[#d1e0ff]" i],[class~="bg-[#eff8ff]" i],[class~="bg-[#f5f8ff]" i]{background-color:#f6eff1!important}
 [class*="text-blue-6"],[class*="text-blue-7"],[class*="text-curious-blue"],.text-004eeb,.text-004EEB{color:#792b4a!important}
 [class*="bg-blue-6"],[class*="bg-blue-7"],[class*="bg-curious-blue-5"]{background-color:#8B3155!important}
 .bg-blue-50,.bg-blue-100{background-color:#f6eff1!important}
@@ -489,7 +489,7 @@ a.btn.btn-circle.hl_header--copy-link:not(#hl_header--copilot-icon){box-shadow:i
 .border-blue-500,.border-blue-600,.border-blue-700,.\!border-primary-600,.\!border-blue-500,.\!border-blue-600,[class*="border-[#1570ef]" i],[class*="border-[#2563eb]" i]{border-color:#8B3155!important}
 .border-blue-100,.border-blue-200,.border-blue-300,.\!border-blue-200,.\!border-blue-300,[class*="border-[#b2ccff]" i],[class*="border-[#d1e0ff]" i]{border-color:#d8b9c5!important}
 .bg-blue-500,.bg-blue-600,.\!bg-blue-500,.\!bg-blue-600{background-color:#8B3155!important}
-.\!bg-blue-50,.\!bg-blue-100,.bg-blue-25,[class*="bg-[#F7F9FD]" i],[class*="bg-[#eaeffc]" i]{background-color:#f6eff1!important}
+.\!bg-blue-50,.\!bg-blue-100,.bg-blue-25,[class*="bg-[#eaeffc]" i]{background-color:#f6eff1!important}
 .chat-bubble-outbound{background-color:#f6eff1!important;border-color:#eadae0!important}
 .hl-info.n-alert{background-color:#f6eff1!important}.hl-info .n-alert__border{border-color:#eadae0!important}
 .kanban.active,.d-flex.button,.mam-newbtn,.askai-banner__pill,.fd-slippage-summary-chip,.count{background-color:#f6eff1!important}
@@ -515,4 +515,7 @@ section:has(> #marketplace-app),.pagination-wrapper,.tabulator-footer,#location-
 .n-data-table-thead,.n-data-table-th,.tabulator-header,.tabulator-header .tabulator-col{background-color:#F2F0E8!important}
 html,body,.hl_wrapper,#marketplace-app,.overflow-y-scroll,.overflow-y-auto,.overflow-auto,.overflow-scroll{scrollbar-color:#CFCBBE transparent}
 .tabulator-row,.tabulator-row .tabulator-cell{background-color:#FBFAF6!important}.tabulator-row:hover,.tabulator-row:hover .tabulator-cell{background-color:#F6F4EC!important}.tabulator-row.tabulator-selected,.tabulator-row.tabulator-selected .tabulator-cell{background-color:#f6eff1!important}
+/* 보정 12-05: 대화 화면 목록 패널 핑크 → 뉴트럴 웜그레이 (GHL 연파랑 바탕 #F7F9FD, 호버 #EFF4FF) */
+[class*="bg-[#F7F9FD]" i]{background-color:#F2F0E8!important}
+[class~="hover:bg-[#eff4ff]" i]:hover,[class~="hover:bg-[#F7F9FD]" i]:hover{background-color:#EAE8DE!important}
 /* ============================ 테마 A 끝 ============================ */
