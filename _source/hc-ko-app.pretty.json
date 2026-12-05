@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "version": "4.2.101",
+    "version": "4.2.102",
     "built": "2026-12-02",
     "source": "이전시 서브 계정 목록 태그 칸 'Add tags' _text 1(라벨 span 은 카탈로그 밖 — aria 는 사전) + 2026-11-26 잠재고객 발굴(prospecting, iframe 중계 pro) 7,453 → 번역 9갈래·독립 검수 5갈래(교정 39)·통일 35 → ifrApps 7,363 + 2026-11-27 텔레메트리 잔여 1,586(AI 템플릿 마켓 402·서브 계정 관리 257·도메인 84·포털 빌더 64 등 삽입 911, 검수 2) + 에이전시 리셀링 마이크로앱(common|reselling) 922(검수 13·통일 10) + 2026-11-27 리셀링 화면 제품명 _text 3·단어 _textScoped 3 + 2026-11-27 에이전시 전용 화면 5,902(회사 설정 591·애드온 3,019·결제 3,264(애드온과 같은 키 공유)·앱 마켓플레이스 1,787) 번역 10갈래·검수 4갈래(교정 58)·통일 68 + 2026-11-27 에이전시 결제 화면 하드코딩 문구 _text 11 + 2026-11-28 템플릿 라이브러리 검색 안내 문구 어순·기본 템플릿 이름 _text 8(벤자민 캡처) + 템플릿 라이브러리 제목 '— Workflows' _text · 'Company 기반 워크플로우' _text + 2026-12 월간 + 2026-12 월간 + 2026-12 월간 + 2026-12 월간 + 2026-12 월간 + 2026-12 월간 + 2026-12 월간 + 2026-12 월간 + 2026-12 월간 + 2026-12 월간 + 2026-12 월간 + 2026-12 월간 + 2026-12 월간 + 2026-12 월간 + 2026-12 월간 + 2026-12 월간 + 2026-12 월간 + 2026-12 월간 + 2026-12 월간 + 2026-12-02 월간 점검: 11-27 이후 GHL 새 문구 1,469(스마트 리스트 표 보기·수식·색상 규칙 crmCommon 509 · 대화 148 · 음성 AI 135 · 소셜 리스닝 131 · 슈퍼 에이전트 120 · 예약 서비스 105 · 서브 계정 생성 97 등) — 기존 번역 재사용 제안 604 + 번역 3갈래·독립 검수 2갈래(교정 12)·통일 10 → 삽입 1,435(원문과 같은 기호·제품명 34 제외) + 2026-12 월간 잔여 + 2026-12 월간 잔여 + 2026-12 월간 잔여 + 2026-12 월간 잔여 + 2026-12 월간 잔여 + 2026-12 월간 잔여 + 2026-12 월간 잔여 + 2026-12 월간 잔여 + 2026-12 월간 잔여 + 잔여분 중 실제 UI 문구 250(공지 빌더 108 · 코파일럿 HubSpot 가져오기·예약 작업 73 · 데스크톱 앱 커스터마이저 33 · 서브 계정 생성 27 등, 독립 검수 교정 13) + 2026-12-02 라이브 점검(r6JD 46개 화면) 남은 UI 문구 _text 7 + 2026-12-02 validate 앱 지문 원문 비교(벤자민 승인) → 11-27 에 뺀 앱 문구 18곳(10문장) 복구",
     "strings": 102718
@@ -197716,7 +197716,16 @@
     "Net-30 (30 days after month ends)": "Net-30(월말 후 30일)",
     "Net-45 (45 days after month ends)": "Net-45(월말 후 45일)",
     "Net-60 (60 days after month ends)": "Net-60(월말 후 60일)",
-    "Net-90 (90 days after month ends)": "Net-90(월말 후 90일)"
+    "Net-90 (90 days after month ends)": "Net-90(월말 후 90일)",
+    "After sending a proposal, wait 24 hours then send SMS follow-up, wait 2 more days for email follow-up, create a call task after 3 days, and move to cold stage if no response in 7 days": "제안서를 보낸 뒤 24시간 기다렸다가 SMS 후속 메시지를 보내고, 2일 더 기다려 이메일 후속 메시지를 보내고, 3일 후에 전화 작업을 만들고, 7일 안에 응답이 없으면 콜드 단계로 옮겨 주세요",
+    "When contact form is submitted, create contact record, send confirmation email to submitter, notify team via SMS, and create follow-up task due in 2 days": "문의 양식이 제출되면 연락처를 만들고, 제출한 사람에게 확인 이메일을 보내고, 팀에 SMS로 알린 뒤, 2일 뒤 마감인 후속 작업을 만들어 주세요",
+    "When form is submitted, send SMS to lead, wait 5 minutes for response - if no response create call task, if they respond add tag": "양식이 제출되면 리드에게 SMS를 보내고 5분 동안 답장을 기다린 뒤, 답장이 없으면 전화 작업을 만들고 답장하면 태그를 달아 주세요",
+    "Set up welcome series with 5 emails over 21 days introducing brand story, best sellers, customer testimonials, and exclusive member benefits": "21일 동안 이메일 5통으로 브랜드 이야기, 인기 상품, 고객 후기, 회원 전용 혜택을 소개하는 환영 시리즈를 만들어 주세요",
+    "Set up automated birthday greetings via SMS 3 days before birthday and special offer email on the actual birthday": "생일 3일 전에 SMS로 자동 생일 축하 메시지를 보내고, 생일 당일에는 특별 혜택 이메일을 보내도록 설정해 주세요",
+    "Send SMS and email reminders 1 week, 3 days, 1 day, and 1 hour before appointments, make sure to use the wait step wherever required": "예약 1주일 전, 3일 전, 1일 전, 1시간 전에 SMS와 이메일 리마인더를 보내고, 필요한 곳에는 대기 단계를 넣어 주세요",
+    "If appointment status changes to no-show, wait 15 minutes then send SMS asking to reschedule, add customer reply trigger and if no reply in 48 hours, tag as \"no-show-no-response\"": "예약 상태가 노쇼로 바뀌면 15분 기다린 뒤 일정 변경을 요청하는 SMS를 보내고, 고객 답장 트리거를 추가해 48시간 안에 답장이 없으면 \"no-show-no-response\" 태그를 달아 주세요",
+    "When contact replies with STOP or UNSUBSCRIBE, mark as do not disturb and remove from all active workflows": "연락처가 STOP 또는 UNSUBSCRIBE로 답장하면 수신 거부로 표시하고 진행 중인 모든 워크플로우에서 빼 주세요",
+    "When contact moves to a different pipeline stage, send internal notification via email and sms, then create call task for contact owner": "연락처가 다른 파이프라인 단계로 옮겨지면 이메일과 SMS로 내부 알림을 보내고, 연락처 담당자에게 전화 작업을 만들어 주세요"
   },
   "_textScoped": {
     "AM": "오전",
