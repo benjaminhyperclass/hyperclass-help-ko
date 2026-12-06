@@ -870,3 +870,6 @@
 - `emailBuilderMfaApp` 448 → 450
 - `vibeEditorApp` 448 → 450
 
+## 2026-12-06 20:44 UTC — main 2320 → 2320 · manifest 2320.8487 → 2320.8488
+- `invoicesIntegrationsApp` 421 → 436
+

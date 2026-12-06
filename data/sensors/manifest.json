@@ -1,5 +1,5 @@
 {
- "manifestVersion": "2320.8487",
+ "manifestVersion": "2320.8488",
  "mainAppVersion": "2320",
  "federatedApps": {
   "reputationApp": "https://appcdn.leadconnectorhq.com/revex/reputation/2432/remoteEntry.js?nocache=true",
@@ -47,7 +47,7 @@
   "invoicesApp": "https://appcdn.leadconnectorhq.com/leadgen/invoices/421/remoteEntry.js?nocache=true",
   "estimatesApp": "https://appcdn.leadconnectorhq.com/leadgen/estimates/428/remoteEntry.js?nocache=true",
   "leadgenPaymentLinksApp": "https://appcdn.leadconnectorhq.com/leadgen/payment-links/434/remoteEntry.js?nocache=true",
-  "invoicesIntegrationsApp": "https://appcdn.leadconnectorhq.com/leadgen/invoices-integrations/421/remoteEntry.js?nocache=true",
+  "invoicesIntegrationsApp": "https://appcdn.leadconnectorhq.com/leadgen/invoices-integrations/436/remoteEntry.js?nocache=true",
   "reportingApp": "https://appcdn.leadconnectorhq.com/automation-reporting/reporting/338/remoteEntry.js?nocache=true",
   "snippetsApp": "https://appcdn.leadconnectorhq.com/crm/snippets/1074/remoteEntry.js?nocache=true",
   "scoringApp": "https://appcdn.leadconnectorhq.com/crm/scoring/948/remoteEntry.js?nocache=true",
