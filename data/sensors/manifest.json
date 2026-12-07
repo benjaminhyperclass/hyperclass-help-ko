@@ -1,6 +1,6 @@
 {
- "manifestVersion": "2320.8488",
- "mainAppVersion": "2320",
+ "manifestVersion": "2323.0",
+ "mainAppVersion": "2323",
  "federatedApps": {
   "reputationApp": "https://appcdn.leadconnectorhq.com/revex/reputation/2432/remoteEntry.js?nocache=true",
   "yextApp": "https://appcdn.leadconnectorhq.com/revex/yext/2384/remoteEntry.js?nocache=true",
@@ -48,7 +48,7 @@
   "estimatesApp": "https://appcdn.leadconnectorhq.com/leadgen/estimates/428/remoteEntry.js?nocache=true",
   "leadgenPaymentLinksApp": "https://appcdn.leadconnectorhq.com/leadgen/payment-links/434/remoteEntry.js?nocache=true",
   "invoicesIntegrationsApp": "https://appcdn.leadconnectorhq.com/leadgen/invoices-integrations/436/remoteEntry.js?nocache=true",
-  "reportingApp": "https://appcdn.leadconnectorhq.com/automation-reporting/reporting/338/remoteEntry.js?nocache=true",
+  "reportingApp": "https://appcdn.leadconnectorhq.com/automation-reporting/reporting/339/remoteEntry.js?nocache=true",
   "snippetsApp": "https://appcdn.leadconnectorhq.com/crm/snippets/1074/remoteEntry.js?nocache=true",
   "scoringApp": "https://appcdn.leadconnectorhq.com/crm/scoring/948/remoteEntry.js?nocache=true",
   "labsApp": "https://appcdn.leadconnectorhq.com/revex/labs/2426/remoteEntry.js?nocache=true",
@@ -128,7 +128,7 @@
   "calendarMeetingsApp": "https://appcdn.leadconnectorhq.com/automation/calendar-meetings/661/remoteEntry.js?nocache=true",
   "meetingsApp": "https://appcdn.leadconnectorhq.com/revex/meetings/2467/remoteEntry.js?nocache=true",
   "implementationExpertsMfaApp": "https://appcdn.leadconnectorhq.com/ai/implementation-experts-mfa/984/remoteEntry.js?nocache=true",
-  "switchyardApp": "https://appcdn.leadconnectorhq.com/revex/switchyard/36/remoteEntry.js?nocache=true",
+  "switchyardApp": "https://appcdn.leadconnectorhq.com/revex/switchyard/41/remoteEntry.js?nocache=true",
   "funnelAiPreviewApp": "https://appcdn.leadconnectorhq.com/leadgen/funnel-ai-preview/8/remoteEntry.js?nocache=true",
   "fieldServicesApp": "https://appcdn.leadconnectorhq.com/automation/field-services/685/remoteEntry.js?nocache=true",
   "ticketingApp": "https://appcdn.leadconnectorhq.com/crm/ticketing/3162/remoteEntry.js?nocache=true",

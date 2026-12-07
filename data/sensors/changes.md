@@ -873,3 +873,7 @@
 ## 2026-12-06 20:44 UTC — main 2320 → 2320 · manifest 2320.8487 → 2320.8488
 - `invoicesIntegrationsApp` 421 → 436
 
+## 2026-12-07 08:39 UTC — main 2320 → 2323 · manifest 2320.8488 → 2323.0
+- `reportingApp` 338 → 339
+- `switchyardApp` 36 → 41
+
