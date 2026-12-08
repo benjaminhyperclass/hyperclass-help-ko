@@ -893,3 +893,32 @@
 - `ticketingApp` 3162 → 3246
 - `usersApp` 3197 → 3243
 
+## 2026-12-08 18:50 UTC — main 2340 → 2344 · manifest 2340.8509 → 2344.8540
+- `actionsPlatformApp` 1078 → 1083
+- `affiliateDashboardApp` 2429 → 2490
+- `agentStudioApp` 1076 → 1083
+- `contactsHighriseApp` 3228 → 3244
+- `conversationsUtilitiesApp` 3242 → 3245
+- `conversationsV2App` 3242 → 3245
+- `countdownTimerApp` 33 → 34
+- `crmObjectsSettingsApp` 3215 → 3225
+- `fieldServicesApp` 685 → 691
+- `integrationsApp` 214 → 215
+- `launchpadApp` 241 → 250
+- `locationBillingApp` 2463 → 2486
+- `locationsApp` 2463 → 2486
+- `mediaCenterApp` 198 → 200
+- `membershipApp` 2478 → 2488
+- `onboardingApp` 249 → 251
+- `phoneIntegrationApp` 2482 → 2487
+- `platformBillingApp` 82 → 86
+- `reputationApp` 2432 → 2491
+- `reputationWidgetsApp` 2221 → 2491
+- `saasApp` 2484 → 2486
+- `snapshotsApp` 2473 → 2494
+- `socialPlannerApp` 398 → 400
+- `storeWidgetApp` 65 → 66
+- `switchyardApp` 44 → 48
+- `templateLibraryApp` 185 → 186
+- `yextApp` 2384 → 2493
+
