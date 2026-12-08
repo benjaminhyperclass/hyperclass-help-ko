@@ -877,3 +877,19 @@
 - `reportingApp` 338 → 339
 - `switchyardApp` 36 → 41
 
+## 2026-12-08 02:22 UTC — main 2323 → 2340 · manifest 2323.0 → 2340.8509
+- `actionsPlatformApp` 1076 → 1078
+- `agentLogsApp` 1047 → 1082
+- `brandBoardsApp` 49 → 50
+- `chatWidgetApp` 134 → 135
+- `clientPortalBuilder` 2476 → 2479
+- `conversationsUtilitiesApp` 3060 → 3242
+- `conversationsV2App` 3234 → 3242
+- `countdownTimerApp` 32 → 33
+- `phoneIntegrationApp` 2475 → 2482
+- `saasApp` 2463 → 2484
+- `switchyardApp` 41 → 44
+- `templateLibraryApp` 184 → 185
+- `ticketingApp` 3162 → 3246
+- `usersApp` 3197 → 3243
+
