@@ -922,3 +922,32 @@
 - `templateLibraryApp` 185 → 186
 - `yextApp` 2384 → 2493
 
+## 2026-12-09 11:44 UTC — main 2344 → 2350 · manifest 2344.8540 → 2350.8576
+- `adPublishingApp` 141 → 146
+- `agencyDashboardApp` 2460 → 2495
+- `aiGrowthApp` 1077 → 1085
+- `bladePlatformApp` 91 → 93
+- `blogsApp` 107 → 109
+- `bulkActionsApp` 3222 → 3261
+- `calendarComponentsApp` 687 → 695
+- `calendarSettingsApp` 679 → 688
+- `contactsApp` 3226 → 3261
+- `contactsHighriseApp` 3244 → 3261
+- `conversationsUtilitiesApp` 3245 → 3250
+- `conversationsV2App` 3245 → 3269
+- `copilotApp` 1054 → 1086
+- `customObjectsApp` 3228 → 3262
+- `fieldServicesApp` 691 → 692
+- `i18nFeedbackApp` 49 → 50
+- `internalToolsApp` 2243 → 2499
+- `locationsApp` 2486 → 2492
+- `notesAiApp` 1063 → 1090
+- `opportunitiesApp` 3228 → 3258
+- `phoneIntegrationApp` 2487 → 2503
+- 🆕 `securitySettingsApp` - → 7
+- `snapshotsApp` 2494 → 2500
+- `switchyardApp` 48 → 49
+- `tasksApp` 3230 → 3257
+- `templateLibraryApp` 186 → 187
+- `voiceAiApp` 1075 → 1092
+
