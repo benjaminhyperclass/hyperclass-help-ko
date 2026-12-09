@@ -513,6 +513,7 @@
  "users.permissions.heading.customFields": "Custom Fields",
  "users.permissions.heading.customMenus": "Custom Menu Links",
  "users.permissions.heading.customValues": "Custom Values",
+ "users.permissions.heading.events": "Events",
  "users.permissions.heading.form": "Forms",
  "users.permissions.heading.funnel": "Funnels",
  "users.permissions.heading.giftCards": "Gift Cards",
