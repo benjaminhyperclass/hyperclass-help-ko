@@ -951,3 +951,18 @@
 - `templateLibraryApp` 186 → 187
 - `voiceAiApp` 1075 → 1092
 
+## 2026-12-10 03:23 UTC — main 2350 → 2350 · manifest 2350.8576 → 2350.8592
+- `adPublishingApp` 146 → 147
+- `agentBuilderApp` 1076 → 1093
+- `chatWidgetApp` 135 → 136
+- `conversationsV2App` 3269 → 3275
+- `invoicesApp` 421 → 439
+- `labsApp` 2426 → 2497
+- `layoutBuilderMfaApp` 8 → 9
+- `layoutListMfaApp` 8 → 9
+- `reputationApp` 2491 → 2506
+- `reputationBuilderApp` 2386 → 2506
+- `reputationWidgetsApp` 2491 → 2505
+- `securitySettingsApp` 7 → 14
+- `templateLibraryApp` 187 → 188
+
