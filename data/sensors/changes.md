@@ -966,3 +966,30 @@
 - `securitySettingsApp` 7 → 14
 - `templateLibraryApp` 187 → 188
 
+## 2026-12-10 23:11 UTC — main 2350 → 2358 · manifest 2350.8592 → 2358.8627
+- `adPublishingApp` 147 → 148
+- `aiGrowthApp` 1085 → 1098
+- `appointmentModalApp` 684 → 698
+- `bladePlatformApp` 93 → 94
+- `contactsApp` 3261 → 3277
+- `contactsHighriseApp` 3261 → 3276
+- `conversationsV2App` 3275 → 3279
+- `customObjectsApp` 3262 → 3280
+- `domainConnectApp` 243 → 264
+- `domainResellingApp` 249 → 266
+- `fieldServicesApp` 692 → 697
+- `funnelWebsiteApp` 260 → 265
+- `funnelWebsiteDomainApp` 222 → 266
+- `invoicesApp` 439 → 441
+- `opportunitiesApp` 3258 → 3282
+- `platformBillingApp` 86 → 87
+- `redirectApp` 252 → 264
+- `resellingApp` 2477 → 2507
+- `restaurantsApp` 3232 → 3281
+- `securitySettingsApp` 14 → 17
+- `seoApp` 99 → 102
+- `snapshotsApp` 2500 → 2508
+- `switchyardApp` 49 → 51
+- `templateLibraryApp` 188 → 190
+- `usersApp` 3243 → 6
+
