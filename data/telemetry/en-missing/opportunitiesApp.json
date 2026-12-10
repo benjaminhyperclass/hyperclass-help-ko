@@ -1014,6 +1014,7 @@
  "opportunities.forecastDashboard.slippageMediumRule": "Slipped 1+ times or 7+ days (excluding high).",
  "opportunities.forecastDashboard.slippageSettings": "Adjust risk settings",
  "opportunities.forecastDashboard.slippageSettingsHelper": "Opportunities are assigned the highest risk level they meet.",
+ "opportunities.forecastDashboard.slippageSettingsSaveFailed": "Failed to save risk settings",
  "opportunities.forecastDashboard.slippageSettingsSubtitle": "Set rules to classify opportunity risk based on delays",
  "opportunities.forecastDashboard.slippageSubtitle": "Opportunities whose expected close date was pushed this period.",
  "opportunities.forecastDashboard.slippageSummary": "{count} opportunities · {amount}",
