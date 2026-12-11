@@ -142,19 +142,22 @@
   "🔐 Introducing Staff Permissions for Restaurants [Founder's Plan Exclusive]": "2026-12-10",
   "See Look-Alike Records Before You Add a New Custom Object Record": "2026-12-10",
   "Multiple WhatsApp accounts in one sub-account": "2026-12-10",
-  "Project Management: Smarter access, stronger privacy": "2026-12-10"
+  "Project Management: Smarter access, stronger privacy": "2026-12-10",
+  "A faster, clearer way to pick and send WhatsApp templates": "2026-12-11",
+  "Workflow Maps: Sub-account and user access controls with easier labs enablement": "2026-12-11",
+  "IVR Trigger: Now route number pool calls to an IVR": "2026-12-11"
  },
- "updated": "2026-12-10",
+ "updated": "2026-12-11",
  "slugs": [
-  "calling-improvements-contact-names-on-desk-phones-plus-fixes",
+  "a-faster-clearer-way-to-pick-and-send-whatsapp-templates",
   "campaign-sync-in-ad-manager-now-supports-google-ads",
   "introducing-staff-permissions-for-restaurants-founders-plan-exclusive",
-  "keep-your-numbers-out-of-spam-with-best-choice-labs",
-  "know-when-your-internet-or-mic-is-hurting-a-call",
+  "ivr-trigger-now-route-number-pool-calls-to-an-ivr",
   "multi-part-replies-with-human-like-typos-in-conversation-ai",
   "multiple-whatsapp-accounts-in-one-sub-account",
   "project-management-smarter-access-stronger-privacy",
   "restaurants-now-speaks-your-platform-language-founders-plan-exclusive",
-  "see-look-alike-records-before-you-add-a-new-custom-object-record"
+  "see-look-alike-records-before-you-add-a-new-custom-object-record",
+  "workflow-maps-sub-account-and-user-access-controls-with-easier-labs-enablement"
  ]
 }
