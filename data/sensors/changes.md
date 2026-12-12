@@ -993,3 +993,7 @@
 - `templateLibraryApp` 188 → 190
 - `usersApp` 3243 → 6
 
+## 2026-12-12 09:48 UTC — main 2358 → 2360 · manifest 2358.8627 → 2360.8630
+- `membershipApp` 2488 → 2512
+- `securitySettingsApp` 17 → 19
+

@@ -1,6 +1,6 @@
 {
- "manifestVersion": "2358.8627",
- "mainAppVersion": "2358",
+ "manifestVersion": "2360.8630",
+ "mainAppVersion": "2360",
  "federatedApps": {
   "reputationApp": "https://appcdn.leadconnectorhq.com/revex/reputation/2506/remoteEntry.js?nocache=true",
   "yextApp": "https://appcdn.leadconnectorhq.com/revex/yext/2493/remoteEntry.js?nocache=true",
@@ -21,7 +21,7 @@
   "contentAIApp": "https://appcdn.leadconnectorhq.com/crm/content-ai/36/remoteEntry.js?nocache=true",
   "platformBillingApp": "https://appcdn.leadconnectorhq.com/revex/platform-billing/87/remoteEntry.js?nocache=true",
   "agencyInternalToolsApp": "https://appcdn.leadconnectorhq.com/revex/agency-internaltools/1000/remoteEntry.js?nocache=true",
-  "membershipApp": "https://appcdn.leadconnectorhq.com/revex/memberships/2488/remoteEntry.js?nocache=true",
+  "membershipApp": "https://appcdn.leadconnectorhq.com/revex/memberships/2512/remoteEntry.js?nocache=true",
   "communitiesApp": "https://appcdn.leadconnectorhq.com/revex/communities-builder/2398/remoteEntry.js?nocache=true",
   "goKollabApp": "https://appcdn.leadconnectorhq.com/revex/gokollab-builder/2391/remoteEntry.js?nocache=true",
   "snapshotsApp": "https://appcdn.leadconnectorhq.com/revex/snapshots/2508/remoteEntry.js?nocache=true",
@@ -143,9 +143,9 @@
   "vibeStudioApp": "https://appcdn.leadconnectorhq.com/leadgen/vibe-studio/114/remoteEntry.js?nocache=true",
   "tasksApp": "https://appcdn.leadconnectorhq.com/crm/tasks/3257/remoteEntry.js?nocache=true",
   "emailBuilderMfApp": "https://appcdn.leadconnectorhq.com/leadgen/email-builder-mf/450/remoteEntry.js?nocache=true",
-  "securitySettingsApp": "https://appcdn.leadconnectorhq.com/email/security-settings/17/remoteEntry.js?nocache=true"
+  "securitySettingsApp": "https://appcdn.leadconnectorhq.com/email/security-settings/19/remoteEntry.js?nocache=true"
  },
- "tailwindcss": "https://appcdn.leadconnectorhq.com/platform-frontend-tailwind-css/3282/output.min.css",
+ "tailwindcss": "https://appcdn.leadconnectorhq.com/platform-frontend-tailwind-css/2512/output.min.css",
  "firebase": {
   "schemaVersion": 1,
   "defaultRegion": "us",
