@@ -1,4 +1,6 @@
 {
+ "abandonedCheckout.selectCheckout": "Select checkout",
+ "common.customValuePicker": "Custom value picker",
  "common.delete": "Delete",
  "common.id": "ID",
  "pickupLocations.addButton": "Add pickup location",
@@ -81,5 +83,9 @@
  "shippingProfile.blockShippingTooltip": "When enabled, shipping will be blocked for orders that don't match any of your configured shipping zone conditions",
  "shippingRate.form.kg": "kg",
  "shopify.contactCustomFieldsNote": "This adds new Shopify custom fields (e.g., customer ID, lifetime value, order count) to your contacts.",
+ "shopify.reconnect.button": "Reconnect Shopify",
+ "shopify.reconnect.message": "Shopify no longer accepts this connection, so syncing has stopped. Reconnect to approve the app again — your sync settings are kept.",
+ "shopify.reconnect.storeUnknown": "We couldn’t identify your Shopify store. Disconnect and connect it again.",
+ "shopify.reconnect.title": "Reconnect your Shopify store",
  "woocommerce.cardTitle": "WooCommerce"
 }
