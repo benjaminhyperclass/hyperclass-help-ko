@@ -1,4 +1,5 @@
-/* Hyperclass 한글팩 — 메인 앱(GHL 화이트라벨) 로더 v4.21.38
+/* Hyperclass 한글팩 — 메인 앱(GHL 화이트라벨) 로더 v4.21.39
+ * v4.21.39: 에이전시 설정(/settings/…) 화면의 교차 출처 iframe 도 중계(ifrWanted) — 회사 설정 SSO 탭이 영어로 남던 것.
  * v4.21.38: AI 메뉴(관리형 에이전트 mam-*·AI 사용량 ais/sau/usage-*)·새 왼쪽 메뉴(switchyard) — i18n 밖에 박힌 영어(2026-12-13 벤자민 캡처).
  *           문장은 사전 _text, 단어 1개는 SCOPED_SEL 에 그 클래스들을 더하고, 숫자가 붙는 조각은 FIX_PATS
  *           ('0 of 3 live'·'1 of 3 steps done'·'N transactions'·'N Managed Agents'·'30d'·'Suggested: $X/month…').
@@ -290,7 +291,7 @@
   // API 는 게이트보다 먼저 정의한다. 게이트에 막혔을 때 __hcKoApp 이 undefined 이면
   // "로더를 안 붙였다" 와 "게이트에 막혔다" 를 콘솔에서 구분할 수 없다.
   var API = window.__hcKoApp = {
-    version: '4.21.38',
+    version: '4.21.39',
     status: function () {
       var s = JSON.parse(JSON.stringify(stats));
       s.rev = REV;
@@ -1314,7 +1315,13 @@
   // v4.21.18: 전 계정(벤자민 승인 2026-11-08). null = 로더가 허용된 모든 로케이션. 끄기 = Worker OFF(헬스 실패 → 원래 주소) 또는 이 값을 캐너리 목록으로.
   var IFR_LOCS = null;
   var ifr = { on: false, ok: null, rewrites: 0, frames: 0, fail: null };
-  function ifrWanted() { var l = locOf(); return !!l && (!IFR_LOCS || IFR_LOCS.indexOf(l) >= 0) && allowed(); }
+  // v4.21.39: 에이전시 설정 화면(/settings/…, 로케이션 없음)의 iframe 도 중계 — 회사 설정 SSO 탭 등(crm-settings, 2026-12-13 벤자민 캡처).
+  // 에이전시 화면은 allowed() 의 AGENCY 목록이 이미 거른다. 에이전시 사용자는 벤자민 쪽뿐이라 고객 화면에는 영향 없음.
+  function ifrWanted() {
+    var l = locOf();
+    if (!l) return !IFR_LOCS && /^\/settings\//.test(location.pathname) && allowed();
+    return (!IFR_LOCS || IFR_LOCS.indexOf(l) >= 0) && allowed();
+  }
   function ifrRw(u) {
     if (ifr.ok !== true || !ifrWanted()) return u;
     try {
