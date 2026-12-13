@@ -1,4 +1,7 @@
-/* Hyperclass 한글팩 — 메인 앱(GHL 화이트라벨) 로더 v4.21.37
+/* Hyperclass 한글팩 — 메인 앱(GHL 화이트라벨) 로더 v4.21.38
+ * v4.21.38: AI 메뉴(관리형 에이전트 mam-*·AI 사용량 ais/sau/usage-*)·새 왼쪽 메뉴(switchyard) — i18n 밖에 박힌 영어(2026-12-13 벤자민 캡처).
+ *           문장은 사전 _text, 단어 1개는 SCOPED_SEL 에 그 클래스들을 더하고, 숫자가 붙는 조각은 FIX_PATS
+ *           ('0 of 3 live'·'1 of 3 steps done'·'N transactions'·'N Managed Agents'·'30d'·'Suggested: $X/month…').
  * v4.21.37: AI로 만들기 예시 칩을 누르면 들어가는 영어 예시 문장(입력칸 값)을 한국어로 — 값이 예시와 정확히 같을 때만(exValue).
  * v4.21.36: 타자식 예시를 실제로 그리는 곳은 placeholder 속성이 아니라 div.hr-input__placeholder 글자(속성 쪽 글자는 투명) — 그 텍스트 노드도 phTyping.
  *           (전에는 'After' 같은 앞부분이 사전 단어와 맞으면 '이후'로 바뀌던 것도 함께 막힌다.)
@@ -287,7 +290,7 @@
   // API 는 게이트보다 먼저 정의한다. 게이트에 막혔을 때 __hcKoApp 이 undefined 이면
   // "로더를 안 붙였다" 와 "게이트에 막혔다" 를 콘솔에서 구분할 수 없다.
   var API = window.__hcKoApp = {
-    version: '4.21.37',
+    version: '4.21.38',
     status: function () {
       var s = JSON.parse(JSON.stringify(stats));
       s.rev = REV;
@@ -805,7 +808,9 @@
     // v4.21.7: 새 디자인 시스템 제목 글자(.hr-text-2xl·xl·lg) — 평판 개요 'Overview' 등 단어 1개 제목
     '.hr-text-2xl,.hr-text-xl,.hr-text-lg,' +
     // v4.21.13: 입력칸 자리표시자(span) — 상품 컬렉션 검색칸 'Search' 등. 입력값이 있으면 자리표시자가 사라지므로 사용자 데이터와 섞이지 않는다
-    '.hr-input__placeholder';
+    '.hr-input__placeholder,' +
+    // v4.21.38: 새 왼쪽 메뉴(switchyard)·관리형 에이전트·AI 사용량 화면의 단어 1개 라벨
+    '.switchyard-recent-header,.switchyard-nav-label,.agents-shell__title,.mam-list__title,.sau__label,.usage-location-range__label,.ais__divider';
   var SCOPED_SKIP = 'td,[role="option"],[role="listbox"],[role="gridcell"],.n-tag,.tag,[contenteditable]';
   // v4.21.3: 차트(ECharts·Highcharts·ApexCharts) SVG 글자도 단어 1개 범위 — 대시보드 기회 상태 'Open'·'Won' 범례 등
   var SVG_NS = 'http://www.w3.org/2000/svg', CHART_SEL = '.vue-echarts-inner,.highcharts-container,.apexcharts-canvas,.echarts';
@@ -1001,6 +1006,15 @@
     }],
     ['T', /^Transactions since (.+) are accessible$/, function (m) {
       var d = kdCore(m[1]); return d === null ? null : d + ' 이후 거래를 볼 수 있습니다';
+    }],
+    // v4.21.38: AI 메뉴(관리형 에이전트·AI 사용량)
+    ['', /^(\d+) of (\d+) live$/, function (m) { return m[2] + '개 중 ' + m[1] + '개 운영 중'; }],
+    ['', /^(\d+) of (\d+) steps? done$/, function (m) { return m[2] + '단계 중 ' + m[1] + '단계 완료'; }],
+    ['', /^(\d[\d,]*) transactions?$/, function (m) { return '거래 ' + m[1] + '건'; }],
+    ['', /^(\d[\d,]*) Managed Agents?$/, function (m) { return '관리형 에이전트 ' + m[1] + '개'; }],
+    ['', /^(\d+)d$/, function (m) { return m[1] + '일'; }],
+    ['S', /^Suggested: (\$[\d,.]+)\/month, (?:about ([\d.]+)× a usual month, so normal growth won.t reach it but a runaway agent will|based on usage across your agency)\. At the limit, AI stops until you raise it or it resets on the 1st\.$/, function (m) {
+      return '권장 한도: 월 ' + m[1] + (m[2] ? ' (평소 한 달 사용량의 약 ' + m[2] + '배 — 평소처럼 늘어나는 사용량으로는 닿지 않고, 폭주하는 에이전트만 막습니다)' : ' (에이전시 전체 사용량 기준)') + '. 한도에 닿으면 한도를 올리거나 매월 1일에 초기화될 때까지 AI가 멈춥니다.';
     }],
     ['', /^(.{1,40}?) · (\d[\d,]*) runs?$/, function (m) {
       var x = (T && typeof T[m[1]] === 'string') ? T[m[1]] : WALLET_WORDS.hasOwnProperty(m[1]) ? WALLET_WORDS[m[1]] : (TS && typeof TS[m[1]] === 'string') ? TS[m[1]] : /^[A-Z]{2,4}$/.test(m[1]) ? m[1] : null;
