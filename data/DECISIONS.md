@@ -506,3 +506,10 @@ superagentsApp(Managed Agents 빌더·목록·채팅 레이어)의 제품명 표
 - 벤자민 캡처: 'When form is submitted, send SMS…' 가 입력칸에 타자 치듯 영어로 나옴. 예시는 useAiBuilderUI 모듈 상수(i18n 밖) + 카탈로그 placeholder_*(모듈 로드 때 영어로 떠 둠).
 - 표시는 placeholder 속성이 아니라 div.hr-input__placeholder 글자 — 앞부분 비율만큼 한국어 앞부분으로. 칩을 누르면 들어가는 입력값은 예시와 정확히 같을 때만 바꾸고 input 이벤트로 알린다(사용자 글은 그대로).
 - 모바일 앱 화면(mobile-whitelabel-customizer, Flutter·CanvasKit)은 진행 중: Worker 에 mwc 키만 배포(로더 미적용 — 화면 영향 없음). ParagraphBuilder.addText 를 감싸는 방식 실측 통과.
+
+## 2026-12-09 — 본 앱으로 옮겨진 연락처·오브젝트 카탈로그 (사전 v4.2.103)
+- GHL 이 contactsHighriseApp·customObjectsApp 마이크로앱 문구를 본 앱 카탈로그로 합침 → 영어 2,605개 재노출. 옛 번역을 키 경로+영어 원문 일치(768)·영어 원문 일치(1,181)로 재사용, 새 문장 54개 번역, 제품명·기술 토큰 약 600개는 영어 유지.
+
+## 2026-12-13 — AI 메뉴·새 왼쪽 메뉴 (로더 v4.21.38 · 사전 v4.2.104 전 고객)
+- 관리형 에이전트·AI 사용량·새 왼쪽 메뉴(switchyard)는 i18n 밖에 박힌 영어. 'Commerce'=커머스, 'Client Apps'=고객 앱, 'Pinned'=고정됨. 차트 'Bar/Line' 을 '바/줄' → '막대/선'(전역 단어).
+- 관리형 에이전트 설명(템플릿에서 복사된 영어 긴 문장)은 실측한 3개만 _text — 다른 템플릿으로 만든 에이전트 설명은 보일 때 추가.
