@@ -145,19 +145,25 @@
   "Project Management: Smarter access, stronger privacy": "2026-12-10",
   "A faster, clearer way to pick and send WhatsApp templates": "2026-12-11",
   "Workflow Maps: Sub-account and user access controls with easier labs enablement": "2026-12-11",
-  "IVR Trigger: Now route number pool calls to an IVR": "2026-12-11"
+  "IVR Trigger: Now route number pool calls to an IVR": "2026-12-11",
+  "✅ Introducing Guest Confirmation for Restaurant Reservations [Founder's Plan Exclusive]": "2026-12-14",
+  "Link Every Contact to a Real Company with the New Company Field": "2026-12-14",
+  "Conversations: Now organize Trigger Links with Folders": "2026-12-14",
+  "Meeting Room: Auto record, transcribe, & more!": "2026-12-14",
+  "Meeting Room: Original sound for musicians and drawing controls": "2026-12-14",
+  "Meeting Room: Hosts can now stop any screen share": "2026-12-14"
  },
- "updated": "2026-12-13",
+ "updated": "2026-12-14",
  "slugs": [
   "a-faster-clearer-way-to-pick-and-send-whatsapp-templates",
-  "campaign-sync-in-ad-manager-now-supports-google-ads",
-  "introducing-staff-permissions-for-restaurants-founders-plan-exclusive",
+  "conversations-now-organize-trigger-links-with-folders",
+  "introducing-guest-confirmation-for-restaurant-reservations-founders-plan-exclusi",
   "ivr-trigger-now-route-number-pool-calls-to-an-ivr",
-  "multi-part-replies-with-human-like-typos-in-conversation-ai",
-  "multiple-whatsapp-accounts-in-one-sub-account",
-  "project-management-smarter-access-stronger-privacy",
+  "link-every-contact-to-a-real-company-with-the-new-company-field",
+  "meeting-room-auto-record-transcribe-more",
+  "meeting-room-hosts-can-now-stop-any-screen-share",
+  "meeting-room-original-sound-for-musicians-and-drawing-controls",
   "restaurants-now-speaks-your-platform-language-founders-plan-exclusive",
-  "see-look-alike-records-before-you-add-a-new-custom-object-record",
   "workflow-maps-sub-account-and-user-access-controls-with-easier-labs-enablement"
  ]
 }

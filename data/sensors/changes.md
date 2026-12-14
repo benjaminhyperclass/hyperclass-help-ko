@@ -997,3 +997,40 @@
 - `membershipApp` 2488 → 2512
 - `securitySettingsApp` 17 → 19
 
+## 2026-12-14 14:35 UTC — main 2360 → 2363 · manifest 2360.8630 → 2363.8676
+- `adPublishingApp` 148 → 150
+- `agencyDashboardApp` 2495 → 2516
+- `agentBuilderApp` 1093 → 1109
+- `agentLogsApp` 1082 → 1103
+- `agentStudioApp` 1083 → 1108
+- `aiEmployeesApp` 3229 → 3288
+- `appointmentModalApp` 698 → 699
+- `calendarComponentsApp` 695 → 701
+- `contactsApp` 3277 → 3291
+- `contactsHighriseApp` 3276 → 3302
+- `conversationsUtilitiesApp` 3250 → 3298
+- `conversationsV2App` 3279 → 3304
+- `customObjectsApp` 3280 → 3302
+- `emailMarketingApp` 14 → 16
+- `eventsManagementApp` 3181 → 3305
+- `fieldServicesApp` 697 → 701
+- `locationsApp` 2492 → 2518
+- `marketplaceApp` 213 → 217
+- `opportunitiesApp` 3282 → 3301
+- `phoneIntegrationApp` 2503 → 2517
+- `platformBillingApp` 87 → 89
+- `productsApp` 432 → 443
+- `reportingApp` 339 → 340
+- `reputationApp` 2506 → 2522
+- `reputationBuilderApp` 2506 → 2522
+- `reputationWidgetsApp` 2505 → 2522
+- `restaurantsApp` 3281 → 3306
+- `saasApp` 2486 → 2504
+- `securitySettingsApp` 19 → 21
+- `socialPlannerApp` 400 → 401
+- `storeWidgetApp` 66 → 72
+- `superagentsApp` 1071 → 1108
+- `switchyardApp` 51 → 53
+- `tasksApp` 3257 → 3303
+- `wordpressApp` 2466 → 2523
+
