@@ -151,19 +151,24 @@
   "Conversations: Now organize Trigger Links with Folders": "2026-12-14",
   "Meeting Room: Auto record, transcribe, & more!": "2026-12-14",
   "Meeting Room: Original sound for musicians and drawing controls": "2026-12-14",
-  "Meeting Room: Hosts can now stop any screen share": "2026-12-14"
+  "Meeting Room: Hosts can now stop any screen share": "2026-12-14",
+  "Migrate a Website from Another Host": "2026-12-15",
+  "🚀 Managed Agents: Smarter Document Understanding with Vector Search!": "2026-12-15",
+  "🚀 Managed Agents: Enhanced Testing & Improved Agent Experience!": "2026-12-15",
+  "🚀 Introducing Managed Agents Integration with Ask AI!": "2026-12-15",
+  "Company Field for Contacts: Dropdown with search": "2026-12-15"
  },
- "updated": "2026-12-14",
+ "updated": "2026-12-15",
  "slugs": [
-  "a-faster-clearer-way-to-pick-and-send-whatsapp-templates",
+  "company-field-for-contacts-dropdown-with-search",
   "conversations-now-organize-trigger-links-with-folders",
   "introducing-guest-confirmation-for-restaurant-reservations-founders-plan-exclusi",
-  "ivr-trigger-now-route-number-pool-calls-to-an-ivr",
-  "link-every-contact-to-a-real-company-with-the-new-company-field",
+  "introducing-managed-agents-integration-with-ask-ai",
+  "managed-agents-enhanced-testing-improved-agent-experience",
+  "managed-agents-smarter-document-understanding-with-vector-search",
   "meeting-room-auto-record-transcribe-more",
   "meeting-room-hosts-can-now-stop-any-screen-share",
   "meeting-room-original-sound-for-musicians-and-drawing-controls",
-  "restaurants-now-speaks-your-platform-language-founders-plan-exclusive",
-  "workflow-maps-sub-account-and-user-access-controls-with-easier-labs-enablement"
+  "migrate-a-website-from-another-host"
  ]
 }

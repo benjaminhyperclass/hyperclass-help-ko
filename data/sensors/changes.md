@@ -1034,3 +1034,45 @@
 - `tasksApp` 3257 → 3303
 - `wordpressApp` 2466 → 2523
 
+## 2026-12-15 14:13 UTC — main 2363 → 2381 · manifest 2363.8676 → 2381.8727
+- `agentBuilderApp` 1109 → 1112
+- `appointmentModalApp` 699 → 703
+- `blogsApp` 109 → 111
+- `brandBoardsApp` 50 → 51
+- `bulkActionsApp` 3261 → 3265
+- `calendarComponentsApp` 701 → 705
+- `calendarMeetingsApp` 661 → 703
+- `calendarRentalsApp` 671 → 703
+- `calendarServicesApp` 678 → 703
+- `calendarSettingsApp` 688 → 703
+- `contactsApp` 3291 → 3313
+- `contactsHighriseApp` 3302 → 3317
+- `conversationsUtilitiesApp` 3298 → 3312
+- `conversationsV2App` 3304 → 3322
+- `copilotApp` 1086 → 1110
+- `countdownTimerApp` 34 → 38
+- `crmObjectsSettingsApp` 3225 → 3308
+- `customObjectsApp` 3302 → 3314
+- `eventsManagementApp` 3305 → 3325
+- `featureDiscoveryApp` 668 → 703
+- `fieldServicesApp` 701 → 703
+- `goKollabApp` 2391 → 2529
+- `integrationsApp` 215 → 218
+- `lcEmailApp` 2207 → 2536
+- `locationsApp` 2518 → 2521
+- `membershipApp` 2512 → 2529
+- `opportunitiesApp` 3301 → 3308
+- `phoneIntegrationApp` 2517 → 2535
+- `powerDialerApp` 2414 → 2533
+- `reportingApp` 340 → 341
+- `saasApp` 2504 → 2525
+- `socialPlannerApp` 401 → 404
+- `superagentsApp` 1108 → 1111
+- `switchyardApp` 53 → 57
+- `tasksApp` 3303 → 3307
+- `usersApp` 6 → 3323
+- `visibilityAiApp` 2382 → 2531
+- `voiceAiApp` 1092 → 1113
+- `wordpressApp` 2523 → 2537
+- `yextApp` 2493 → 2531
+
