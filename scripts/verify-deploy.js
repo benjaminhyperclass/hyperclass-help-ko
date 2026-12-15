@@ -23,8 +23,8 @@
    ───────────────────────────────────────────────────────────────────── */
 (() => {
   const EXPECT = {
-    version: '4.21.39',     // 포인터 loader.stable cdn 0da53f3 (2026-12-13 — 에이전시 설정 iframe 중계)
-    revPrefix: '75c6d83',   // 사전 v4.2.105
+    version: '4.21.40',     // 포인터 loader.stable cdn 7ff2e56 (2026-12-15 — 회사 목록·자동 생성 안내)
+    revPrefix: '7ff2e56',   // 사전 v4.2.106
     textEntries: 9383,      // _text — 배포된 core 건수(pretty 보다 C7 미배포분만큼 적다) (별도로 _textScoped 1,404 — status().scopedEntries)
   };
   const A = window.__hcKoApp;
