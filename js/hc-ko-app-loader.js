@@ -1,4 +1,6 @@
-/* Hyperclass 한글팩 — 메인 앱(GHL 화이트라벨) 로더 v4.21.39
+/* Hyperclass 한글팩 — 메인 앱(GHL 화이트라벨) 로더 v4.21.40
+ * v4.21.40: CRM → 회사 목록(2026-12-15 벤자민 캡처) — '아직 회사 이(가) 없습니다'처럼 이름과 조사 사이가 띄어진 것도 조사 처리,
+ *           'Add 회사'(i18n 밖 'Add ' + 한국어 오브젝트 이름) → '회사 추가', 단어 범위에 .view-label·.sort-btn.
  * v4.21.39: 에이전시 설정(/settings/…) 화면의 교차 출처 iframe 도 중계(ifrWanted) — 회사 설정 SSO 탭이 영어로 남던 것.
  * v4.21.38: AI 메뉴(관리형 에이전트 mam-*·AI 사용량 ais/sau/usage-*)·새 왼쪽 메뉴(switchyard) — i18n 밖에 박힌 영어(2026-12-13 벤자민 캡처).
  *           문장은 사전 _text, 단어 1개는 SCOPED_SEL 에 그 클래스들을 더하고, 숫자가 붙는 조각은 FIX_PATS
@@ -291,7 +293,7 @@
   // API 는 게이트보다 먼저 정의한다. 게이트에 막혔을 때 __hcKoApp 이 undefined 이면
   // "로더를 안 붙였다" 와 "게이트에 막혔다" 를 콘솔에서 구분할 수 없다.
   var API = window.__hcKoApp = {
-    version: '4.21.39',
+    version: '4.21.40',
     status: function () {
       var s = JSON.parse(JSON.stringify(stats));
       s.rev = REV;
@@ -811,7 +813,8 @@
     // v4.21.13: 입력칸 자리표시자(span) — 상품 컬렉션 검색칸 'Search' 등. 입력값이 있으면 자리표시자가 사라지므로 사용자 데이터와 섞이지 않는다
     '.hr-input__placeholder,' +
     // v4.21.38: 새 왼쪽 메뉴(switchyard)·관리형 에이전트·AI 사용량 화면의 단어 1개 라벨
-    '.switchyard-recent-header,.switchyard-nav-label,.agents-shell__title,.mam-list__title,.sau__label,.usage-location-range__label,.ais__divider';
+    '.switchyard-recent-header,.switchyard-nav-label,.agents-shell__title,.mam-list__title,.sau__label,.usage-location-range__label,.ais__divider,' +
+    '.view-label,.sort-btn';   // v4.21.40: 회사·오브젝트 목록 보기 탭(All·List)·정렬
   var SCOPED_SKIP = 'td,[role="option"],[role="listbox"],[role="gridcell"],.n-tag,.tag,[contenteditable]';
   // v4.21.3: 차트(ECharts·Highcharts·ApexCharts) SVG 글자도 단어 1개 범위 — 대시보드 기회 상태 'Open'·'Won' 범례 등
   var SVG_NS = 'http://www.w3.org/2000/svg', CHART_SEL = '.vue-echarts-inner,.highcharts-container,.apexcharts-canvas,.echarts';
@@ -1009,6 +1012,7 @@
       var d = kdCore(m[1]); return d === null ? null : d + ' 이후 거래를 볼 수 있습니다';
     }],
     // v4.21.38: AI 메뉴(관리형 에이전트·AI 사용량)
+    ['A', /^Add ([\uAC00-\uD7A3][^\s]*(?: [\uAC00-\uD7A3][^\s]*)?)$/, function (m) { return m[1] + ' 추가'; }],   // v4.21.40
     ['', /^(\d+) of (\d+) live$/, function (m) { return m[2] + '개 중 ' + m[1] + '개 운영 중'; }],
     ['', /^(\d+) of (\d+) steps? done$/, function (m) { return m[2] + '단계 중 ' + m[1] + '단계 완료'; }],
     ['', /^(\d[\d,]*) transactions?$/, function (m) { return '거래 ' + m[1] + '건'; }],
@@ -1136,7 +1140,7 @@
     return on;
   }
   // v4.21.31: 변수 뒤 '을(를)' 같은 겸용 조사를 받침에 맞춰 하나로(앞 글자가 한글 음절일 때만)
-  var JOSA_RE = /([\uAC00-\uD7A3])(을\(를\)|이\(가\)|은\(는\)|과\(와\)|\(으\)로)/g;
+  var JOSA_RE = /([\uAC00-\uD7A3]) ?(을\(를\)|이\(가\)|은\(는\)|과\(와\)|\(으\)로)/g;   // v4.21.40: '회사 이(가)' 처럼 띄어 쓴 것도
   var JOSA_PAIR = { '을(를)': ['을', '를'], '이(가)': ['이', '가'], '은(는)': ['은', '는'], '과(와)': ['과', '와'], '(으)로': ['으로', '로'] };
   function josa(s) {
     if (s.indexOf(')') < 0) return s;
