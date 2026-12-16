@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "version": "4.2.106",
+    "version": "4.2.107",
     "built": "2026-12-02",
     "source": "이전시 서브 계정 목록 태그 칸 'Add tags' _text 1(라벨 span 은 카탈로그 밖 — aria 는 사전) + 2026-11-26 잠재고객 발굴(prospecting, iframe 중계 pro) 7,453 → 번역 9갈래·독립 검수 5갈래(교정 39)·통일 35 → ifrApps 7,363 + 2026-11-27 텔레메트리 잔여 1,586(AI 템플릿 마켓 402·서브 계정 관리 257·도메인 84·포털 빌더 64 등 삽입 911, 검수 2) + 에이전시 리셀링 마이크로앱(common|reselling) 922(검수 13·통일 10) + 2026-11-27 리셀링 화면 제품명 _text 3·단어 _textScoped 3 + 2026-11-27 에이전시 전용 화면 5,902(회사 설정 591·애드온 3,019·결제 3,264(애드온과 같은 키 공유)·앱 마켓플레이스 1,787) 번역 10갈래·검수 4갈래(교정 58)·통일 68 + 2026-11-27 에이전시 결제 화면 하드코딩 문구 _text 11 + 2026-11-28 템플릿 라이브러리 검색 안내 문구 어순·기본 템플릿 이름 _text 8(벤자민 캡처) + 템플릿 라이브러리 제목 '— Workflows' _text · 'Company 기반 워크플로우' _text + 2026-12 월간 + 2026-12 월간 + 2026-12 월간 + 2026-12 월간 + 2026-12 월간 + 2026-12 월간 + 2026-12 월간 + 2026-12 월간 + 2026-12 월간 + 2026-12 월간 + 2026-12 월간 + 2026-12 월간 + 2026-12 월간 + 2026-12 월간 + 2026-12 월간 + 2026-12 월간 + 2026-12 월간 + 2026-12 월간 + 2026-12 월간 + 2026-12-02 월간 점검: 11-27 이후 GHL 새 문구 1,469(스마트 리스트 표 보기·수식·색상 규칙 crmCommon 509 · 대화 148 · 음성 AI 135 · 소셜 리스닝 131 · 슈퍼 에이전트 120 · 예약 서비스 105 · 서브 계정 생성 97 등) — 기존 번역 재사용 제안 604 + 번역 3갈래·독립 검수 2갈래(교정 12)·통일 10 → 삽입 1,435(원문과 같은 기호·제품명 34 제외) + 2026-12 월간 잔여 + 2026-12 월간 잔여 + 2026-12 월간 잔여 + 2026-12 월간 잔여 + 2026-12 월간 잔여 + 2026-12 월간 잔여 + 2026-12 월간 잔여 + 2026-12 월간 잔여 + 2026-12 월간 잔여 + 잔여분 중 실제 UI 문구 250(공지 빌더 108 · 코파일럿 HubSpot 가져오기·예약 작업 73 · 데스크톱 앱 커스터마이저 33 · 서브 계정 생성 27 등, 독립 검수 교정 13) + 2026-12-02 라이브 점검(r6JD 46개 화면) 남은 UI 문구 _text 7 + 2026-12-02 validate 앱 지문 원문 비교(벤자민 승인) → 11-27 에 뺀 앱 문구 18곳(10문장) 복구",
     "strings": 102718
@@ -10957,6 +10957,13 @@
             "hintEscClose": "Esc 키로 닫기",
             "fullscreenViewerAria": "Mermaid 다이어그램 전체 화면 뷰어",
             "label": "Mermaid"
+          },
+          "thinkingWorking": "작업 중…",
+          "thinkingAlmost": "거의 다 됐어요…",
+          "history": {
+            "loadingOlder": "이전 메시지를 불러오는 중…",
+            "loadOlderFailed": "이전 메시지를 불러오지 못했습니다",
+            "retry": "다시 시도"
           }
         },
         "preview": {
@@ -11073,7 +11080,11 @@
             "riskSuffix": "위험",
             "cancel": "취소",
             "approvedTitle": "승인됨: {title}",
-            "rejectedTitle": "거부됨: {title}"
+            "rejectedTitle": "거부됨: {title}",
+            "internalSteps": "내부 서비스 단계: {count}",
+            "edit": "수정",
+            "cancelEditing": "수정 취소",
+            "done": "완료"
           },
           "media": {
             "downloadFile": "파일 다운로드",
@@ -11136,7 +11147,12 @@
           },
           "oauth": {
             "cancel": "취소",
-            "cancelled": "취소됨"
+            "cancelled": "취소됨",
+            "connected": "연결됨",
+            "connectedSub": "계정이 연결되었습니다.",
+            "checking": "연결을 확인하는 중…",
+            "notConnected": "아직 연결되지 않았습니다. 끝내기 전에 창을 닫으셨다면 다시 시도하세요.",
+            "couldNotConfirm": "연결을 확인하지 못했습니다. 다시 시도하거나 앱에서 확인하세요."
           }
         },
         "errors": {
@@ -11324,6 +11340,69 @@
             "title": "HubSpot에서 가져오기",
             "video": "사용 방법 보기(2분)",
             "duration": "5분"
+          },
+          "streamInterrupted": "연결이 끊겨 설정이 중단되었습니다.",
+          "retry": "다시 시도",
+          "support": {
+            "title": "설정이 어려우신가요?",
+            "body": "온보딩 팀과 Zoom으로 바로 연결해 도움을 받고 온보딩을 순조롭게 마치세요.",
+            "join": "눌러서 통화 참여"
+          },
+          "welcome": {
+            "greetingNamed": "{firstName}님, 환영합니다!",
+            "greetingAnon": "안녕하세요, 환영합니다!",
+            "intro": "저는 온보딩 도우미입니다. 몇 가지 간단한 질문부터 시작해, 가장 중요한 것부터 함께 설정해 대표님의 사업 방식에 맞게 계정을 준비해 드릴게요."
+          },
+          "primaryUse": {
+            "question": "플랫폼을 어떻게 쓰실 계획인가요?",
+            "businessOwner": "작은 사업 운영",
+            "businessOwnerHint": "예: 부동산 중개인인데 리드, 후속 연락, 고객 관리를 한 플랫폼에서 하고 싶습니다.",
+            "marketingAgency": "마케팅 에이전시",
+            "marketingAgencyHint": "예: 에이전시를 운영하며 고객 사업을 시작·자동화·관리할 플랫폼이 필요합니다.",
+            "saas": "SaaS 사업",
+            "saasHint": "예: 이 플랫폼 전체를 내 브랜드로 바꿔 재판매하고 싶습니다.",
+            "other": "기타"
+          },
+          "category": {
+            "leadIn": "이제 어떤 업종에 집중하시는지 알아볼게요. 가장 알맞은 퍼널, 워크플로우, 이메일 템플릿을 설치해 계정을 대표님 업종에 맞게 준비하는 데 도움이 됩니다.",
+            "question": "어떤 업종에 집중하시나요?",
+            "coaching": "비즈니스 코칭·컨설팅",
+            "realEstate": "부동산",
+            "homeServices": "홈 서비스",
+            "health": "건강·웰니스",
+            "beauty": "뷰티·패션",
+            "agency": "마케팅 에이전시",
+            "other": "기타"
+          },
+          "customerCount": {
+            "leadIn": "하나만 더요 — 지금 관리하는 고객, 또는 앞으로 관리할 고객은 몇 명인가요? 작업 공간 규모를 정하고 지금 단계에 맞는 설정을 먼저 안내하는 데 도움이 됩니다.",
+            "question": "지금 관리하는 고객, 또는 앞으로 관리할 고객은 몇 명인가요?",
+            "none": "아직 고객이 없습니다"
+          },
+          "snapshot": {
+            "leadIn": "좋습니다 — 필요한 건 다 받았어요. 이 내용에 맞춰 계정을 설정하는 동안 잠시만 기다려 주세요."
+          },
+          "handoffFailed": "거의 다 됐는데 설정을 마치지 못했습니다. 다시 시도할까요?",
+          "gapFill": {
+            "leadIn": "계속하기 전에, 대표님 사업에 맞는 추천을 드리려면 한 가지만 더 알려 주세요."
+          },
+          "errors": {
+            "missingCompany": "회사 정보가 없습니다 — 새로고침한 뒤 다시 시도하세요.",
+            "answerNotSaved": "저장되지 않았습니다. 다시 고르거나 다시 시도하세요.",
+            "advanceFailed": "저장은 됐지만 다음으로 넘어가지 못했습니다. 다시 시도할까요?"
+          },
+          "setupCard": {
+            "completedTitle": "대표님만을 위한 계정 맞춤 설정이 끝났습니다!",
+            "creditFooter": "시작 크레딧 $2가 적용되었습니다",
+            "pendingTitleNamed": "{firstName}님, 계정을 맞춤 설정하는 중입니다!",
+            "pendingTitleAnon": "계정을 맞춤 설정하는 중입니다!",
+            "viewAssets": "추가된 항목 모두 보기 →",
+            "previewAssets": "쓸 수 있게 될 항목 미리 보기 →",
+            "yourBusiness": "대표님 사업",
+            "bodyLiveCount": "{category}용 기본 제공 자산 {totalCount}개가 계정에 적용되었습니다.",
+            "bodyLive": "{category}용 기본 제공 자산이 계정에 적용되었습니다.",
+            "bodyAddingCount": "{category}용 기본 제공 자산 {totalCount}개를 계정에 추가하는 중입니다 — 기다리실 필요 없이 곧 나타납니다.",
+            "bodyAdding": "{category}용 기본 제공 자산을 계정에 추가하는 중입니다 — 기다리실 필요 없이 곧 나타납니다."
           }
         },
         "onboarding": {
@@ -11349,6 +11428,11 @@
             "gpt41": "GPT 4.1",
             "sonnet46": "Sonnet 4.6"
           }
+        },
+        "suggestions": {
+          "header": "추천 항목",
+          "next": "추천하는 다음 단계",
+          "showMore": "더 보기"
         }
       }
     },
@@ -21299,7 +21383,20 @@
         "downloadCalls": "통화 목록 다운로드",
         "selectPhoneNumber": "전화번호 선택",
         "disposition": "처리 결과",
-        "na": "해당 없음"
+        "na": "해당 없음",
+        "trackingHint": {
+          "sourceType": "어떤 광고와 페이지에서 전화가 오는지 알 수 있습니다.",
+          "keyword": "전화하기 전에 고객이 검색한 단어를 볼 수 있습니다.",
+          "recording": "모든 통화를 녹음해 두고 무슨 말이 오갔는지 확인할 수 있습니다.",
+          "setUpCallTracking": "통화 추적 설정",
+          "turnOnRecording": "녹음 켜기",
+          "adminCanSetUp": "관리자가 설정할 수 있습니다.",
+          "adminCanTurnOn": "관리자가 켤 수 있습니다.",
+          "infoLabel": "자세히",
+          "infoLabelFor": "{column} 자세히",
+          "recordingFailed": "통화 녹음을 켜지 못했습니다. 다시 시도하세요.",
+          "recordingEnabledSuccess": "통화 녹음이 켜졌습니다."
+        }
       },
       "attributionReporting": {
         "breakdownOfLeadsBy": "다음 기준별 리드 분석",
