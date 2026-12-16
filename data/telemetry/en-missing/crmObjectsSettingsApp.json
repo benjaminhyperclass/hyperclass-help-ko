@@ -51,6 +51,7 @@
  "customFields.conditionalRules.inlineRenderTitle": "Also show these fields inline, under the trigger",
  "customFields.conditionalRules.inlineRenderTriggerFallback": "the trigger",
  "customFields.conditionalRules.systemRuleEditNote": "This is a system rule — you can only change whether its fields also show inline under the trigger.",
+ "customFields.conditionalRules.unknownUser": "Unknown user",
  "customFields.dateRangePlaceholderEnd": "MM DD, YYYY",
  "customFields.dateRangePlaceholderStart": "MM DD, YYYY",
  "customFields.dateTimePlaceholder": "MM DD, YYYY HH:MM",

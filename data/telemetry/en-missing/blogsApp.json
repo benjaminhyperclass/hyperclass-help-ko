@@ -4,6 +4,7 @@
  "aiCopilot.assistMode.languages.portuguese": "Português",
  "aiCopilot.assistMode.languages.spanish": "Español",
  "aiCopilot.attachment.supportedFileTypes": ".jpg, .png, .webp",
+ "aiCopilot.feedback.submitFailed": "Couldn't save your feedback. Please try again.",
  "authorSettings.deleteAuthorTitle": "Delete",
  "blogAiPreview.title": "Blog AI",
  "blogImport.hubspot": "HubSpot",
