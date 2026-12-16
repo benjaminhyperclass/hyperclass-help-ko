@@ -1096,3 +1096,25 @@
 - `tasksApp` 3307 → 3319
 - `templateLibraryApp` 190 → 191
 
+## 2026-12-16 21:16 UTC — main 2382 → 2386 · manifest 2382.8746 → 2386.8771
+- `actionsPlatformApp` 1116 → 1119
+- `agentBuilderApp` 1112 → 1118
+- `agentStudioApp` 1115 → 1120
+- `blogsApp` 111 → 113
+- `calendarSettingsApp` 703 → 712
+- `contactsHighriseApp` 3319 → 3340
+- `conversationsUtilitiesApp` 3312 → 3346
+- `conversationsV2App` 3322 → 3347
+- `copilotApp` 1110 → 1117
+- `customObjectsApp` 3319 → 3332
+- `defaultEmailTemplatesApp` 429 → 454
+- `labsApp` 2497 → 2540
+- `locationsApp` 2521 → 2542
+- `loyaltyApp` 29 → 34
+- `marketplaceApp` 217 → 219
+- `opportunitiesApp` 3327 → 3332
+- `powerDialerApp` 2533 → 2541
+- `restaurantsApp` 3337 → 3352
+- `securitySettingsApp` 23 → 25
+- `tasksApp` 3319 → 3348
+
