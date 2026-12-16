@@ -1076,3 +1076,23 @@
 - `wordpressApp` 2523 → 2537
 - `yextApp` 2493 → 2531
 
+## 2026-12-16 08:43 UTC — main 2381 → 2382 · manifest 2381.8727 → 2382.8746
+- `actionsPlatformApp` 1083 → 1116
+- `agentStudioApp` 1108 → 1115
+- `aiGrowthApp` 1098 → 1114
+- `appointmentModalApp` 703 → 710
+- `bulkActionsApp` 3265 → 3320
+- `contactsHighriseApp` 3317 → 3319
+- `crmObjectsSettingsApp` 3308 → 3320
+- `customObjectsApp` 3314 → 3319
+- `launchpadApp` 250 → 253
+- `onboardingApp` 251 → 253
+- `opportunitiesApp` 3308 → 3327
+- `platformBillingApp` 89 → 90
+- `restaurantsApp` 3306 → 3337
+- `securitySettingsApp` 21 → 23
+- `snapshotsApp` 2508 → 2538
+- `switchyardApp` 57 → 58
+- `tasksApp` 3307 → 3319
+- `templateLibraryApp` 190 → 191
+
