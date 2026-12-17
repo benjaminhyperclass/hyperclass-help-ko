@@ -1162,3 +1162,9 @@
 - `voiceAiApp` 1113 → 1126
 - `wordpressApp` 2537 → 2557
 
+## 2026-12-17 22:18 UTC — main 2391 → 2391 · manifest 2391.8827 → 2391.8830
+- `agentBuilderApp` 1125 → 1129
+- `reputationApp` 2522 → 2560
+- `reputationWidgetsApp` 2522 → 2560
+- `securitySettingsApp` 27 → 31
+

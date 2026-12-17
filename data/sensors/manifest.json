@@ -1,8 +1,8 @@
 {
- "manifestVersion": "2391.8827",
+ "manifestVersion": "2391.8830",
  "mainAppVersion": "2391",
  "federatedApps": {
-  "reputationApp": "https://appcdn.leadconnectorhq.com/revex/reputation/2522/remoteEntry.js?nocache=true",
+  "reputationApp": "https://appcdn.leadconnectorhq.com/revex/reputation/2560/remoteEntry.js?nocache=true",
   "yextApp": "https://appcdn.leadconnectorhq.com/revex/yext/2531/remoteEntry.js?nocache=true",
   "agencyDashboardApp": "https://appcdn.leadconnectorhq.com/revex/agency-dashboard/2516/remoteEntry.js?nocache=true",
   "voiceAiApp": "https://appcdn.leadconnectorhq.com/ai/voice-ai/1126/remoteEntry.js?nocache=true",
@@ -90,7 +90,7 @@
   "conversationsUtilitiesApp": "https://appcdn.leadconnectorhq.com/crm/conversations-utilities/3354/remoteEntry.js?nocache=true",
   "kollabSupportApp": "https://appcdn.leadconnectorhq.com/revex/kollab-support/2553/remoteEntry.js?nocache=true",
   "lcEmailApp": "https://appcdn.leadconnectorhq.com/revex/email-isv/2536/remoteEntry.js?nocache=true",
-  "reputationWidgetsApp": "https://appcdn.leadconnectorhq.com/revex/reputation-widgets/2522/remoteEntry.js?nocache=true",
+  "reputationWidgetsApp": "https://appcdn.leadconnectorhq.com/revex/reputation-widgets/2560/remoteEntry.js?nocache=true",
   "crmObjectsSettingsApp": "https://appcdn.leadconnectorhq.com/crm/crm-objects-settings/3369/remoteEntry.js?nocache=true",
   "i18nFeedbackApp": "https://appcdn.leadconnectorhq.com/leadgen/i18n-feedback/51/remoteEntry.js?nocache=true",
   "calendarComponentsApp": "https://appcdn.leadconnectorhq.com/automation/calendar-components/715/remoteEntry.js?nocache=true",
@@ -114,7 +114,7 @@
   "visibilityAiApp": "https://appcdn.leadconnectorhq.com/revex/visibility-ai/2531/remoteEntry.js?nocache=true",
   "vibeEditorApp": "https://appcdn.leadconnectorhq.com/leadgen/vibe-editor/450/remoteEntry.js?nocache=true",
   "emailSequenceApp": "https://appcdn.leadconnectorhq.com/leadgen/email-sequence/443/remoteEntry.js?nocache=true",
-  "agentBuilderApp": "https://appcdn.leadconnectorhq.com/ai/agent-builder/1125/remoteEntry.js?nocache=true",
+  "agentBuilderApp": "https://appcdn.leadconnectorhq.com/ai/agent-builder/1129/remoteEntry.js?nocache=true",
   "eventsManagementApp": "https://appcdn.leadconnectorhq.com/crm/events-management/3325/remoteEntry.js?nocache=true",
   "walletKitApp": "https://appcdn.leadconnectorhq.com/revex/wallet-kit/2463/remoteEntry.js?nocache=true",
   "superagentsApp": "https://appcdn.leadconnectorhq.com/ai/superagents/1130/remoteEntry.js?nocache=true",
@@ -143,7 +143,7 @@
   "vibeStudioApp": "https://appcdn.leadconnectorhq.com/leadgen/vibe-studio/127/remoteEntry.js?nocache=true",
   "tasksApp": "https://appcdn.leadconnectorhq.com/crm/tasks/3368/remoteEntry.js?nocache=true",
   "emailBuilderMfApp": "https://appcdn.leadconnectorhq.com/leadgen/email-builder-mf/450/remoteEntry.js?nocache=true",
-  "securitySettingsApp": "https://appcdn.leadconnectorhq.com/email/security-settings/27/remoteEntry.js?nocache=true"
+  "securitySettingsApp": "https://appcdn.leadconnectorhq.com/email/security-settings/31/remoteEntry.js?nocache=true"
  },
  "tailwindcss": "https://appcdn.leadconnectorhq.com/platform-frontend-tailwind-css/2559/output.min.css",
  "firebase": {
