@@ -1118,3 +1118,47 @@
 - `securitySettingsApp` 23 → 25
 - `tasksApp` 3319 → 3348
 
+## 2026-12-17 13:32 UTC — main 2386 → 2391 · manifest 2386.8771 → 2391.8827
+- `adPublishingApp` 150 → 151
+- `agentBuilderApp` 1118 → 1125
+- `agentLogsApp` 1103 → 1128
+- `appointmentModalApp` 710 → 713
+- `bulkActionsApp` 3320 → 3367
+- `calendarComponentsApp` 705 → 715
+- `chatWidgetApp` 136 → 138
+- `contactsApp` 3313 → 3368
+- `contactsHighriseApp` 3340 → 3373
+- `conversationsUtilitiesApp` 3346 → 3354
+- `conversationsV2App` 3347 → 3377
+- `crmObjectsSettingsApp` 3320 → 3369
+- `customObjectsApp` 3332 → 3368
+- `domainConnectApp` 264 → 267
+- `domainResellingApp` 266 → 267
+- `emailHomeV2App` 444 → 453
+- `featurePermissionsApp` 2320 → 2558
+- `fieldServicesApp` 703 → 708
+- `goKollabApp` 2529 → 2559
+- `i18nFeedbackApp` 50 → 51
+- `kollabSupportApp` 2476 → 2553
+- `labsApp` 2540 → 2547
+- `marketplaceApp` 219 → 220
+- `meetingsApp` 2467 → 2555
+- `onboardingApp` 253 → 255
+- `opportunitiesApp` 3332 → 3372
+- `phoneIntegrationApp` 2535 → 2548
+- `powerDialerApp` 2541 → 2549
+- `reportingApp` 341 → 342
+- `saasApp` 2525 → 2550
+- `securitySettingsApp` 25 → 27
+- `snapshotsApp` 2538 → 2554
+- `socialPlannerApp` 404 → 405
+- `storeCatalogApp` 64 → 74
+- `storeWidgetApp` 72 → 74
+- `superagentsApp` 1111 → 1130
+- `tasksApp` 3348 → 3368
+- `templateLibraryApp` 191 → 192
+- `usersApp` 3323 → 3370
+- `vibeStudioApp` 114 → 127
+- `voiceAiApp` 1113 → 1126
+- `wordpressApp` 2537 → 2557
+
