@@ -1008,6 +1008,8 @@
  "locations.permissions": "Permissions",
  "locations.plan97FeaturesActive": "97 Plan Features Active",
  "locations.plan97Location": "97 Plan Location",
+ "locations.planLock.learnMore": "Learn more",
+ "locations.planLock.tooltip": "Available on the Founder plan.",
  "locations.privateAccess": "Private Access",
  "locations.publicAccess": "Public Access",
  "locations.quickFilters": "Quick Filters",
