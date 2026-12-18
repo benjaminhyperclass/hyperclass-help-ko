@@ -1,5 +1,5 @@
 {
- "manifestVersion": "2391.8843",
+ "manifestVersion": "2391.8845",
  "mainAppVersion": "2391",
  "federatedApps": {
   "reputationApp": "https://appcdn.leadconnectorhq.com/revex/reputation/2560/remoteEntry.js?nocache=true",
@@ -110,7 +110,7 @@
   "actionsPlatformApp": "https://appcdn.leadconnectorhq.com/ai/actions-platform/1119/remoteEntry.js?nocache=true",
   "desktopCustomizerApp": "https://appcdn.leadconnectorhq.com/revex/desktop-customizer/2439/remoteEntry.js?nocache=true",
   "blogsApp": "https://appcdn.leadconnectorhq.com/leadgen/blogs/113/remoteEntry.js?nocache=true",
-  "aiGrowthApp": "https://appcdn.leadconnectorhq.com/ai/ai-growth/1114/remoteEntry.js?nocache=true",
+  "aiGrowthApp": "https://appcdn.leadconnectorhq.com/ai/ai-growth/1134/remoteEntry.js?nocache=true",
   "visibilityAiApp": "https://appcdn.leadconnectorhq.com/revex/visibility-ai/2564/remoteEntry.js?nocache=true",
   "vibeEditorApp": "https://appcdn.leadconnectorhq.com/leadgen/vibe-editor/450/remoteEntry.js?nocache=true",
   "emailSequenceApp": "https://appcdn.leadconnectorhq.com/leadgen/email-sequence/443/remoteEntry.js?nocache=true",
@@ -143,7 +143,7 @@
   "vibeStudioApp": "https://appcdn.leadconnectorhq.com/leadgen/vibe-studio/127/remoteEntry.js?nocache=true",
   "tasksApp": "https://appcdn.leadconnectorhq.com/crm/tasks/3368/remoteEntry.js?nocache=true",
   "emailBuilderMfApp": "https://appcdn.leadconnectorhq.com/leadgen/email-builder-mf/450/remoteEntry.js?nocache=true",
-  "securitySettingsApp": "https://appcdn.leadconnectorhq.com/email/security-settings/31/remoteEntry.js?nocache=true"
+  "securitySettingsApp": "https://appcdn.leadconnectorhq.com/email/security-settings/33/remoteEntry.js?nocache=true"
  },
  "tailwindcss": "https://appcdn.leadconnectorhq.com/platform-frontend-tailwind-css/257/output.min.css",
  "firebase": {

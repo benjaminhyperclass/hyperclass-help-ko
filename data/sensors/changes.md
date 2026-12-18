@@ -1181,3 +1181,7 @@
 - `visibilityAiApp` 2531 → 2564
 - `yextApp` 2531 → 2564
 
+## 2026-12-18 22:13 UTC — main 2391 → 2391 · manifest 2391.8843 → 2391.8845
+- `aiGrowthApp` 1114 → 1134
+- `securitySettingsApp` 31 → 33
+
