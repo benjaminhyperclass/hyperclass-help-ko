@@ -809,6 +809,8 @@
  "smartListView.common.discardChangesConfirmation": "Are you sure you want to discard changes?",
  "smartListView.common.itemsRemoved": "Items were removed from this smart list because they are no longer available.",
  "smartListView.common.itemsRemovedTitle": "Item(s) removed",
+ "smartListView.common.listLoadFailedDesc": "Check your connection and try again. You are still on the list you had open.",
+ "smartListView.common.listLoadFailedTitle": "Couldn't open the smart list",
  "smartListView.common.listNotFoundDesc": "That smart list was deleted or the link is out of date. Opening your default list instead.",
  "smartListView.common.listNotFoundTitle": "Smart list not found",
  "smartListView.common.more": "more",

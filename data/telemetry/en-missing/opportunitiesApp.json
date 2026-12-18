@@ -780,6 +780,7 @@
  "opportunities.boardViewDisabledAllPipelines": "Board view is not available when All pipelines is selected",
  "opportunities.bookAppointment": "Book or update appointment",
  "opportunities.bulkAction": "Bulk action",
+ "opportunities.bulkExport": "Bulk Export",
  "opportunities.bulkOperation": "Bulk operation",
  "opportunities.bulkRequest": "Bulk request",
  "opportunities.businessName": "Business name",

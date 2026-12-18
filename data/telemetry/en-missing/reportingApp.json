@@ -115,6 +115,7 @@
  "locationDashboard.customMetric.metricsCreated": "Metrics created",
  "locationDashboard.customMetric.previewShownBelowIsForPast30Days": "Preview based on the last 30 days",
  "locationDashboard.customMetric.untitledMetric": "Untitled metric",
+ "locationDashboard.dashboardNameRequired": "Enter a dashboard name to save.",
  "locationDashboard.dashboardSummaryWidget.addWidget": "Add widget",
  "locationDashboard.dashboardSummaryWidget.askAiPermissionDisabled": "Enable Ask AI to view summary",
  "locationDashboard.dashboardSummaryWidget.autoRefresh": "Auto refresh",
