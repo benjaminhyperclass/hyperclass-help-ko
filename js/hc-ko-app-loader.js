@@ -1,4 +1,6 @@
-/* Hyperclass 한글팩 — 메인 앱(GHL 화이트라벨) 로더 v4.21.40
+/* Hyperclass 한글팩 — 메인 앱(GHL 화이트라벨) 로더 v4.22.0
+ * v4.22.0: 한국어/English 전환 — 서브계정(또는 에이전시 화면)마다 이 브라우저에서 언어를 고른다(localStorage.hcKoLang).
+ *          상단 바에 'EN'/'한국어' 버튼. 'en' = 그 범위 옵트아웃(제외 계정과 같은 경로). 계정 전체 기본 영어 = 포인터 excludeLocations.
  * v4.21.40: CRM → 회사 목록(2026-12-15 벤자민 캡처) — '아직 회사 이(가) 없습니다'처럼 이름과 조사 사이가 띄어진 것도 조사 처리,
  *           'Add 회사'(i18n 밖 'Add ' + 한국어 오브젝트 이름) → '회사 추가', 단어 범위에 .view-label·.sort-btn.
  * v4.21.39: 에이전시 설정(/settings/…) 화면의 교차 출처 iframe 도 중계(ifrWanted) — 회사 설정 SSO 탭이 영어로 남던 것.
@@ -178,7 +180,23 @@
   // 제외는 허용보다 넓어야 안전하므로(좁으면 새어 나간다) 이 차이는 의도적이다.
   // `/location/x` 는 `/v2/location/x` 안에도 들어 있어 두 경로를 모두 잡는다.
   var HC_EXCLUDE_FALLBACK = ['1r0pJRd1cQQ5DZsjSbc9'];
+  // v4.22.0: 한국어/English 선택(2026-12-19 벤자민 요청 — 계정마다 언어를 고르게).
+  // localStorage.hcKoLang = {"<locationId>":"en"|"ko", "agency":"en"|"ko"} — 이 브라우저에서 그 서브계정(또는 에이전시 화면)의 언어.
+  // 'en' 이면 그 범위를 옵트아웃(제외 계정과 같은 경로: 번역 안 함, 넘어올 때 새로고침으로 영어 복귀).
+  // 'ko' 는 계정 기본값(포인터 excludeLocations = 계정 전체 영어)보다 우선한다. 값이 없으면 계정 기본값.
+  var LANG_KEY = 'hcKoLang';
+  function langPrefs() { try { var o = JSON.parse(localStorage.getItem(LANG_KEY) || '{}'); return o && typeof o === 'object' ? o : {}; } catch (e) { return {}; } }
+  function langScope() {
+    var m = window.location.pathname.match(/\/location\/([^\/]+)/);
+    if (m) return m[1];
+    var seg = (location.pathname.split('/')[1] || '').toLowerCase();
+    return seg ? 'agency' : null;   // 로그인 화면('/')은 범위 없음 — 브라우저 기본(한국어)
+  }
+  function langPref() { var sc = langScope(); return sc ? langPrefs()[sc] || null : null; }
   function excluded() {
+    var lp = langPref();
+    if (lp === 'en') return true;
+    if (lp === 'ko') return false;
     try {
       var c = window.HC_I18N_EXCLUDE || HC_EXCLUDE_FALLBACK;
       var m = window.location.pathname.match(/\/location\/([^\/]+)/);
@@ -293,7 +311,7 @@
   // API 는 게이트보다 먼저 정의한다. 게이트에 막혔을 때 __hcKoApp 이 undefined 이면
   // "로더를 안 붙였다" 와 "게이트에 막혔다" 를 콘솔에서 구분할 수 없다.
   var API = window.__hcKoApp = {
-    version: '4.21.40',
+    version: '4.22.0',
     status: function () {
       var s = JSON.parse(JSON.stringify(stats));
       s.rev = REV;
@@ -1882,6 +1900,42 @@
     log('경로 변경 감지(이벤트 없음)', lastPath);
     onRoute();
   }, 500);
+
+  // v4.22.0: 언어 전환 버튼 — 상단 바 아이콘 줄 맨 앞(.hl_header--controls). 없으면(새 메뉴·로그인 화면) 왼쪽 아래에 작게.
+  // 누르면 지금 범위(서브계정 또는 에이전시)의 선택을 바꾸고 새로고침한다(번역은 화면을 고쳐 쓰므로 영어 복귀는 새로고침이 확실하다).
+  function langUi() {
+    try {
+      if (!document.body) return;
+      var sc = langScope(), b = document.getElementById('hc-lang-toggle');
+      if (!sc) { if (b) b.remove(); return; }
+      var en = excluded();
+      var label = en ? '한국어' : 'EN', tip = en ? '한국어로 보기' : 'Switch to English';
+      if (!b) {
+        b = document.createElement('button');
+        b.id = 'hc-lang-toggle'; b.type = 'button'; b.setAttribute('data-hc-ko-skip', '1'); b.translate = false;
+        b.className = 'notranslate';
+        b.style.cssText = 'height:30px;min-width:44px;padding:0 10px;margin-right:8px;border:1px solid #d0d5dd;border-radius:15px;background:#fff;' +
+          'color:#344054;font:600 12px/28px Pretendard,-apple-system,"Segoe UI",sans-serif;cursor:pointer;flex:none;align-self:center;z-index:2147483000';
+        b.addEventListener('click', function (ev) {
+          ev.preventDefault(); ev.stopPropagation();
+          var cur = langScope(); if (!cur) return;
+          var p = langPrefs(); p[cur] = excluded() ? 'ko' : 'en';
+          try { localStorage.setItem(LANG_KEY, JSON.stringify(p)); } catch (e) {}
+          try { sessionStorage.removeItem(RELOAD_KEY); } catch (e) {}
+          location.reload();
+        }, true);
+      }
+      if (b.textContent !== label) { b.textContent = label; b.title = tip; b.setAttribute('aria-label', tip); }
+      var host = document.querySelector('.hl_header--controls');
+      if (host) {
+        if (b.parentNode !== host) { b.style.position = ''; b.style.left = b.style.bottom = ''; host.insertBefore(b, host.firstChild); }
+      } else if (b.parentNode !== document.body) {
+        b.style.position = 'fixed'; b.style.left = '12px'; b.style.bottom = '12px'; b.style.boxShadow = '0 1px 3px rgba(16,24,40,.12)';
+        document.body.appendChild(b);
+      }
+    } catch (e) {}
+  }
+  langUi(); setInterval(langUi, 1500);
 
   ifrInstall();   // v4.21.14 — GHL 이 iframe 을 만들기 전에(로더는 GHL app.js 보다 먼저 뜬다)
   pgApply(); setInterval(pgApply, 1500);   // v4.21.25 — 게이트와 무관(에이전시 목록 밖 화면도). 끄는 조건은 pgWanted()
