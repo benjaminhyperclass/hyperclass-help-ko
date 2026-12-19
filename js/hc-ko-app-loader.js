@@ -1,4 +1,5 @@
-/* Hyperclass 한글팩 — 메인 앱(GHL 화이트라벨) 로더 v4.22.0
+/* Hyperclass 한글팩 — 메인 앱(GHL 화이트라벨) 로더 v4.22.1
+ * v4.22.1: 새 왼쪽 메뉴(switchyard) 계정은 상단 아이콘 줄(.switchyard-top-actions) 맨 앞에 언어 버튼.
  * v4.22.0: 한국어/English 전환 — 서브계정(또는 에이전시 화면)마다 이 브라우저에서 언어를 고른다(localStorage.hcKoLang).
  *          상단 바에 'EN'/'한국어' 버튼. 'en' = 그 범위 옵트아웃(제외 계정과 같은 경로). 계정 전체 기본 영어 = 포인터 excludeLocations.
  * v4.21.40: CRM → 회사 목록(2026-12-15 벤자민 캡처) — '아직 회사 이(가) 없습니다'처럼 이름과 조사 사이가 띄어진 것도 조사 처리,
@@ -311,7 +312,7 @@
   // API 는 게이트보다 먼저 정의한다. 게이트에 막혔을 때 __hcKoApp 이 undefined 이면
   // "로더를 안 붙였다" 와 "게이트에 막혔다" 를 콘솔에서 구분할 수 없다.
   var API = window.__hcKoApp = {
-    version: '4.22.0',
+    version: '4.22.1',
     status: function () {
       var s = JSON.parse(JSON.stringify(stats));
       s.rev = REV;
@@ -1926,7 +1927,7 @@
         }, true);
       }
       if (b.textContent !== label) { b.textContent = label; b.title = tip; b.setAttribute('aria-label', tip); }
-      var host = document.querySelector('.hl_header--controls');
+      var host = document.querySelector('.hl_header--controls') || document.querySelector('.switchyard-top-actions');   // 옛 메뉴 · 새 메뉴(v4.22.1)
       if (host) {
         if (b.parentNode !== host) { b.style.position = ''; b.style.left = b.style.bottom = ''; host.insertBefore(b, host.firstChild); }
       } else if (b.parentNode !== document.body) {
