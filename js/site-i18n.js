@@ -3,7 +3,7 @@
  *   <script src="https://cdn.jsdelivr.net/gh/benjaminhyperclass/hyperclass-help-ko@cdn/js/site-i18n.js"></script>
  * 언어 결정 순서: 주소 ?lang=en|ko(저장됨) → localStorage.hcSiteLang → 브라우저 언어(ko* 면 한국어, 그 밖은 English).
  * English 일 때만 사전(js/site-en/<호스트>.json — 한국어 원문 → English, 공백 정규화 키)을 받아 글자·속성·제목·메타를 바꾼다.
- * 왼쪽 아래 'KO | EN' 버튼. 한국어로 돌아갈 때는 새로고침(원문 복원이 확실하다).
+ * 오른쪽 아래(카카오 상담 버튼 위) 'KO | EN' 버튼 — 왼쪽 아래는 쿠폰 카드 자리. 한국어로 돌아갈 때는 새로고침(원문 복원이 확실하다).
  * 사전에 없는 문장은 한국어로 남는다(페이지를 고치면 사전도 갱신 — scripts 없이 js/site-en/*.json 만 고친다).
  */
 (function () {
@@ -29,7 +29,7 @@
     var b = document.createElement('div');
     b.id = 'hc-site-lang'; b.setAttribute('translate', 'no'); b.className = 'notranslate';
     b.setAttribute('role', 'group'); b.setAttribute('aria-label', lang === 'en' ? 'Language' : '언어');
-    b.style.cssText = 'position:fixed;left:16px;bottom:16px;z-index:2147483000;display:flex;gap:2px;padding:3px;border-radius:999px;' +
+    b.style.cssText = 'position:fixed;right:16px;bottom:88px;z-index:2147483000;display:flex;gap:2px;padding:3px;border-radius:999px;' +
       'background:rgba(255,255,255,.94);border:1px solid rgba(16,24,40,.14);box-shadow:0 2px 8px rgba(16,24,40,.12);' +
       'font:600 12px/1 Pretendard,-apple-system,"Segoe UI",sans-serif;-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px)';
     [['ko', 'KO', '한국어'], ['en', 'EN', 'English']].forEach(function (o) {
