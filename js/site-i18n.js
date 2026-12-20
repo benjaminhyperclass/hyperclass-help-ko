@@ -1,9 +1,9 @@
-/* 하이퍼클래스 랜딩 한국어/English 전환 v1.0.0 (2026-12-19)
+/* 하이퍼클래스 랜딩 한국어/English 전환 v1.1.0 (2026-12-20)
  * 대상: hyperclass.ai, benjamin.consulting 의 GHL 사이트 페이지(사이트 머리말 코드에 이 스크립트 한 줄).
  *   <script src="https://cdn.jsdelivr.net/gh/benjaminhyperclass/hyperclass-help-ko@cdn/js/site-i18n.js"></script>
  * 언어 결정 순서: 주소 ?lang=en|ko(저장됨) → localStorage.hcSiteLang → 브라우저 언어(ko* 면 한국어, 그 밖은 English).
  * English 일 때만 사전(js/site-en/<호스트>.json — 한국어 원문 → English, 공백 정규화 키)을 받아 글자·속성·제목·메타를 바꾼다.
- * 오른쪽 아래(카카오 상담 버튼 위) 'KO | EN' 버튼 — 왼쪽 아래는 쿠폰 카드 자리. 한국어로 돌아갈 때는 새로고침(원문 복원이 확실하다).
+ * 오른쪽 위 'KO | EN' 버튼 — 머리글 메뉴(SLOTS, 예: hyperclass.ai 로그인 옆)가 보이면 그 안에, 없거나 숨겨지면 화면 오른쪽 위에 고정. 한국어로 돌아갈 때는 새로고침(원문 복원이 확실하다).
  * 사전에 없는 문장은 한국어로 남는다(페이지를 고치면 사전도 갱신 — scripts 없이 js/site-en/*.json 만 고친다).
  */
 (function () {
@@ -13,7 +13,7 @@
   var host = location.hostname.replace(/^www\./, '');
   var me = document.currentScript && document.currentScript.src || '';
   var BASE = me ? me.replace(/js\/site-i18n\.js(?:[?#].*)?$/, '') : 'https://cdn.jsdelivr.net/gh/benjaminhyperclass/hyperclass-help-ko@cdn/';
-  var api = window.__hcSiteI18n = { v: '1.0.0', host: host, lang: null, hits: 0, misses: 0 };
+  var api = window.__hcSiteI18n = { v: '1.1.0', host: host, lang: null, hits: 0, misses: 0 };
 
   function getLang() {
     var m = location.search.match(/[?&]lang=(en|ko)\b/);
@@ -29,7 +29,7 @@
     var b = document.createElement('div');
     b.id = 'hc-site-lang'; b.setAttribute('translate', 'no'); b.className = 'notranslate';
     b.setAttribute('role', 'group'); b.setAttribute('aria-label', lang === 'en' ? 'Language' : '언어');
-    b.style.cssText = 'position:fixed;right:16px;bottom:88px;z-index:2147483000;display:flex;gap:2px;padding:3px;border-radius:999px;' +
+    b.style.cssText = 'z-index:2147483000;display:flex;flex:none;gap:2px;padding:3px;border-radius:999px;' +
       'background:rgba(255,255,255,.94);border:1px solid rgba(16,24,40,.14);box-shadow:0 2px 8px rgba(16,24,40,.12);' +
       'font:600 12px/1 Pretendard,-apple-system,"Segoe UI",sans-serif;-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px)';
     [['ko', 'KO', '한국어'], ['en', 'EN', 'English']].forEach(function (o) {
@@ -47,6 +47,30 @@
       b.appendChild(a);
     });
     document.body.appendChild(b);
+    place(); window.addEventListener('resize', place);
+    [500, 1500, 3000, 6000].forEach(function (t) { setTimeout(place, t); });
+  }
+  // 머리글 안 자리: 보이는 첫 번째 것 앞에 넣는다(사이트별로 추가).
+  var SLOTS = ['.hc-login-g'];
+  function slot() {
+    for (var i = 0; i < SLOTS.length; i++) {
+      var e = document.querySelector(SLOTS[i]);
+      if (e && e.getClientRects().length && getComputedStyle(e).visibility !== 'hidden') return e;
+    }
+    return null;
+  }
+  function place() {
+    var b = document.getElementById('hc-site-lang'); if (!b) return;
+    var s = slot();
+    if (s) {
+      if (b.parentNode !== s) s.insertBefore(b, s.firstChild);
+      b.style.position = 'static'; b.style.top = b.style.right = ''; b.style.marginRight = '12px'; b.style.alignSelf = 'center';
+      b.style.boxShadow = 'none';
+    } else {
+      if (b.parentNode !== document.body) document.body.appendChild(b);
+      b.style.position = 'fixed'; b.style.top = '14px'; b.style.right = '14px'; b.style.marginRight = '';
+      b.style.boxShadow = '0 2px 8px rgba(16,24,40,.12)';
+    }
   }
   function whenBody(fn) {
     if (document.body) fn(); else document.addEventListener('DOMContentLoaded', fn);
