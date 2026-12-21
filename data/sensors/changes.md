@@ -1188,3 +1188,31 @@
 ## 2026-12-21 05:56 UTC — main 2391 → 2394 · manifest 2391.8845 → 2394.0
 - `brandBoardsApp` 51 → 52
 
+## 2026-12-21 15:51 UTC — main 2394 → 2408 · manifest 2394.0 → 2408.8891
+- `actionsPlatformApp` 1119 → 1140
+- `agentStudioApp` 1120 → 1140
+- `bladePlatformApp` 95 → 96
+- `calendarMeetingsApp` 703 → 719
+- `chatWidgetApp` 138 → 139
+- `contactsHighriseApp` 3373 → 3385
+- `conversationsUtilitiesApp` 3354 → 3390
+- `conversationsV2App` 3388 → 3394
+- `eventsManagementApp` 3325 → 3396
+- `integrationsApp` 218 → 221
+- `labsApp` 2547 → 2568
+- `layoutBuilderMfaApp` 9 → 11
+- `layoutListMfaApp` 9 → 11
+- `locationsApp` 2542 → 2570
+- `marketplaceApp` 220 → 223
+- `opportunitiesApp` 3372 → 3387
+- `phoneIntegrationApp` 2565 → 2575
+- `platformBillingApp` 90 → 91
+- `reportingApp` 342 → 344
+- `restaurantsApp` 3352 → 3398
+- `securitySettingsApp` 33 → 35
+- `socialPlannerApp` 406 → 408
+- `switchyardApp` 58 → 61
+- `ticketingApp` 3246 → 3391
+- `usersApp` 3370 → 3395
+- `voiceAiApp` 1126 → 1137
+
