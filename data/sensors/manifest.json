@@ -1,6 +1,6 @@
 {
- "manifestVersion": "2391.8845",
- "mainAppVersion": "2391",
+ "manifestVersion": "2394.0",
+ "mainAppVersion": "2394",
  "federatedApps": {
   "reputationApp": "https://appcdn.leadconnectorhq.com/revex/reputation/2560/remoteEntry.js?nocache=true",
   "yextApp": "https://appcdn.leadconnectorhq.com/revex/yext/2564/remoteEntry.js?nocache=true",
@@ -33,7 +33,7 @@
   "powerDialerApp": "https://appcdn.leadconnectorhq.com/revex/power-dialer/2549/remoteEntry.js?nocache=true",
   "appointmentModalApp": "https://appcdn.leadconnectorhq.com/automation/appointment-modal/717/remoteEntry.js?nocache=true",
   "mediaEditorApp": "https://appcdn.leadconnectorhq.com/leadgen/MediaEditor/194/remoteEntry.js?nocache=true",
-  "brandBoardsApp": "https://appcdn.leadconnectorhq.com/leadgen/brand-boards/51/remoteEntry.js?nocache=true",
+  "brandBoardsApp": "https://appcdn.leadconnectorhq.com/leadgen/brand-boards/52/remoteEntry.js?nocache=true",
   "chatWidgetApp": "https://appcdn.leadconnectorhq.com/leadgen/chat-widget/138/remoteEntry.js?nocache=true",
   "emailPreviewApp": "https://appcdn.leadconnectorhq.com/leadgen/email-preview/443/remoteEntry.js?nocache=true",
   "calendarSettingsApp": "https://appcdn.leadconnectorhq.com/automation/calendar-settings/712/remoteEntry.js?nocache=true",
