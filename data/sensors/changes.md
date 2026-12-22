@@ -1262,3 +1262,11 @@
 - `wordpressApp` 2557 → 2588
 - `yextApp` 2564 → 2595
 
+## 2026-12-22 23:22 UTC — main 2414 → 2414 · manifest 2414.8937 → 2414.8942
+- `actionsPlatformApp` 1142 → 1150
+- `agentBuilderApp` 1143 → 1152
+- `agentLogsApp` 1143 → 1152
+- `agentStudioApp` 1143 → 1152
+- `funnelWebsiteApp` 265 → 269
+- `powerDialerApp` 2593 → 2597
+
