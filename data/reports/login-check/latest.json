@@ -1,5 +1,5 @@
 {
- "date": "2026-11-24",
+ "date": "2026-12-22",
  "rows": [
   {
    "app": "app",
@@ -8,18 +8,18 @@
    "lang": "ko",
    "path": "/",
    "appLoader": {
-    "version": "4.21.25",
+    "version": "4.21.40",
     "preauth": true,
     "allowedHere": true,
     "booted": true,
     "suspended": false,
-    "rev": "9cebddc"
+    "rev": "ad88fb1"
    },
    "boot": {
     "version": "1.3.0",
     "source": "edge",
     "channel": "stable",
-    "ref": "63a5fee"
+    "ref": "f3e2513"
    },
    "title": "",
    "english": [],
@@ -33,18 +33,18 @@
    "lang": "ko",
    "path": "/forgot_password",
    "appLoader": {
-    "version": "4.21.25",
+    "version": "4.21.40",
     "preauth": true,
     "allowedHere": true,
     "booted": true,
     "suspended": false,
-    "rev": "9cebddc"
+    "rev": "ad88fb1"
    },
    "boot": {
     "version": "1.3.0",
     "source": "edge",
     "channel": "stable",
-    "ref": "63a5fee"
+    "ref": "f3e2513"
    },
    "title": "",
    "english": [],
@@ -56,22 +56,8 @@
    "screen": "sso",
    "url": "https://app.hyperclass.ai/login/sso",
    "lang": "ko",
-   "path": "/",
-   "appLoader": {
-    "version": "4.21.25",
-    "preauth": true,
-    "allowedHere": true,
-    "booted": true,
-    "suspended": false,
-    "rev": "9cebddc"
-   },
-   "boot": {
-    "version": "1.3.0",
-    "source": "edge",
-    "channel": "stable",
-    "ref": "63a5fee"
-   },
-   "title": "",
+   "path": "/login",
+   "title": "하이퍼클래스 로그인",
    "english": [],
    "englishCount": 0,
    "hangul": true
@@ -145,9 +131,9 @@
   {
    "app": "pay",
    "screen": "payment-link",
-   "url": "https://links.hyperclass.ai/payment-link/6ae596a700921ddbe8ee08a6",
+   "url": "https://links.hyperclass.ai/payment-link/6af8e7a321a48a3872d261ec",
    "lang": "ko",
-   "path": "/payment-link/6ae596a700921ddbe8ee08a6",
+   "path": "/payment-link/6af8e7a321a48a3872d261ec",
    "pay": {
     "version": "1.0.1",
     "applied": true,
@@ -157,18 +143,12 @@
    },
    "title": "결제 링크",
    "english": [
-    "FOUND",
-    "LINK",
-    "NOT",
-    "PAYMENT",
-    "Payment",
-    "found",
-    "link",
-    "not"
+    "MM",
+    "TEST"
    ],
-   "englishCount": 8,
+   "englishCount": 2,
    "hangul": true
   }
  ],
- "total": 8
+ "total": 2
 }
