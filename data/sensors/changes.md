@@ -1219,3 +1219,46 @@
 ## 2026-12-22 00:51 UTC — main 2408 → 2408 · manifest 2408.8891 → 2408.8892
 - `conversationsV2App` 3394 → 3400
 
+## 2026-12-22 14:25 UTC — main 2408 → 2414 · manifest 2408.8892 → 2414.8937
+- `actionsPlatformApp` 1140 → 1142
+- `agentBuilderApp` 1129 → 1143
+- `agentLogsApp` 1128 → 1143
+- `agentStudioApp` 1140 → 1143
+- `aiGrowthApp` 1134 → 1149
+- `bladePlatformApp` 96 → 97
+- `calendarMeetingsApp` 719 → 725
+- `contactsHighriseApp` 3385 → 3410
+- `conversationsUtilitiesApp` 3390 → 3407
+- `conversationsV2App` 3400 → 3413
+- `crmObjectsSettingsApp` 3369 → 3410
+- `customObjectsApp` 3368 → 3410
+- `defaultEmailTemplatesApp` 454 → 456
+- `emailBuilderMfaApp` 450 → 456
+- `emailHomeV2App` 453 → 457
+- `emailPreviewApp` 443 → 456
+- `emailSequenceApp` 443 → 456
+- `estimatesApp` 428 → 446
+- `eventsManagementApp` 3396 → 3414
+- `fieldServicesApp` 708 → 723
+- `invoicesApp` 441 → 446
+- `labsApp` 2568 → 2594
+- `locationBillingApp` 2486 → 2574
+- `locationsApp` 2570 → 2573
+- `marketplaceApp` 223 → 228
+- `opportunitiesApp` 3387 → 3399
+- `phoneIntegrationApp` 2575 → 2593
+- `powerDialerApp` 2549 → 2593
+- `reputationApp` 2560 → 2587
+- `restaurantsApp` 3398 → 3411
+- `saasApp` 2550 → 2590
+- `securitySettingsApp` 35 → 36
+- `snapshotsApp` 2554 → 2591
+- `storeCatalogApp` 74 → 76
+- `switchyardApp` 61 → 63
+- `tasksApp` 3368 → 3381
+- `vibeEditorApp` 450 → 456
+- `visibilityAiApp` 2564 → 2595
+- `voiceAiApp` 1137 → 1146
+- `wordpressApp` 2557 → 2588
+- `yextApp` 2564 → 2595
+
