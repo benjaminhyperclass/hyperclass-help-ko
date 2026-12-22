@@ -1,0 +1,9 @@
+{
+ "passkey.errors.failed.detail": "Try again, or sign in another way.",
+ "passkey.errors.failed.title": "Passkey sign-in failed",
+ "passkey.errors.notUsed.detail": "Try again, or sign in another way.",
+ "passkey.errors.notUsed.title": "No passkey was used",
+ "passkey.errors.rateLimited.detail": "Try again later, or sign in another way.",
+ "passkey.errors.rateLimited.title": "Too many attempts",
+ "passkey.signIn": "Sign in with a passkey"
+}
