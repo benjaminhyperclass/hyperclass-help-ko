@@ -1,5 +1,5 @@
 {
- "manifestVersion": "2408.8891",
+ "manifestVersion": "2408.8892",
  "mainAppVersion": "2408",
  "federatedApps": {
   "reputationApp": "https://appcdn.leadconnectorhq.com/revex/reputation/2560/remoteEntry.js?nocache=true",
@@ -80,7 +80,7 @@
   "bladePlatformApp": "https://appcdn.leadconnectorhq.com/revex/blade-platform/96/remoteEntry.js?nocache=true",
   "clientPortalBuilder": "https://appcdn.leadconnectorhq.com/revex/clientportal-builder/2563/remoteEntry.js?nocache=true",
   "leadconnectorIntegrationsApp": "https://appcdn.leadconnectorhq.com/crm/leadconnector-integrations/3217/remoteEntry.js?nocache=true",
-  "conversationsV2App": "https://appcdn.leadconnectorhq.com/crm/conversations-new-ui/3394/remoteEntry.js?nocache=true",
+  "conversationsV2App": "https://appcdn.leadconnectorhq.com/crm/conversations-new-ui/3400/remoteEntry.js?nocache=true",
   "funnelWebsiteDomainApp": "https://appcdn.leadconnectorhq.com/leadgen/funnel-website-domains/266/remoteEntry.js?nocache=true",
   "funnelWebsiteAnalytics": "https://appcdn.leadconnectorhq.com/leadgen/funnel-website-analytics/248/remoteEntry.js?nocache=true",
   "seoApp": "https://appcdn.leadconnectorhq.com/leadgen/seoApp/102/remoteEntry.js?nocache=true",

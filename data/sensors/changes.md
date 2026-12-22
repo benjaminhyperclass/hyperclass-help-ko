@@ -1216,3 +1216,6 @@
 - `usersApp` 3370 → 3395
 - `voiceAiApp` 1126 → 1137
 
+## 2026-12-22 00:51 UTC — main 2408 → 2408 · manifest 2408.8891 → 2408.8892
+- `conversationsV2App` 3394 → 3400
+
