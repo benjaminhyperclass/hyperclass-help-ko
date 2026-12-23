@@ -1,4 +1,5 @@
-/* Hyperclass 한글팩 — 메인 앱(GHL 화이트라벨) 로더 v4.22.4
+/* Hyperclass 한글팩 — 메인 앱(GHL 화이트라벨) 로더 v4.22.5
+ * v4.22.5: 언어 버튼을 상단 줄 맨 오른쪽(프로필 뒤)으로.
  * v4.22.4: 새 메뉴 계정에서 앱 메뉴 다듬기(hc-hide)가 언어 버튼을 숨기던 것 풀기.
  * v4.22.3: English 를 고른 화면에도 화이트라벨 가림(GHL 전화번호 CSS·안내 창 차단) 유지.
  * v4.22.2: 언어 버튼을 'KO | EN' 알약으로, 첫 아이콘 바로 앞에. 아이콘 줄이 없으면 오른쪽 위 고정.
@@ -315,7 +316,7 @@
   // API 는 게이트보다 먼저 정의한다. 게이트에 막혔을 때 __hcKoApp 이 undefined 이면
   // "로더를 안 붙였다" 와 "게이트에 막혔다" 를 콘솔에서 구분할 수 없다.
   var API = window.__hcKoApp = {
-    version: '4.22.4',
+    version: '4.22.5',
     status: function () {
       var s = JSON.parse(JSON.stringify(stats));
       s.rev = REV;
@@ -1956,11 +1957,11 @@
       b.style.setProperty('display', 'flex', 'important');
       var host = document.querySelector('.hl_header--controls') || document.querySelector('.switchyard-top-actions');   // 옛 메뉴 · 새 메뉴
       if (host) {
-        var ref = null;
-        for (var c = host.firstElementChild; c; c = c.nextElementSibling) { if (c !== b && c.getBoundingClientRect().width > 0) { ref = c; break; } }
-        if (b.parentNode !== host || b.nextElementSibling !== ref) {
+        // v4.22.5: 맨 오른쪽(프로필 버튼 뒤)에 — 벤자민 '우측 상단'.
+        if (b.parentNode !== host || host.lastElementChild !== b) {
           b.style.position = ''; b.style.top = b.style.right = ''; b.style.boxShadow = '';
-          host.insertBefore(b, ref);
+          b.style.marginRight = '0'; b.style.marginLeft = '10px';
+          host.appendChild(b);
         }
       } else if (b.parentNode !== document.body) {
         b.style.position = 'fixed'; b.style.top = '10px'; b.style.right = '12px'; b.style.boxShadow = '0 1px 3px rgba(16,24,40,.12)';
