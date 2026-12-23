@@ -1,5 +1,5 @@
 {
- "manifestVersion": "2430.8992",
+ "manifestVersion": "2430.8994",
  "mainAppVersion": "2430",
  "federatedApps": {
   "reputationApp": "https://appcdn.leadconnectorhq.com/revex/reputation/2608/remoteEntry.js?nocache=true",
@@ -58,7 +58,7 @@
   "bulkActionsApp": "https://appcdn.leadconnectorhq.com/crm/bulk-actions/3375/remoteEntry.js?nocache=true",
   "socialPlannerApp": "https://appcdn.leadconnectorhq.com/leadgen/SocialPlanner/409/remoteEntry.js?nocache=true",
   "locationSettingApp": "https://appcdn.leadconnectorhq.com/revex/LocationSetting/24/remoteEntry.js?nocache=true",
-  "copilotApp": "https://appcdn.leadconnectorhq.com/ai/copilot/1154/remoteEntry.js?nocache=true",
+  "copilotApp": "https://appcdn.leadconnectorhq.com/ai/copilot/1162/remoteEntry.js?nocache=true",
   "opportunitiesApp": "https://appcdn.leadconnectorhq.com/crm/opportunities/3417/remoteEntry.js?nocache=true",
   "domainConnectApp": "https://appcdn.leadconnectorhq.com/leadgen/funnel-website-domain-connect/267/remoteEntry.js?nocache=true",
   "domainResellingApp": "https://appcdn.leadconnectorhq.com/leadgen/domain-reselling/267/remoteEntry.js?nocache=true",
