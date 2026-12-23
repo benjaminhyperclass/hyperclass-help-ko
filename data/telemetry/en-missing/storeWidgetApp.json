@@ -82,6 +82,7 @@
  "shippingProfile.blockShipping": "Block shipping if no conditions match",
  "shippingProfile.blockShippingTooltip": "When enabled, shipping will be blocked for orders that don't match any of your configured shipping zone conditions",
  "shippingRate.form.kg": "kg",
+ "shopify.alreadyConnectedElsewhere": "This Shopify store is already connected to another account. Disconnect it there first, or use a different store.",
  "shopify.contactCustomFieldsNote": "This adds new Shopify custom fields (e.g., customer ID, lifetime value, order count) to your contacts.",
  "shopify.reconnect.button": "Reconnect Shopify",
  "shopify.reconnect.message": "Shopify no longer accepts this connection, so syncing has stopped. Reconnect to approve the app again — your sync settings are kept.",
