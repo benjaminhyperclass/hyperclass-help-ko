@@ -1279,3 +1279,34 @@
 - `securitySettingsApp` 36 → 38
 - `vibeEditorApp` 456 → 462
 
+## 2026-12-23 14:06 UTC — main 2419 → 2430 · manifest 2419.8952 → 2430.8992
+- `adPublishingApp` 151 → 153
+- `agentLogsApp` 1152 → 1156
+- `aiGrowthApp` 1149 → 1157
+- `appointmentModalApp` 717 → 729
+- `bladePlatformApp` 97 → 98
+- `calendarMeetingsApp` 725 → 728
+- `calendarServicesApp` 703 → 718
+- `contactsApp` 3368 → 3415
+- `contactsHighriseApp` 3410 → 3422
+- `conversationsUtilitiesApp` 3407 → 3418
+- `conversationsV2App` 3413 → 3424
+- `customObjectsApp` 3410 → 3417
+- `emailBuilderMfaApp` 462 → 465
+- `funnelWebsiteApp` 269 → 270
+- `lcEmailApp` 2536 → 2604
+- `marketplaceApp` 228 → 229
+- `opportunitiesApp` 3399 → 3417
+- `phoneIntegrationApp` 2593 → 2600
+- `powerDialerApp` 2597 → 2603
+- `reportingApp` 344 → 345
+- `reputationApp` 2587 → 2608
+- `reputationWidgetsApp` 2560 → 2608
+- `socialPlannerApp` 408 → 409
+- `tasksApp` 3381 → 3417
+- `templateLibraryApp` 192 → 193
+- `visibilityAiApp` 2595 → 2605
+- `voiceAiApp` 1146 → 1157
+- `wordpressApp` 2588 → 2606
+- `yextApp` 2595 → 2605
+
