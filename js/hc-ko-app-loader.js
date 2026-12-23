@@ -1,4 +1,5 @@
-/* Hyperclass 한글팩 — 메인 앱(GHL 화이트라벨) 로더 v4.22.1
+/* Hyperclass 한글팩 — 메인 앱(GHL 화이트라벨) 로더 v4.22.2
+ * v4.22.2: 언어 버튼을 'KO | EN' 알약으로, 첫 아이콘 바로 앞에. 아이콘 줄이 없으면 오른쪽 위 고정.
  * v4.22.1: 새 왼쪽 메뉴(switchyard) 계정은 상단 아이콘 줄(.switchyard-top-actions) 맨 앞에 언어 버튼.
  * v4.22.0: 한국어/English 전환 — 서브계정(또는 에이전시 화면)마다 이 브라우저에서 언어를 고른다(localStorage.hcKoLang).
  *          상단 바에 'EN'/'한국어' 버튼. 'en' = 그 범위 옵트아웃(제외 계정과 같은 경로). 계정 전체 기본 영어 = 포인터 excludeLocations.
@@ -312,7 +313,7 @@
   // API 는 게이트보다 먼저 정의한다. 게이트에 막혔을 때 __hcKoApp 이 undefined 이면
   // "로더를 안 붙였다" 와 "게이트에 막혔다" 를 콘솔에서 구분할 수 없다.
   var API = window.__hcKoApp = {
-    version: '4.22.1',
+    version: '4.22.2',
     status: function () {
       var s = JSON.parse(JSON.stringify(stats));
       s.rev = REV;
@@ -1902,36 +1903,54 @@
     onRoute();
   }, 500);
 
-  // v4.22.0: 언어 전환 버튼 — 상단 바 아이콘 줄 맨 앞(.hl_header--controls). 없으면(새 메뉴·로그인 화면) 왼쪽 아래에 작게.
-  // 누르면 지금 범위(서브계정 또는 에이전시)의 선택을 바꾸고 새로고침한다(번역은 화면을 고쳐 쓰므로 영어 복귀는 새로고침이 확실하다).
+  // v4.22.0: 언어 전환 버튼. v4.22.2: 랜딩과 같은 'KO | EN' 알약 모양, 상단 아이콘 줄의 첫 아이콘 바로 앞(빈 자리 칸 건너뜀).
+  // 아이콘 줄이 없으면(로그인·전체 화면) 오른쪽 위에 고정. 누르면 지금 범위(서브계정 또는 에이전시)의 선택을 바꾸고 새로고침한다.
+  function langSet(to) {
+    var cur = langScope(); if (!cur) return;
+    if ((to === 'en') === excluded()) return;
+    var p = langPrefs(); p[cur] = to;
+    try { localStorage.setItem(LANG_KEY, JSON.stringify(p)); } catch (e) {}
+    try { sessionStorage.removeItem(RELOAD_KEY); } catch (e) {}
+    location.reload();
+  }
   function langUi() {
     try {
       if (!document.body) return;
       var sc = langScope(), b = document.getElementById('hc-lang-toggle');
       if (!sc) { if (b) b.remove(); return; }
-      var en = excluded();
-      var label = en ? '한국어' : 'EN', tip = en ? '한국어로 보기' : 'Switch to English';
+      var en = excluded(), state = en ? 'en' : 'ko';
       if (!b) {
-        b = document.createElement('button');
-        b.id = 'hc-lang-toggle'; b.type = 'button'; b.setAttribute('data-hc-ko-skip', '1'); b.translate = false;
-        b.className = 'notranslate';
-        b.style.cssText = 'height:30px;min-width:44px;padding:0 10px;margin-right:8px;border:1px solid #d0d5dd;border-radius:15px;background:#fff;' +
-          'color:#344054;font:600 12px/28px Pretendard,-apple-system,"Segoe UI",sans-serif;cursor:pointer;flex:none;align-self:center;z-index:2147483000';
-        b.addEventListener('click', function (ev) {
-          ev.preventDefault(); ev.stopPropagation();
-          var cur = langScope(); if (!cur) return;
-          var p = langPrefs(); p[cur] = excluded() ? 'ko' : 'en';
-          try { localStorage.setItem(LANG_KEY, JSON.stringify(p)); } catch (e) {}
-          try { sessionStorage.removeItem(RELOAD_KEY); } catch (e) {}
-          location.reload();
-        }, true);
+        b = document.createElement('div');
+        b.id = 'hc-lang-toggle'; b.setAttribute('data-hc-ko-skip', '1'); b.setAttribute('translate', 'no'); b.className = 'notranslate';
+        b.setAttribute('role', 'group');
+        b.style.cssText = 'display:flex;flex:none;align-self:center;gap:2px;padding:2px;margin-right:4px;height:32px;box-sizing:border-box;' +
+          'border:1px solid #d0d5dd;border-radius:16px;background:#fff;font:600 12px/1 Pretendard,-apple-system,"Segoe UI",sans-serif;z-index:2147483000';
+        [['ko', 'KO', '한국어'], ['en', 'EN', 'English']].forEach(function (o) {
+          var x = document.createElement('button');
+          x.type = 'button'; x.textContent = o[1]; x.title = o[2]; x.setAttribute('aria-label', o[2]); x.setAttribute('data-l', o[0]);
+          x.style.cssText = 'border:0;cursor:pointer;min-width:32px;height:26px;padding:0 9px;border-radius:13px;font:inherit;line-height:26px';
+          x.addEventListener('click', function (ev) { ev.preventDefault(); ev.stopPropagation(); langSet(o[0]); }, true);
+          b.appendChild(x);
+        });
       }
-      if (b.textContent !== label) { b.textContent = label; b.title = tip; b.setAttribute('aria-label', tip); }
-      var host = document.querySelector('.hl_header--controls') || document.querySelector('.switchyard-top-actions');   // 옛 메뉴 · 새 메뉴(v4.22.1)
+      if (b.getAttribute('data-state') !== state) {
+        b.setAttribute('data-state', state); b.setAttribute('aria-label', en ? 'Language' : '언어');
+        [].forEach.call(b.children, function (x) {
+          var on = x.getAttribute('data-l') === state;
+          x.setAttribute('aria-pressed', String(on));
+          x.style.background = on ? '#101828' : 'transparent'; x.style.color = on ? '#fff' : '#475467';
+        });
+      }
+      var host = document.querySelector('.hl_header--controls') || document.querySelector('.switchyard-top-actions');   // 옛 메뉴 · 새 메뉴
       if (host) {
-        if (b.parentNode !== host) { b.style.position = ''; b.style.left = b.style.bottom = ''; host.insertBefore(b, host.firstChild); }
+        var ref = null;
+        for (var c = host.firstElementChild; c; c = c.nextElementSibling) { if (c !== b && c.getBoundingClientRect().width > 0) { ref = c; break; } }
+        if (b.parentNode !== host || b.nextElementSibling !== ref) {
+          b.style.position = ''; b.style.top = b.style.right = ''; b.style.boxShadow = '';
+          host.insertBefore(b, ref);
+        }
       } else if (b.parentNode !== document.body) {
-        b.style.position = 'fixed'; b.style.left = '12px'; b.style.bottom = '12px'; b.style.boxShadow = '0 1px 3px rgba(16,24,40,.12)';
+        b.style.position = 'fixed'; b.style.top = '10px'; b.style.right = '12px'; b.style.boxShadow = '0 1px 3px rgba(16,24,40,.12)';
         document.body.appendChild(b);
       }
     } catch (e) {}
