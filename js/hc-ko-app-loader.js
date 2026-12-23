@@ -1,4 +1,5 @@
-/* Hyperclass 한글팩 — 메인 앱(GHL 화이트라벨) 로더 v4.22.6
+/* Hyperclass 한글팩 — 메인 앱(GHL 화이트라벨) 로더 v4.22.7
+ * v4.22.7: 상단 아이콘 줄이 없는 전체 화면 편집기에서는 언어 버튼을 띄우지 않음 — 오른쪽 위 고정이 저장·게시 단추를 가리던 문제.
  * v4.22.6: 언어 버튼을 프로필 버튼 바로 앞(오른쪽 끝)으로 — 새 메뉴에서 프로필이 숨던 v4.22.5 문제 수정.
  * v4.22.5: 언어 버튼을 상단 줄 맨 오른쪽(프로필 뒤)으로.
  * v4.22.4: 새 메뉴 계정에서 앱 메뉴 다듬기(hc-hide)가 언어 버튼을 숨기던 것 풀기.
@@ -317,7 +318,7 @@
   // API 는 게이트보다 먼저 정의한다. 게이트에 막혔을 때 __hcKoApp 이 undefined 이면
   // "로더를 안 붙였다" 와 "게이트에 막혔다" 를 콘솔에서 구분할 수 없다.
   var API = window.__hcKoApp = {
-    version: '4.22.6',
+    version: '4.22.7',
     status: function () {
       var s = JSON.parse(JSON.stringify(stats));
       s.rev = REV;
@@ -1916,7 +1917,7 @@
   }, 500);
 
   // v4.22.0: 언어 전환 버튼. v4.22.2: 랜딩과 같은 'KO | EN' 알약 모양, 상단 아이콘 줄의 첫 아이콘 바로 앞(빈 자리 칸 건너뜀).
-  // 아이콘 줄이 없으면(로그인·전체 화면) 오른쪽 위에 고정. 누르면 지금 범위(서브계정 또는 에이전시)의 선택을 바꾸고 새로고침한다.
+  // 아이콘 줄이 없으면(로그인·전체 화면 편집기) 띄우지 않는다(v4.22.7). 누르면 지금 범위(서브계정 또는 에이전시)의 선택을 바꾸고 새로고침한다.
   function langSet(to) {
     var cur = langScope(); if (!cur) return;
     if ((to === 'en') === excluded()) return;
@@ -1929,7 +1930,10 @@
     try {
       if (!document.body) return;
       var sc = langScope(), b = document.getElementById('hc-lang-toggle');
-      if (!sc) { if (b) b.remove(); return; }
+      // v4.22.7: 상단 아이콘 줄이 없는 화면(계약서·블로그 글·퀴즈 같은 전체 화면 편집기)에서는 버튼을 띄우지 않는다.
+      // v4.22.0~6 은 이때 오른쪽 위(top 10 · right 12)에 고정해 편집기의 저장·게시 단추를 가렸다(12-23 운영 실측, 1456px).
+      var host = document.querySelector('.hl_header--controls') || document.querySelector('.switchyard-top-actions');   // 옛 메뉴 · 새 메뉴
+      if (!sc || !host) { if (b) b.remove(); return; }
       var en = excluded(), state = en ? 'en' : 'ko';
       if (!b) {
         b = document.createElement('div');
@@ -1956,8 +1960,7 @@
       // v4.22.4: 앱 메뉴 다듬기(launch app-ui)가 상단 줄의 모르는 칸에 hc-hide 를 붙여 숨긴다 → 이 버튼은 풀어 둔다.
       if (b.classList.contains('hc-hide')) b.classList.remove('hc-hide');
       b.style.setProperty('display', 'flex', 'important');
-      var host = document.querySelector('.hl_header--controls') || document.querySelector('.switchyard-top-actions');   // 옛 메뉴 · 새 메뉴
-      if (host) {
+      {
         // v4.22.6: 오른쪽 끝 — 프로필(계정) 버튼 바로 앞. 프로필이 맨 끝이어야 앱 메뉴 다듬기(launch app-ui)가
         // 그것을 남긴다(맨 끝이 아닌 칸은 hc-hide). v4.22.5 처럼 맨 끝에 두면 프로필 버튼이 숨었다 → 되살린다.
         var prof = null;
@@ -1970,9 +1973,6 @@
           b.style.marginRight = '0'; b.style.marginLeft = '10px';
           host.insertBefore(b, prof);
         }
-      } else if (b.parentNode !== document.body) {
-        b.style.position = 'fixed'; b.style.top = '10px'; b.style.right = '12px'; b.style.boxShadow = '0 1px 3px rgba(16,24,40,.12)';
-        document.body.appendChild(b);
       }
     } catch (e) {}
   }
