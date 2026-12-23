@@ -23,7 +23,7 @@
    ───────────────────────────────────────────────────────────────────── */
 (() => {
   const EXPECT = {
-    version: '4.22.4',      // 포인터 loader.stable cdn b8c29c2 (2026-12-23 — 한국어/English 전환 버튼)
+    version: '4.22.6',      // 포인터 loader.stable cdn 2b9710e (2026-12-23 — 언어 버튼 오른쪽 끝)
     revPrefix: 'ad88fb1',   // 사전 v4.2.107
     textEntries: 9383,      // _text — 배포된 core 건수(pretty 보다 C7 미배포분만큼 적다) (별도로 _textScoped 1,404 — status().scopedEntries)
   };
