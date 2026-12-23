@@ -1,4 +1,5 @@
-/* Hyperclass 한글팩 — 메인 앱(GHL 화이트라벨) 로더 v4.22.2
+/* Hyperclass 한글팩 — 메인 앱(GHL 화이트라벨) 로더 v4.22.3
+ * v4.22.3: English 를 고른 화면에도 화이트라벨 가림(GHL 전화번호 CSS·안내 창 차단) 유지.
  * v4.22.2: 언어 버튼을 'KO | EN' 알약으로, 첫 아이콘 바로 앞에. 아이콘 줄이 없으면 오른쪽 위 고정.
  * v4.22.1: 새 왼쪽 메뉴(switchyard) 계정은 상단 아이콘 줄(.switchyard-top-actions) 맨 앞에 언어 버튼.
  * v4.22.0: 한국어/English 전환 — 서브계정(또는 에이전시 화면)마다 이 브라우저에서 언어를 고른다(localStorage.hcKoLang).
@@ -313,7 +314,7 @@
   // API 는 게이트보다 먼저 정의한다. 게이트에 막혔을 때 __hcKoApp 이 undefined 이면
   // "로더를 안 붙였다" 와 "게이트에 막혔다" 를 콘솔에서 구분할 수 없다.
   var API = window.__hcKoApp = {
-    version: '4.22.2',
+    version: '4.22.3',
     status: function () {
       var s = JSON.parse(JSON.stringify(stats));
       s.rev = REV;
@@ -355,9 +356,16 @@
     if (document.getElementById('hc-ko-app-style')) return;
     var css = document.createElement('style');
     css.id = 'hc-ko-app-style';
-    css.textContent = 'html[lang="ko"] body{word-break:keep-all;overflow-wrap:anywhere}' +
-      // v4.21.34: GHL 지원 전화번호(화이트라벨 금지) — 청구/결제 구독 카드 통째로, 그 밖의 곳은 링크만
-      '.hr-dash-card:has(a[href^="tel:+1888732"]),a[href^="tel:+1888732"],a[href^="tel:18887324197"]{display:none!important}';
+    css.textContent = 'html[lang="ko"] body{word-break:keep-all;overflow-wrap:anywhere}';
+    (document.head || document.documentElement).appendChild(css);
+  }
+  // v4.22.3: 화이트라벨 가림(GHL 지원 전화번호)은 언어와 무관 — English 를 고른 화면에도 건다(원격 킬스위치만 예외).
+  // v4.21.34: 청구/결제 구독 카드 통째로, 그 밖의 곳은 링크만
+  function brandCss() {
+    if (remoteOff() || document.getElementById('hc-brand-style')) return;
+    var css = document.createElement('style');
+    css.id = 'hc-brand-style';
+    css.textContent = '.hr-dash-card:has(a[href^="tel:+1888732"]),a[href^="tel:+1888732"],a[href^="tel:18887324197"]{display:none!important}';
     (document.head || document.documentElement).appendChild(css);
   }
 
@@ -370,7 +378,8 @@
   var PG_SEL = '#pendo-base,#pendo-backdrop,[id^="pendo-g-"],#pendo-resource-center-container';
   var pg = { on: false, mine: false, calls: 0, restored: 0 };
   function pgWanted() {
-    if (excluded() || remoteOff()) return false;
+    // v4.22.3: English 를 고른 화면도 안내 창은 끈다(영어 원문·GHL 링크 — 화이트라벨). 제외 계정·hcKoOff 는 종전대로.
+    if ((excluded() && langPref() !== 'en') || remoteOff()) return false;
     if (lsGet('hcKoPendo') === '1') return false;
     if (core && core._opts && core._opts.pendoGuides === true) return false;
     return true;
@@ -1955,6 +1964,33 @@
       }
     } catch (e) {}
   }
+  brandCss(); setInterval(brandCss, 3000);
+  // v4.22.3: English 를 고른 화면은 한국어 사전이 가려 주던 GHL 상호를 그대로 드러낸다 → 글자만 화이트라벨 이름으로 바꾼다.
+  // 한국어 화면(사전이 처리)·제외 계정·hcKoOff 에는 걸지 않는다. 바뀌는 글자 노드만 건드려 가볍다.
+  var BRAND_RE = /\b(?:Go ?HighLevel|HighLevel|Lead ?Connector)\b/g, brandObs = null;
+  function brandFix(n) {
+    if (n.nodeType === 3) {
+      var v = n.nodeValue; if (!v || v.indexOf('igh') < 0 && v.indexOf('onnector') < 0) return;
+      BRAND_RE.lastIndex = 0; if (!BRAND_RE.test(v)) return;
+      var p = n.parentNode; if (p && /^(SCRIPT|STYLE|TEXTAREA)$/.test(p.nodeName)) return;
+      n.nodeValue = v.replace(BRAND_RE, 'Hyperclass'); return;
+    }
+    if (n.nodeType !== 1 || /^(SCRIPT|STYLE|TEXTAREA|INPUT)$/.test(n.nodeName) || n.isContentEditable) return;
+    var w = document.createTreeWalker(n, 4), t; while ((t = w.nextNode())) brandFix(t);
+  }
+  function brandText() {
+    if (brandObs || langPref() !== 'en' || remoteOff() || !document.body) return;
+    brandFix(document.body); var t = document.querySelector('title'); if (t) brandFix(t);
+    brandObs = new MutationObserver(function (ms) {
+      for (var i = 0; i < ms.length; i++) {
+        var m = ms[i];
+        if (m.type === 'characterData') brandFix(m.target);
+        else for (var j = 0; j < m.addedNodes.length; j++) brandFix(m.addedNodes[j]);
+      }
+    });
+    brandObs.observe(document.documentElement, { subtree: true, childList: true, characterData: true });
+  }
+  brandText(); setInterval(brandText, 1500);
   langUi(); setInterval(langUi, 1500);
 
   ifrInstall();   // v4.21.14 — GHL 이 iframe 을 만들기 전에(로더는 GHL app.js 보다 먼저 뜬다)
