@@ -518,3 +518,10 @@ superagentsApp(Managed Agents 빌더·목록·채팅 레이어)의 제품명 표
 - 본 앱 카탈로그를 12/15 덤프와 비교: 새 영어 77개(AI 온보딩 도우미 launchpad, AI 채팅·추천, 통화 리포트 추적 안내) 중 73개 번역, 4개는 DNT 'Delete'.
 - 주요 화면 24곳 화면 글자 점검: 남은 영어는 사용자 데이터·제품명뿐. 작은 잔여 — 대시보드 차트 날짜 '18 Nov 26', 평판 날짜 칸 'DD / MM / YYYY', 상품 유형 배지(PHYSICAL/DIGITAL·SERVICE 등).
 - 온보딩 도우미 'support' 카드가 GHL 온보딩 팀 Zoom 통화를 권함 — 번역만 했고 숨김 여부는 벤자민 판단 대기.
+
+## 2026-12-23 — 한국어/English 전환 (로더 v4.22.4 전 고객 · 랜딩 site-i18n)
+- 벤자민 요청: 각 고객 앱에서 한국어/영어 선택, 오른쪽 위 메뉴. 신규 고객 계정(새 메뉴)에도 적용.
+- 앱: 상단 아이콘 줄 첫 칸 'KO | EN'. 선택은 계정별·브라우저별(localStorage hcKoLang). 계정 전체를 English 기본으로 하려면 포인터 excludeLocations.
+- English 화면은 GHL 원래 영어. 화이트라벨 가림은 유지(전화번호 CSS·Pendo 차단·상호 글자 치환). 고객·에이전시가 한국어로 지은 메뉴·데이터는 그대로.
+- 랜딩(hyperclass.ai·benjamin.consulting): js/site-i18n.js + js/site-en/*.json, 사이트 머리말 코드에 한 줄(`?v=` 로 캐시 갱신). 홈만 번역, 하위 페이지는 다음.
+
