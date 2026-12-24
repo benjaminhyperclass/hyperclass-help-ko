@@ -1,5 +1,5 @@
 {
- "manifestVersion": "2430.8994",
+ "manifestVersion": "2430.8996",
  "mainAppVersion": "2430",
  "federatedApps": {
   "reputationApp": "https://appcdn.leadconnectorhq.com/revex/reputation/2608/remoteEntry.js?nocache=true",
@@ -19,7 +19,7 @@
   "companyApp": "https://appcdn.leadconnectorhq.com/revex/company/2404/remoteEntry.js?nocache=true",
   "locationsApp": "https://appcdn.leadconnectorhq.com/revex/locations/2573/remoteEntry.js?nocache=true",
   "contentAIApp": "https://appcdn.leadconnectorhq.com/crm/content-ai/36/remoteEntry.js?nocache=true",
-  "platformBillingApp": "https://appcdn.leadconnectorhq.com/revex/platform-billing/91/remoteEntry.js?nocache=true",
+  "platformBillingApp": "https://appcdn.leadconnectorhq.com/revex/platform-billing/92/remoteEntry.js?nocache=true",
   "agencyInternalToolsApp": "https://appcdn.leadconnectorhq.com/revex/agency-internaltools/1000/remoteEntry.js?nocache=true",
   "membershipApp": "https://appcdn.leadconnectorhq.com/revex/memberships/2584/remoteEntry.js?nocache=true",
   "communitiesApp": "https://appcdn.leadconnectorhq.com/revex/communities-builder/2398/remoteEntry.js?nocache=true",
@@ -48,7 +48,7 @@
   "estimatesApp": "https://appcdn.leadconnectorhq.com/leadgen/estimates/446/remoteEntry.js?nocache=true",
   "leadgenPaymentLinksApp": "https://appcdn.leadconnectorhq.com/leadgen/payment-links/434/remoteEntry.js?nocache=true",
   "invoicesIntegrationsApp": "https://appcdn.leadconnectorhq.com/leadgen/invoices-integrations/436/remoteEntry.js?nocache=true",
-  "reportingApp": "https://appcdn.leadconnectorhq.com/automation-reporting/reporting/345/remoteEntry.js?nocache=true",
+  "reportingApp": "https://appcdn.leadconnectorhq.com/automation-reporting/reporting/346/remoteEntry.js?nocache=true",
   "snippetsApp": "https://appcdn.leadconnectorhq.com/crm/snippets/1074/remoteEntry.js?nocache=true",
   "scoringApp": "https://appcdn.leadconnectorhq.com/crm/scoring/948/remoteEntry.js?nocache=true",
   "labsApp": "https://appcdn.leadconnectorhq.com/revex/labs/2594/remoteEntry.js?nocache=true",
