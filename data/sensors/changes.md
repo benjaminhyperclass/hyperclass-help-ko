@@ -1317,3 +1317,29 @@
 - `platformBillingApp` 91 → 92
 - `reportingApp` 345 → 346
 
+## 2026-12-24 18:59 UTC — main 2430 → 2431 · manifest 2430.8996 → 2431.9020
+- `actionsPlatformApp` 1150 → 1167
+- 🆕 `affiliateManagerApp` - → 24
+- `agentBuilderApp` 1152 → 1168
+- `agentLogsApp` 1156 → 1163
+- `appointmentModalApp` 729 → 733
+- `calendarMeetingsApp` 728 → 730
+- `conversationsV2App` 3424 → 3426
+- `copilotApp` 1162 → 1167
+- `crmObjectsSettingsApp` 3410 → 3429
+- `emailHomeV2App` 457 → 466
+- `fieldServicesApp` 723 → 732
+- `integrationsApp` 221 → 231
+- `locationsApp` 2573 → 2616
+- `marketplaceApp` 229 → 230
+- `phoneIntegrationApp` 2600 → 2615
+- `proposalsEstimateTemplateApp` 123 → 128
+- `proposalsEstimatesApp` 123 → 128
+- `reputationApp` 2608 → 2617
+- `reputationBuilderApp` 2522 → 2617
+- `switchyardApp` 63 → 65
+- `visibilityAiApp` 2605 → 2618
+- `voiceAiApp` 1157 → 1164
+- `wordpressApp` 2606 → 2618
+- `yextApp` 2605 → 2618
+
