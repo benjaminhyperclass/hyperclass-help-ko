@@ -1,4 +1,9 @@
 {
+ "mailboxConfirm.confirming": "Connecting your mailbox...",
+ "mailboxConfirm.connected": "Your mailbox is connected. You can close this window.",
+ "mailboxConfirm.expired": "This connection link has expired or was already used. Close this window and connect the mailbox again.",
+ "mailboxConfirm.failed": "We could not connect your mailbox. Close this window and try again.",
+ "mailboxConfirm.wrongUser": "This mailbox connection was started by a different user. Sign in as the user who started it, then connect the mailbox again.",
  "passkey.errors.failed.detail": "Try again, or sign in another way.",
  "passkey.errors.failed.title": "Passkey sign-in failed",
  "passkey.errors.notUsed.detail": "Try again, or sign in another way.",
