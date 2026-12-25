@@ -1,10 +1,10 @@
-/* 하이퍼클래스 랜딩 한국어/English 전환 v1.2.0 (2026-12-25)
+/* 하이퍼클래스 랜딩 한국어/English 전환 v1.3.0 (2026-12-25)
  * 대상: hyperclass.ai, benjamin.consulting 의 GHL 사이트 페이지(사이트 머리말 코드에 이 스크립트 한 줄).
  *   <script src="https://cdn.jsdelivr.net/gh/benjaminhyperclass/hyperclass-help-ko@cdn/js/site-i18n.js"></script>
  * 언어 결정 순서: 주소 ?lang=en|ko(저장됨) → localStorage.hcSiteLang → 브라우저 언어(ko* 면 한국어, 그 밖은 English).
  * English 일 때만 사전(js/site-en/<호스트>.json — 한국어 원문 → English, 공백 정규화 키)을 받아 글자·속성·제목·메타를 바꾼다.
  * 오른쪽 위 'KO | EN' 버튼 — 머리글 메뉴(SLOTS, 예: hyperclass.ai 로그인 옆)가 보이면 그 안에, 없거나 숨겨지면 화면 오른쪽 위에 고정. 한국어로 돌아갈 때는 새로고침(원문 복원이 확실하다).
- * 사전은 매번 재검증(no-cache, 바뀌지 않았으면 304) — 사전을 고치면 머리말 코드 수정 없이 반영된다(jsDelivr 퍼지 후).
+ * 사전은 GitHub raw cdn 브랜치에서 매번 재검증(no-cache) — 사전을 고치면 머리말 코드 수정 없이 5분 안에 반영된다.
  * 사전에 없는 문장은 한국어로 남는다(페이지를 고치면 사전도 갱신 — scripts 없이 js/site-en/*.json 만 고친다).
  */
 (function () {
@@ -14,7 +14,7 @@
   var host = location.hostname.replace(/^www\./, '');
   var me = document.currentScript && document.currentScript.src || '';
   var BASE = me ? me.replace(/js\/site-i18n\.js(?:[?#].*)?$/, '') : 'https://cdn.jsdelivr.net/gh/benjaminhyperclass/hyperclass-help-ko@cdn/';
-  var api = window.__hcSiteI18n = { v: '1.2.0', host: host, lang: null, hits: 0, misses: 0 };
+  var api = window.__hcSiteI18n = { v: '1.3.0', host: host, lang: null, hits: 0, misses: 0 };
 
   function getLang() {
     var m = location.search.match(/[?&]lang=(en|ko)\b/);
@@ -89,6 +89,13 @@
   function lift() { if (lifted) return; lifted = true; try { veil.remove(); } catch (e) {} }
   setTimeout(lift, 2500);
 
+  // v1.3.0: 사전은 GitHub raw(cdn 브랜치, 약 5분 캐시)에서 먼저 — jsDelivr 의 @cdn 별칭은 퍼지해도 옛 커밋을 줄 때가 있었다. 실패하면 jsDelivr.
+  var RAW = 'https://raw.githubusercontent.com/benjaminhyperclass/hyperclass-help-ko/cdn/js/site-en/' + host + '.json';
+  function dictFetch() {
+    return fetch(RAW, { credentials: 'omit', cache: 'no-cache' })
+      .then(function (r) { if (!r.ok) throw new Error('raw ' + r.status); return r; })
+      .catch(function () { return fetch(BASE + 'js/site-en/' + host + '.json', { credentials: 'omit', cache: 'no-cache' }); });
+  }
   var D = null, ATTRS = ['placeholder', 'alt', 'title', 'aria-label'];
   function norm(s) { return s.replace(/\s+/g, ' ').trim(); }
   function tr(s) {
@@ -157,7 +164,7 @@
     new MutationObserver(head).observe(document.querySelector('title') || document.head, { subtree: true, childList: true, characterData: true });
   }
   // 시험용: window.__hcSiteDict 를 먼저 넣어 두면 받지 않고 그 사전을 쓴다.
-  (window.__hcSiteDict ? Promise.resolve({ ok: true, json: function () { return window.__hcSiteDict; } }) : fetch(BASE + 'js/site-en/' + host + '.json', { credentials: 'omit', cache: 'no-cache' }))
+  (window.__hcSiteDict ? Promise.resolve({ ok: true, json: function () { return window.__hcSiteDict; } }) : dictFetch())
     .then(function (r) { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); })
     .then(function (d) {
       D = {}; for (var k in d) if (Object.prototype.hasOwnProperty.call(d, k)) D[norm(k)] = d[k];
