@@ -1,4 +1,5 @@
-/* Hyperclass 한글팩 — 메인 앱(GHL 화이트라벨) 로더 v4.22.8
+/* Hyperclass 한글팩 — 메인 앱(GHL 화이트라벨) 로더 v4.22.9
+ * v4.22.9: 미팅룸 팀 룸·설정 화면 + 사전 v4.2.109.
  * v4.22.8: 미팅룸(meetings/personal-room) 소개 화면 단어 라벨 범위 + 사전 v4.2.108.
  * v4.22.7: 상단 아이콘 줄이 없는 전체 화면 편집기에서는 언어 버튼을 띄우지 않음 — 오른쪽 위 고정이 저장·게시 단추를 가리던 문제.
  * v4.22.6: 언어 버튼을 프로필 버튼 바로 앞(오른쪽 끝)으로 — 새 메뉴에서 프로필이 숨던 v4.22.5 문제 수정.
@@ -319,7 +320,7 @@
   // API 는 게이트보다 먼저 정의한다. 게이트에 막혔을 때 __hcKoApp 이 undefined 이면
   // "로더를 안 붙였다" 와 "게이트에 막혔다" 를 콘솔에서 구분할 수 없다.
   var API = window.__hcKoApp = {
-    version: '4.22.8',
+    version: '4.22.9',
     status: function () {
       var s = JSON.parse(JSON.stringify(stats));
       s.rev = REV;
@@ -849,7 +850,7 @@
     // v4.21.38: 새 왼쪽 메뉴(switchyard)·관리형 에이전트·AI 사용량 화면의 단어 1개 라벨
     '.switchyard-recent-header,.switchyard-nav-label,.agents-shell__title,.mam-list__title,.sau__label,.usage-location-range__label,.ais__divider,' +
     '.view-label,.sort-btn,' +   // v4.21.40: 회사·오브젝트 목록 보기 탭(All·List)·정렬
-    '.meetings-page__body .bento-card,.pr-admin-features__room-link-label';   // v4.22.8: 미팅룸 소개 화면 그림 속 라벨(Owner·Join·Link)
+    '.meetings-page__body .bento-card,.pr-admin-features__room-link-label,.meetings-container h3';   // v4.22.9: 미팅룸 설정 소제목(Security·Recording·Co-hosts)   // v4.22.8: 미팅룸 소개 화면 그림 속 라벨(Owner·Join·Link)
   var SCOPED_SKIP = 'td,[role="option"],[role="listbox"],[role="gridcell"],.n-tag,.tag,[contenteditable]';
   // v4.21.3: 차트(ECharts·Highcharts·ApexCharts) SVG 글자도 단어 1개 범위 — 대시보드 기회 상태 'Open'·'Won' 범례 등
   var SVG_NS = 'http://www.w3.org/2000/svg', CHART_SEL = '.vue-echarts-inner,.highcharts-container,.apexcharts-canvas,.echarts';
