@@ -23,8 +23,8 @@
    ───────────────────────────────────────────────────────────────────── */
 (() => {
   const EXPECT = {
-    version: '4.22.6',      // 포인터 loader.stable cdn 2b9710e (2026-12-23 — 언어 버튼 오른쪽 끝)
-    revPrefix: 'ad88fb1',   // 사전 v4.2.107
+    version: '4.22.9',      // 포인터 loader.stable cdn 92954d1 (2026-12-25 — 미팅룸 한글화)
+    revPrefix: '92954d1',   // 사전 v4.2.109
     textEntries: 9383,      // _text — 배포된 core 건수(pretty 보다 C7 미배포분만큼 적다) (별도로 _textScoped 1,404 — status().scopedEntries)
   };
   const A = window.__hcKoApp;
