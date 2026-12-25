@@ -1,4 +1,5 @@
-/* Hyperclass 한글팩 — 메인 앱(GHL 화이트라벨) 로더 v4.23.1
+/* Hyperclass 한글팩 — 메인 앱(GHL 화이트라벨) 로더 v4.23.2
+ * v4.23.2: 즉시 English 뒤 역사전으로 남은 한국어(표 머리글·페이지 넘김·메뉴 등 값을 간직한 곳) 되돌림 + 새 노드 감시.
  * v4.23.1: 즉시 전환 — 영어가 없던 자리에 들어간 한국어는 지움(ABSENT), status().live 진단.
  * v4.23.0: 언어 버튼 즉시 전환 — 새로고침 없이 catalog 영어 복원(병합 전 스냅샷)·바꾼 글자 원문 복원. 끄기 localStorage.hcKoLive='0'.
  * v4.22.9: 미팅룸 팀 룸·설정 화면 + 사전 v4.2.109.
@@ -322,7 +323,7 @@
   // API 는 게이트보다 먼저 정의한다. 게이트에 막혔을 때 __hcKoApp 이 undefined 이면
   // "로더를 안 붙였다" 와 "게이트에 막혔다" 를 콘솔에서 구분할 수 없다.
   var API = window.__hcKoApp = {
-    version: '4.23.1',
+    version: '4.23.2',
     status: function () {
       var s = JSON.parse(JSON.stringify(stats));
       s.rev = REV;
@@ -1987,6 +1988,77 @@
   // v4.22.0: 언어 전환 버튼. v4.22.2: 랜딩과 같은 'KO | EN' 알약 모양, 상단 아이콘 줄의 첫 아이콘 바로 앞(빈 자리 칸 건너뜀).
   // 아이콘 줄이 없으면(로그인·전체 화면 편집기) 띄우지 않는다(v4.22.7). 누르면 지금 범위(서브계정 또는 에이전시)의 선택을 바꾸고 새로고침한다.
   // v4.23.0: 새로고침 없이 언어 바꾸기. 실패하거나 지원하지 않으면 false → 종전처럼 새로고침.
+  // v4.23.2: 사전 값을 한 번 읽어 간직하는 곳(표 머리글 설정·페이지 넘김·왼쪽 메뉴 등)은 catalog 를 되돌려도 한국어로 남는다.
+  // English 즉시 전환 뒤에는 한국어→영어 역사전(catalog 쌍·_text·범위 단어·{변수} 문장)으로 화면 글자를 되돌리고,
+  // 다음 새로고침 전까지 새로 붙는 노드도 같은 방식으로 본다. 고객 데이터 칸(표 셀·입력·편집 영역)은 건드리지 않는다.
+  var RVM = null, RVP = null, revObs = null, liveMode = '';
+  var RV_SKIP = 'td,.tabulator-cell,[role="gridcell"],input,textarea,[contenteditable],.contact-name-link,.ProseMirror,.ql-editor,script,style';
+  function revBuild() {
+    if (RVM) return;
+    RVM = Object.create(null); var pats = [];
+    function add(ko, en) {
+      if (typeof ko !== 'string' || typeof en !== 'string' || ko === en || !/[\uAC00-\uD7A3]/.test(ko)) return;
+      if (ko.indexOf('{') >= 0) { if (ko.length <= 120 && pats.length < 20000) pats.push([ko, en]); return; }
+      var k = ko.trim(); if (k && RVM[k] === undefined) RVM[k] = en.trim();
+    }
+    function pair(ko, en) {
+      for (var k in ko) {
+        var a = ko[k], b = en[k]; if (b === undefined || b === ABSENT) continue;
+        if (a && typeof a === 'object' && b && typeof b === 'object') pair(a, b); else add(a, b);
+      }
+    }
+    try { enSnap.forEach(function (st, g) { for (var i = 0; i < mergedList.length; i++) if (mergedList[i].g === g) for (var loc in st) pair(mergedList[i].m, st[loc]); }); } catch (e) {}
+    if (T) for (var k in T) add(T[k], k);
+    RVP = [];
+    for (var j = 0; j < pats.length; j++) {
+      var ko = pats[j][0], en = pats[j][1], names = [];
+      var src = ko.replace(/[.*+?^$()|[\]\\]/g, '\\$&').replace(/\\?\{\s*([\w.]+)\s*\\?\}/g, function (m, nm) { names.push(nm); return '(.+?)'; });
+      if (!names.length || names.length > 3 || !/[\uAC00-\uD7A3]{2}/.test(ko.replace(/\{[^}]*\}/g, ''))) continue;
+      try { RVP.push({ re: new RegExp('^' + src + '$'), en: en, names: names }); } catch (e) {}
+    }
+  }
+  function revText(n) {
+    var s = n.nodeValue; if (!s || !/[\uAC00-\uD7A3]/.test(s)) return;
+    var p = n.parentElement; if (!p || (p.closest && p.closest(RV_SKIP + ',#hc-lang-toggle'))) return;
+    var t = s.trim(), v = RVM[t];
+    if (v === undefined && TS) { for (var k in TS) { if (TS[k] === t && inScope(p)) { v = k; break; } } }
+    if (v === undefined && /\d/.test(t)) {
+      for (var i = 0; i < RVP.length; i++) {
+        var m = RVP[i].re.exec(t); if (!m) continue;
+        var x = RVP[i], o = x.en;
+        for (var j = 0; j < x.names.length; j++) o = o.split('{' + x.names[j] + '}').join(m[j + 1]).split('{ ' + x.names[j] + ' }').join(m[j + 1]);
+        v = o; break;
+      }
+    }
+    if (v !== undefined && v !== t) n.nodeValue = s.replace(t, v);
+  }
+  function revPass(root) {
+    if (!RVM || !root) return;
+    try {
+      var w = (root.ownerDocument || root).createTreeWalker(root, NodeFilter.SHOW_TEXT, null), n, c = 0;
+      while ((n = w.nextNode())) { var before = n.nodeValue; revText(n); if (n.nodeValue !== before) c++; }
+      if (root.querySelectorAll) {
+        var els = root.querySelectorAll('[placeholder],[title],[aria-label]');
+        for (var i = 0; i < els.length; i++) for (var a = 0; a < ATTRS.length; a++) {
+          var at = els[i].getAttribute(ATTRS[a]); if (at && RVM[at.trim()] !== undefined && !els[i].closest(RV_SKIP)) els[i].setAttribute(ATTRS[a], RVM[at.trim()]);
+        }
+      }
+      return c;
+    } catch (e) { return 0; }
+  }
+  function revOn() {
+    revBuild();
+    liveStat.rev = revPass(document.body);
+    if (!revObs) revObs = new MutationObserver(function (ms) {
+      if (liveMode !== 'en') return;
+      for (var i = 0; i < ms.length; i++) {
+        var m = ms[i];
+        if (m.type === 'characterData') revText(m.target);
+        else for (var j = 0; j < m.addedNodes.length; j++) { var nd = m.addedNodes[j]; if (nd.nodeType === 3) revText(nd); else if (nd.nodeType === 1) revPass(nd); }
+      }
+    });
+    revObs.observe(document.documentElement, { subtree: true, childList: true, characterData: true });
+  }
   var liveStat = {};
   function liveEn() {
     if (!booted) return true;                       // 이 화면엔 아직 아무것도 바꾸지 않았다
@@ -2016,11 +2088,13 @@
     dirty = false;                                  // 되돌렸으니 라우트 변경 때 '옵트아웃 새로고침'을 걸지 않는다
     document.documentElement.setAttribute('lang', 'en');
     liveStat.dom = n; liveStat.at = Date.now();
+    liveMode = 'en'; try { var tr0 = Date.now(); revOn(); liveStat.revMs = Date.now() - tr0; } catch (e) {}
     log('즉시 전환 → English', 'DOM ' + n, 'del ' + del, ok ? '' : '(일부 catalog 실패)');
     return ok;
   }
   function liveKo() {
     if (!LIVE_OK) return false;
+    liveMode = 'ko'; if (revObs) { try { revObs.disconnect(); } catch (e) {} }
     if (!booted) { suspended = false; boot(); return true; }       // English 로 열었던 화면 — 사전을 받아(캐시) 적용
     if (!core) return false;
     hostDone = false; setupHost();
