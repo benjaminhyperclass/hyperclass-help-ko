@@ -1,4 +1,5 @@
-/* Hyperclass 한글팩 — 메인 앱(GHL 화이트라벨) 로더 v4.23.3
+/* Hyperclass 한글팩 — 메인 앱(GHL 화이트라벨) 로더 v4.24.0
+ * v4.24.0: 모바일 앱(Flutter) 한글화 — mwc 중계 + CanvasKit addText 번역(js/hc-ko-mwc.json), 부모 get-params 연결, English 화면은 상호만 가림.
  * v4.23.3: 즉시 한국어 복귀 때 역사전으로 바꾼 글자·속성을 원래 한국어로.
  * v4.23.2: 즉시 English 뒤 역사전으로 남은 한국어(표 머리글·페이지 넘김·메뉴 등 값을 간직한 곳) 되돌림 + 새 노드 감시.
  * v4.23.1: 즉시 전환 — 영어가 없던 자리에 들어간 한국어는 지움(ABSENT), status().live 진단.
@@ -171,6 +172,7 @@
  */
 (function () {
   'use strict';
+  var SELF_SRC = (document.currentScript && document.currentScript.src) || '';   // v4.24.0: 같은 커밋의 보조 파일(모바일 앱 사전) 주소
   if (window.__hcKoApp) return;
 
   /* ---------- P1. 킬 스위치 + 단계적 배포 게이트 ---------- */
@@ -324,7 +326,7 @@
   // API 는 게이트보다 먼저 정의한다. 게이트에 막혔을 때 __hcKoApp 이 undefined 이면
   // "로더를 안 붙였다" 와 "게이트에 막혔다" 를 콘솔에서 구분할 수 없다.
   var API = window.__hcKoApp = {
-    version: '4.23.3',
+    version: '4.24.0',
     status: function () {
       var s = JSON.parse(JSON.stringify(stats));
       s.rev = REV;
@@ -1367,7 +1369,8 @@
     'ghl-isv-app-prod.leadconnectorhq.com': 'isv',                       // v4.21.28: 설정 → 이메일 서비스(Worker v0.7.0)
     'client-app-affiliate-manager.leadconnectorhq.com': 'afm',           // v4.21.30: 마케팅 → 제휴 관리자(Worker v0.8.0)
     'calendar-app.leadconnectorhq.com': 'cal',                           // v4.21.33: 설정 → 캘린더(Worker v0.9.0)
-    'client-app-crm-conversations.leadconnectorhq.com': 'conv' };        // v4.21.33: 설정 → 대화 제공업체(Worker v0.9.0)
+    'client-app-crm-conversations.leadconnectorhq.com': 'conv',          // v4.21.33: 설정 → 대화 제공업체(Worker v0.9.0)
+    'mobile-whitelabel-customizer.leadconnectorhq.com': 'mwc' };        // v4.24.0: 모바일 앱(Flutter, Worker v0.10.0)
   // v4.21.26: pro 앱 공유 리포트 주소 되돌리기 — 중계 문서의 location.origin 으로 만든 /share/report/ 링크를 원래 출처로.
   var PRO_ORIGIN = 'https://prod.analyzemy.business';
   function proFixStr(v) {
@@ -1430,10 +1433,12 @@
     return (!IFR_LOCS || IFR_LOCS.indexOf(l) >= 0) && allowed();
   }
   function ifrRw(u) {
-    if (ifr.ok !== true || !ifrWanted()) return u;
+    if (ifr.ok !== true) return u;
     try {
       var x = new URL(u, location.href), k = IFR_HOSTS[x.host];
       if (!k) return u;
+      // v4.24.0: 모바일 앱은 English 를 고른 화면에서도 중계(상호 'LeadConnector'·주소를 가리려고) — 제외 계정·킬스위치는 그대로
+      if (!ifrWanted() && !(k === 'mwc' && langPref() === 'en' && !remoteOff() && locOf())) return u;
       ifr.rewrites++;
       return location.origin + '/__ifr/' + k + x.pathname + x.search + x.hash;
     } catch (e) { return u; }
@@ -1491,7 +1496,7 @@
       var d = ifrDoc(el);
       if (!d || d.__hcKoIfr) return;
       d.__hcKoIfr = 1; ifr.frames++;
-      try { var iw = d.defaultView; if (iw && iw.__hcIfr && iw.__hcIfr.app === 'pro') ifrProFix(iw); if (iw && iw.__hcIfr && iw.__hcIfr.app === 'afm') afmNames(iw); } catch (e) {}
+      try { var iw = d.defaultView; if (iw && iw.__hcIfr && iw.__hcIfr.app === 'pro') ifrProFix(iw); if (iw && iw.__hcIfr && iw.__hcIfr.app === 'afm') afmNames(iw); if (iw && iw.__hcIfr && iw.__hcIfr.app === 'mwc') mwcAttach(iw); } catch (e) {}
       if (ifrDocs.indexOf(d) < 0) ifrDocs.push(d);   // ⑩ 카탈로그 병합 대상
       loadIfrDict();
       // iframe 앱은 load 뒤 인증을 거쳐 늦게 마운트된다 — 마운트 루트(#app)는 이미 있던 노드라 mo 가 새 앱을 못 본다
@@ -1513,9 +1518,77 @@
     if (el.__hcKoIfrW) return; el.__hcKoIfrW = 1;
     el.addEventListener('load', function () { ifrAttach(el); });
   }
+  /* ---------- v4.24.0 모바일 앱(Flutter CanvasKit) ---------- */
+  // 화면이 <canvas> 그림이라 DOM 글자가 없다 → 중계 iframe 안 CanvasKit 의 ParagraphBuilder.addText 를 감싸 글자를 바꾼다.
+  // 이 앱은 부모와 '{flutter_loaded}' ↔ get-params(토큰) 를 주고받는데, 부모는 원래 출처만 믿는다 → 중계 문서가 보낸
+  // flutter_loaded 를 원래 출처로 한 번 다시 띄우고, 부모가 원래 출처로 보내는 답은 iframe 쪽 postMessage 에서 '*' 로 받는다.
+  // 사전(js/hc-ko-mwc.json, 약 190문장)은 로더와 같은 커밋에서 이 화면에서만 받는다.
+  var MWC_ORIGIN = 'https://mobile-whitelabel-customizer.leadconnectorhq.com', mwcMap = null, mwcP = null;
+  var MWC_PATS = [
+    [/^Download (.+) Mobile App$/, function () { return '모바일 앱 다운로드'; }, function () { return 'Download Mobile App'; }],
+    [/^Complete setup assistance of (.+) waived off$/, function (m) { return m[1] + ' 설치 지원 비용 면제'; }, null],
+    [/^Please upload image (\d+) x (\d+)px$/, function (m) { return '이미지를 ' + m[1] + ' x ' + m[2] + 'px 크기로 올려 주세요'; }, null]
+  ];
+  var MWC_BRAND = { 'HL Mockups Creator': 'Mockups Creator', 'https://apps.apple.com/in/app/lead-connector/id1564302502': 'App Store',
+    'https://play.google.com/store/apps/details?id=com.LeadConnector': 'Google Play' };
+  function mwcLoad() {
+    if (mwcP) return mwcP;
+    var u = (SELF_SRC || '').replace(/hc-ko-app-loader\.js(?:[?#].*)?$/, 'hc-ko-mwc.json');
+    mwcP = (u && u !== SELF_SRC ? fetch(u).then(function (r) { return r.ok ? r.json() : null; }) : Promise.resolve(null))
+      .then(function (d) { mwcMap = d || {}; ifr.mwc = Object.keys(mwcMap).length; }, function () { mwcMap = {}; });
+    return mwcP;
+  }
+  function mwcTr(s) {
+    if (typeof s !== 'string' || !s) return s;
+    var en = excluded(), i, m;
+    if (!en && mwcMap && Object.prototype.hasOwnProperty.call(mwcMap, s)) return mwcMap[s];
+    for (i = 0; i < MWC_PATS.length; i++) { m = MWC_PATS[i][0].exec(s); if (m) { var f = en ? MWC_PATS[i][2] : MWC_PATS[i][1]; if (f) return f(m); } }
+    if (Object.prototype.hasOwnProperty.call(MWC_BRAND, s)) return MWC_BRAND[s];
+    return s.indexOf('LeadConnector') >= 0 ? s.replace(/LeadConnector/g, 'Hyperclass') : s;
+  }
+  function mwcPm(iw) {
+    if (iw.__hcPm) return; iw.__hcPm = 1;
+    var o = iw.postMessage;
+    iw.postMessage = function (msg, to, tr) { return o.call(iw, msg, (typeof to === 'string' && to.indexOf('leadconnectorhq.com') >= 0) ? '*' : to, tr); };
+  }
+  function mwcCk(iw) {
+    if (iw.__hcCk) return; iw.__hcCk = 1;
+    var t0 = Date.now(), iv = setInterval(function () {
+      try {
+        var ck = iw.flutterCanvasKit;
+        if (ck && ck.ParagraphBuilder && ck.ParagraphBuilder.prototype && !ck.ParagraphBuilder.prototype.__hcTr) {
+          var P = ck.ParagraphBuilder.prototype, o = P.addText;
+          P.addText = function (s) { try { s = mwcTr(s); } catch (e) {} return o.call(this, s); };
+          P.__hcTr = 1; ifr.mwcHook = Date.now() - t0; clearInterval(iv);
+        }
+      } catch (e) {}
+      if (Date.now() - t0 > 90000) clearInterval(iv);
+    }, 10);
+  }
+  function mwcAttach(iw) { try { mwcLoad(); mwcPm(iw); mwcCk(iw); } catch (e) { ifr.fail = 'mwc: ' + (e && e.message || e); } }
+  var mwcListen = false;
+  function mwcListener() {
+    if (mwcListen) return; mwcListen = true;
+    window.addEventListener('message', function (e) {
+      try {
+        if (e.__hcMwc || e.origin !== location.origin || !e.data || !e.data.flutter_loaded) return;
+        var w = e.source; if (!w || !w.__hcIfr || w.__hcIfr.app !== 'mwc' || w.__hcFl) return;
+        w.__hcFl = 1; mwcAttach(w);
+        mwcLoad().then(function () {
+          var ev = new MessageEvent('message', { data: e.data, origin: MWC_ORIGIN, source: w }); ev.__hcMwc = 1;
+          window.dispatchEvent(ev);
+        });
+      } catch (x) { ifr.fail = 'mwc msg: ' + (x && x.message || x); }
+    });
+  }
+  function mwcReload() {     // 언어를 바꾸면 그림 글자는 다시 그려야 바뀐다 — 모바일 앱 iframe 만 다시 띄운다
+    try { var fs = document.querySelectorAll('iframe'); for (var i = 0; i < fs.length; i++) { var w = fs[i].contentWindow; if (w && w.__hcIfr && w.__hcIfr.app === 'mwc') { w.__hcFl = 0; w.location.reload(); } } } catch (e) {}
+  }
+
   function ifrInstall() {
     try {
       if (lsGet('hcKoIfr') === '0') return;   // v4.21.24: 로드 시점 경로로 거르지 않는다 — ifrRw 가 호출마다 ifrWanted() 를 본다
+      mwcListener();
       var dI = Object.getOwnPropertyDescriptor(HTMLIFrameElement.prototype, 'src');
       var dA = Object.getOwnPropertyDescriptor(HTMLAnchorElement.prototype, 'href');
       if (!dI || !dI.get || !dI.set || !dA || !dA.get || !dA.set) return;
@@ -2122,6 +2195,7 @@
     var live = false;
     if (lsGet('hcKoLive') !== '0') { try { live = to === 'en' ? liveEn() : liveKo(); } catch (e) { live = false; } }
     if (!live) { location.reload(); return; }
+    mwcReload();
     try { var b0 = document.getElementById('hc-lang-toggle'); if (b0) b0.removeAttribute('data-state'); langUi(); pgApply(); } catch (e) {}
   }
   function langUi() {
