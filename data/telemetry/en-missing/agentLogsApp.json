@@ -840,6 +840,8 @@
  "agentLogs.spanLabels.computerTools.sandbox_exec": "Computer Exec",
  "agentLogs.spanLabels.computerTools.sandbox_file": "Computer File",
  "agentLogs.spanLabels.stepTypes.llm_node": "LLM",
+ "agentLogs.spanLabels.tools.readPage": "Read a web page",
+ "agentLogs.spanLabels.tools.searchWeb": "Search the web",
  "agentLogs.table.actions.delete": "Delete",
  "agentLogs.table.columns.messages": "Messages",
  "agentLogs.table.tooltips.messages": "Number of turns (distinct traces) in this conversation.",
