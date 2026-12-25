@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "version": "4.2.107",
+    "version": "4.2.108",
     "built": "2026-12-02",
     "source": "이전시 서브 계정 목록 태그 칸 'Add tags' _text 1(라벨 span 은 카탈로그 밖 — aria 는 사전) + 2026-11-26 잠재고객 발굴(prospecting, iframe 중계 pro) 7,453 → 번역 9갈래·독립 검수 5갈래(교정 39)·통일 35 → ifrApps 7,363 + 2026-11-27 텔레메트리 잔여 1,586(AI 템플릿 마켓 402·서브 계정 관리 257·도메인 84·포털 빌더 64 등 삽입 911, 검수 2) + 에이전시 리셀링 마이크로앱(common|reselling) 922(검수 13·통일 10) + 2026-11-27 리셀링 화면 제품명 _text 3·단어 _textScoped 3 + 2026-11-27 에이전시 전용 화면 5,902(회사 설정 591·애드온 3,019·결제 3,264(애드온과 같은 키 공유)·앱 마켓플레이스 1,787) 번역 10갈래·검수 4갈래(교정 58)·통일 68 + 2026-11-27 에이전시 결제 화면 하드코딩 문구 _text 11 + 2026-11-28 템플릿 라이브러리 검색 안내 문구 어순·기본 템플릿 이름 _text 8(벤자민 캡처) + 템플릿 라이브러리 제목 '— Workflows' _text · 'Company 기반 워크플로우' _text + 2026-12 월간 + 2026-12 월간 + 2026-12 월간 + 2026-12 월간 + 2026-12 월간 + 2026-12 월간 + 2026-12 월간 + 2026-12 월간 + 2026-12 월간 + 2026-12 월간 + 2026-12 월간 + 2026-12 월간 + 2026-12 월간 + 2026-12 월간 + 2026-12 월간 + 2026-12 월간 + 2026-12 월간 + 2026-12 월간 + 2026-12 월간 + 2026-12-02 월간 점검: 11-27 이후 GHL 새 문구 1,469(스마트 리스트 표 보기·수식·색상 규칙 crmCommon 509 · 대화 148 · 음성 AI 135 · 소셜 리스닝 131 · 슈퍼 에이전트 120 · 예약 서비스 105 · 서브 계정 생성 97 등) — 기존 번역 재사용 제안 604 + 번역 3갈래·독립 검수 2갈래(교정 12)·통일 10 → 삽입 1,435(원문과 같은 기호·제품명 34 제외) + 2026-12 월간 잔여 + 2026-12 월간 잔여 + 2026-12 월간 잔여 + 2026-12 월간 잔여 + 2026-12 월간 잔여 + 2026-12 월간 잔여 + 2026-12 월간 잔여 + 2026-12 월간 잔여 + 2026-12 월간 잔여 + 잔여분 중 실제 UI 문구 250(공지 빌더 108 · 코파일럿 HubSpot 가져오기·예약 작업 73 · 데스크톱 앱 커스터마이저 33 · 서브 계정 생성 27 등, 독립 검수 교정 13) + 2026-12-02 라이브 점검(r6JD 46개 화면) 남은 UI 문구 _text 7 + 2026-12-02 validate 앱 지문 원문 비교(벤자민 승인) → 11-27 에 뺀 앱 문구 18곳(10문장) 복구",
     "strings": 102718
@@ -200162,7 +200162,42 @@
     "No results": "결과 없음",
     "Charged to your agency wallet.": "에이전시 지갑에서 청구됩니다.",
     "Suggested: $50/month, based on usage across your agency. At the limit, AI stops until you raise it or it resets on the 1st.": "권장 한도: 월 $50 (에이전시 전체 사용량 기준). 한도에 닿으면 한도를 올리거나 매월 1일에 초기화될 때까지 AI가 멈춥니다.",
-    "Unsaved changes": "저장하지 않은 변경 사항"
+    "Unsaved changes": "저장하지 않은 변경 사항",
+    "Meeting Room for meetings, webinars and more": "미팅·웨비나 등을 위한 미팅룸",
+    "Create a Meeting room and go live instantly.": "미팅룸을 만들고 바로 시작하세요.",
+    "Create room": "미팅룸 만들기",
+    "What you get": "이런 점이 좋아요",
+    "One link. Every meeting": "링크 하나로 모든 미팅을",
+    "Your Meeting room is a permanent URL that belongs to you.": "미팅룸은 나만의 고정 주소입니다.",
+    "Passcode and authentication controls built in": "암호와 인증 설정 기본 제공",
+    "Passcode, waiting room, and guest access defaults are set before anyone joins.": "누가 들어오기 전에 암호·대기실·게스트 입장 기본값이 정해져 있습니다.",
+    "Passcode protected": "암호로 보호",
+    "Security is ready": "보안 준비 완료",
+    "Recording available": "녹화 가능",
+    "Review after sessions": "끝난 뒤 다시 보기",
+    "Waiting room on": "대기실 켜짐",
+    "Guests queue safely": "게스트는 안전하게 대기",
+    "Share once - works forever": "한 번 공유하면 계속 사용",
+    "Show up to every meeting with the same, professional link.": "모든 미팅에 같은 전문적인 링크로 참여하세요.",
+    "Clear ownership": "분명한 소유권",
+    "Owners keep their room. Co-hosts and admins can support when needed.": "방은 소유자가 계속 갖고, 필요하면 공동 호스트와 관리자가 도울 수 있습니다.",
+    "Co-hosts & admins can support when needed.": "필요하면 공동 호스트와 관리자가 도울 수 있습니다.",
+    "Join a Meeting room as admin": "관리자로 미팅룸 참여",
+    "When your team needs backup, you can step into any active session.": "팀에 도움이 필요하면 진행 중인 어떤 세션에도 들어갈 수 있습니다.",
+    "Join from any browser": "어떤 브라우저에서나 참여",
+    "Guests open the room link without installing anything.": "게스트는 아무것도 설치하지 않고 링크를 열면 됩니다.",
+    "Alex's room is live": "Alex 님의 미팅룸 진행 중",
+    "What your team gets": "팀이 얻는 것",
+    "A permanent link, safer join defaults, Meeting room visibility, and recordings ready for follow-up.": "고정 링크, 더 안전한 입장 기본값, 미팅룸 현황, 후속 조치에 바로 쓰는 녹화.",
+    "Dedicated rooms for every owner": "소유자마다 전용 미팅룸",
+    "Manage their meetings and recordings from one surface.": "미팅과 녹화를 한 화면에서 관리합니다.",
+    "Step in when your team needs backup": "팀에 도움이 필요할 때 들어가기",
+    "Join a Meeting room as admin when support is needed.": "지원이 필요할 때 관리자로 미팅룸에 참여합니다.",
+    "Keep a full record of every action": "모든 작업을 빠짐없이 기록",
+    "Every privileged action is logged with actor, target, action, and timestamp.": "관리자 권한 작업은 모두 수행자·대상·작업·시각과 함께 기록됩니다.",
+    "Preview of always-on meeting rooms and their default security settings": "항상 열려 있는 미팅룸과 기본 보안 설정 미리보기",
+    "Live video preview for a personal room": "개인 미팅룸 실시간 영상 미리보기",
+    "Personal room admin capabilities": "개인 미팅룸 관리 기능"
   },
   "_textScoped": {
     "AM": "오전",
@@ -201591,7 +201626,8 @@
     "Commerce": "커머스",
     "Agents": "에이전트",
     "Start": "시작",
-    "Moved": "이동됨"
+    "Moved": "이동됨",
+    "Join": "참여"
   },
   "ifrApps": {
     "1_business_account|2_way_email|2_way_sms|4_turbo_4|Due_date": {
