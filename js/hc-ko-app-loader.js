@@ -1,4 +1,5 @@
-/* Hyperclass 한글팩 — 메인 앱(GHL 화이트라벨) 로더 v4.23.2
+/* Hyperclass 한글팩 — 메인 앱(GHL 화이트라벨) 로더 v4.23.3
+ * v4.23.3: 즉시 한국어 복귀 때 역사전으로 바꾼 글자·속성을 원래 한국어로.
  * v4.23.2: 즉시 English 뒤 역사전으로 남은 한국어(표 머리글·페이지 넘김·메뉴 등 값을 간직한 곳) 되돌림 + 새 노드 감시.
  * v4.23.1: 즉시 전환 — 영어가 없던 자리에 들어간 한국어는 지움(ABSENT), status().live 진단.
  * v4.23.0: 언어 버튼 즉시 전환 — 새로고침 없이 catalog 영어 복원(병합 전 스냅샷)·바꾼 글자 원문 복원. 끄기 localStorage.hcKoLive='0'.
@@ -323,7 +324,7 @@
   // API 는 게이트보다 먼저 정의한다. 게이트에 막혔을 때 __hcKoApp 이 undefined 이면
   // "로더를 안 붙였다" 와 "게이트에 막혔다" 를 콘솔에서 구분할 수 없다.
   var API = window.__hcKoApp = {
-    version: '4.23.2',
+    version: '4.23.3',
     status: function () {
       var s = JSON.parse(JSON.stringify(stats));
       s.rev = REV;
@@ -2030,7 +2031,14 @@
         v = o; break;
       }
     }
-    if (v !== undefined && v !== t) n.nodeValue = s.replace(t, v);
+    if (v !== undefined && v !== t) { var nv = s.replace(t, v); if (LIVE_OK) rvRec.push([new WeakRef(n), s, nv]); n.nodeValue = nv; }
+  }
+  // 역사전으로 영어로 바꾼 노드는 한국어로 돌아갈 때 원래 한국어로(값을 간직한 곳은 사전 재병합으로는 안 돌아온다)
+  var rvRec = [];
+  function rvRestore() {
+    var c = 0;
+    for (var i = 0; i < rvRec.length; i++) { var x = rvRec[i][0].deref(); if (x && x.nodeValue === rvRec[i][2]) { x.nodeValue = rvRec[i][1]; c++; } }
+    rvRec = []; return c;
   }
   function revPass(root) {
     if (!RVM || !root) return;
@@ -2040,7 +2048,7 @@
       if (root.querySelectorAll) {
         var els = root.querySelectorAll('[placeholder],[title],[aria-label]');
         for (var i = 0; i < els.length; i++) for (var a = 0; a < ATTRS.length; a++) {
-          var at = els[i].getAttribute(ATTRS[a]); if (at && RVM[at.trim()] !== undefined && !els[i].closest(RV_SKIP)) els[i].setAttribute(ATTRS[a], RVM[at.trim()]);
+          var at = els[i].getAttribute(ATTRS[a]); if (at && RVM[at.trim()] !== undefined && !els[i].closest(RV_SKIP)) setAT(els[i], ATTRS[a], RVM[at.trim()]);
         }
       }
       return c;
@@ -2095,6 +2103,7 @@
   function liveKo() {
     if (!LIVE_OK) return false;
     liveMode = 'ko'; if (revObs) { try { revObs.disconnect(); } catch (e) {} }
+    try { liveStat.rvBack = rvRestore(); domRestore(); } catch (e) {}
     if (!booted) { suspended = false; boot(); return true; }       // English 로 열었던 화면 — 사전을 받아(캐시) 적용
     if (!core) return false;
     hostDone = false; setupHost();
