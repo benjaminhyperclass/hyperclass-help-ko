@@ -1,4 +1,5 @@
-/* Hyperclass 한글팩 — 메인 앱(GHL 화이트라벨) 로더 v4.23.0
+/* Hyperclass 한글팩 — 메인 앱(GHL 화이트라벨) 로더 v4.23.1
+ * v4.23.1: 즉시 전환 — 영어가 없던 자리에 들어간 한국어는 지움(ABSENT), status().live 진단.
  * v4.23.0: 언어 버튼 즉시 전환 — 새로고침 없이 catalog 영어 복원(병합 전 스냅샷)·바꾼 글자 원문 복원. 끄기 localStorage.hcKoLive='0'.
  * v4.22.9: 미팅룸 팀 룸·설정 화면 + 사전 v4.2.109.
  * v4.22.8: 미팅룸(meetings/personal-room) 소개 화면 단어 라벨 범위 + 사전 v4.2.108.
@@ -321,7 +322,7 @@
   // API 는 게이트보다 먼저 정의한다. 게이트에 막혔을 때 __hcKoApp 이 undefined 이면
   // "로더를 안 붙였다" 와 "게이트에 막혔다" 를 콘솔에서 구분할 수 없다.
   var API = window.__hcKoApp = {
-    version: '4.23.0',
+    version: '4.23.1',
     status: function () {
       var s = JSON.parse(JSON.stringify(stats));
       s.rev = REV;
@@ -350,6 +351,7 @@
       s.reports = reported;
       s.ifr = JSON.parse(JSON.stringify(ifr));   // v4.21.14 iframe 같은 출처 중계 상태
       s.pendo = pgStatus();                       // v4.21.25 안내 창(Pendo 가이드) 차단 상태
+      try { var cs = 0, ab = 0; if (enSnap) enSnap.forEach(function (st) { (function w(o) { for (var k in o) { var v = o[k]; if (v === ABSENT) ab++; else if (v && typeof v === 'object' && Object.getPrototypeOf(v) === Object.prototype) w(v); else cs++; } })(st); }); s.live = { ok: LIVE_OK, snapKeys: cs, absent: ab, composers: enSnap ? enSnap.size : 0, merged: mergedList.length, recN: recNL.length, recA: recAL.length, last: liveStat }; } catch (e) {}
       return s;
     },
     rescan: function () { scanApps(); },
@@ -458,14 +460,16 @@
   }
   // v4.23.0: 병합 전에 덮어쓸 자리의 영어를 composer·로케일별로 남긴다(즉시 전환 때 그대로 되돌림). 사전에 있는 경로만 훑는다.
   var enSnap = (typeof Map === 'function') ? new Map() : null, mergedList = [];
+  // v4.23.1: 영어가 없던 자리(앱이 아직 안 불러온 네임스페이스·키)는 ABSENT 로 표시 → 되돌릴 때 지운다(한국어가 남던 문제).
+  var ABSENT = '\u0000hc-absent';
   function snapWalk(dst, cur, ko, over) {
     for (var k in ko) {
-      if (!Object.prototype.hasOwnProperty.call(cur, k)) continue;
+      if (!Object.prototype.hasOwnProperty.call(cur, k)) { if (dst[k] === undefined) dst[k] = ABSENT; continue; }
       var c = cur[k], kv = ko[k];
       if (kv && typeof kv === 'object' && c && typeof c === 'object' && !Array.isArray(c)) {
         var d = dst[k]; if (!d || typeof d !== 'object') d = dst[k] = {};
         snapWalk(d, c, kv, over);
-      } else if (over || dst[k] === undefined) dst[k] = c;
+      } else if (over || dst[k] === undefined || dst[k] === ABSENT) dst[k] = c;
     }
   }
   function snapEn(g, loc, ko, over) {
@@ -1983,6 +1987,7 @@
   // v4.22.0: 언어 전환 버튼. v4.22.2: 랜딩과 같은 'KO | EN' 알약 모양, 상단 아이콘 줄의 첫 아이콘 바로 앞(빈 자리 칸 건너뜀).
   // 아이콘 줄이 없으면(로그인·전체 화면 편집기) 띄우지 않는다(v4.22.7). 누르면 지금 범위(서브계정 또는 에이전시)의 선택을 바꾸고 새로고침한다.
   // v4.23.0: 새로고침 없이 언어 바꾸기. 실패하거나 지원하지 않으면 false → 종전처럼 새로고침.
+  var liveStat = {};
   function liveEn() {
     if (!booted) return true;                       // 이 화면엔 아직 아무것도 바꾸지 않았다
     if (!LIVE_OK || !enSnap) return false;
@@ -1991,11 +1996,27 @@
     if (scanIv) { clearInterval(scanIv); scanIv = null; }
     if (scanTimer) { clearTimeout(scanTimer); scanTimer = null; }
     var ok = true;
-    enSnap.forEach(function (st, g) { for (var loc in st) { try { rawMerge(g).call(g, loc, st[loc]); } catch (e) { ok = false; } } });
+    var del = 0;
+    function restoreWalk(tgt, st) {   // 영어 있던 자리는 값 복원, 없던 자리(ABSENT)는 지움 — 반응형 객체에 직접
+      for (var k in st) {
+        var v = st[k];
+        if (v === ABSENT) { if (tgt && Object.prototype.hasOwnProperty.call(tgt, k)) { delete tgt[k]; del++; } }
+        else if (v && typeof v === 'object' && !Array.isArray(v) && tgt[k] && typeof tgt[k] === 'object' && Object.getPrototypeOf(v) === Object.prototype) restoreWalk(tgt[k], v);
+        else tgt[k] = v;
+      }
+    }
+    enSnap.forEach(function (st, g) {
+      for (var loc in st) {
+        try { var all = unwrap(g.messages) || {}; if (all[loc]) restoreWalk(all[loc], st[loc]); } catch (e) { ok = false; }
+        try { rawMerge(g).call(g, loc, {}); } catch (e) {}     // 반응 갱신 신호
+      }
+    });
+    liveStat.del = del;
     var n = domRestore();
     dirty = false;                                  // 되돌렸으니 라우트 변경 때 '옵트아웃 새로고침'을 걸지 않는다
     document.documentElement.setAttribute('lang', 'en');
-    log('즉시 전환 → English', 'DOM ' + n, ok ? '' : '(일부 catalog 실패)');
+    liveStat.dom = n; liveStat.at = Date.now();
+    log('즉시 전환 → English', 'DOM ' + n, 'del ' + del, ok ? '' : '(일부 catalog 실패)');
     return ok;
   }
   function liveKo() {
