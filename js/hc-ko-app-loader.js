@@ -1,4 +1,5 @@
-/* Hyperclass 한글팩 — 메인 앱(GHL 화이트라벨) 로더 v4.22.9
+/* Hyperclass 한글팩 — 메인 앱(GHL 화이트라벨) 로더 v4.23.0
+ * v4.23.0: 언어 버튼 즉시 전환 — 새로고침 없이 catalog 영어 복원(병합 전 스냅샷)·바꾼 글자 원문 복원. 끄기 localStorage.hcKoLive='0'.
  * v4.22.9: 미팅룸 팀 룸·설정 화면 + 사전 v4.2.109.
  * v4.22.8: 미팅룸(meetings/personal-room) 소개 화면 단어 라벨 범위 + 사전 v4.2.108.
  * v4.22.7: 상단 아이콘 줄이 없는 전체 화면 편집기에서는 언어 버튼을 띄우지 않음 — 오른쪽 위 고정이 저장·게시 단추를 가리던 문제.
@@ -320,7 +321,7 @@
   // API 는 게이트보다 먼저 정의한다. 게이트에 막혔을 때 __hcKoApp 이 undefined 이면
   // "로더를 안 붙였다" 와 "게이트에 막혔다" 를 콘솔에서 구분할 수 없다.
   var API = window.__hcKoApp = {
-    version: '4.22.9',
+    version: '4.23.0',
     status: function () {
       var s = JSON.parse(JSON.stringify(stats));
       s.rev = REV;
@@ -455,10 +456,31 @@
     if (cur && out.indexOf(cur) < 0) out.push(cur);
     return out.length ? out : [cur || 'en'];
   }
+  // v4.23.0: 병합 전에 덮어쓸 자리의 영어를 composer·로케일별로 남긴다(즉시 전환 때 그대로 되돌림). 사전에 있는 경로만 훑는다.
+  var enSnap = (typeof Map === 'function') ? new Map() : null, mergedList = [];
+  function snapWalk(dst, cur, ko, over) {
+    for (var k in ko) {
+      if (!Object.prototype.hasOwnProperty.call(cur, k)) continue;
+      var c = cur[k], kv = ko[k];
+      if (kv && typeof kv === 'object' && c && typeof c === 'object' && !Array.isArray(c)) {
+        var d = dst[k]; if (!d || typeof d !== 'object') d = dst[k] = {};
+        snapWalk(d, c, kv, over);
+      } else if (over || dst[k] === undefined) dst[k] = c;
+    }
+  }
+  function snapEn(g, loc, ko, over) {
+    if (!enSnap || !LIVE_OK || !ko) return;
+    try {
+      var all = unwrap(g.messages) || {}, cur = all[loc]; if (!cur) return;
+      var st = enSnap.get(g); if (!st) { st = {}; enSnap.set(g, st); }
+      snapWalk(st[loc] || (st[loc] = {}), cur, ko, over);
+    } catch (e) {}
+  }
   function mergeInto(g, messages, tag) {
     if (!messages) return 0;
     var keys = targetLocales(g), fn = rawMerge(g), n = 0;
-    for (var i = 0; i < keys.length; i++) { try { fn.call(g, keys[i], messages); n++; } catch (e) {} }
+    if (LIVE_OK && !mergedList.some(function (x) { return x.g === g && x.m === messages; })) mergedList.push({ g: g, m: messages, tag: tag });
+    for (var i = 0; i < keys.length; i++) { snapEn(g, keys[i], messages, false); try { fn.call(g, keys[i], messages); n++; } catch (e) {} }
     if (n) { dirty = true; log('merged', tag, '→', keys.join(',')); }
     return n;
   }
@@ -486,7 +508,7 @@
         if (suspended) return r;
         try {
           var ko = pickNs(core && core.host, msgs);
-          if (ko) { g.__hcOrigMerge.call(g, loc, ko); stats.remerge++; log('re-merge', Object.keys(ko).join(',')); }
+          if (ko) { snapEn(g, loc, ko, true); g.__hcOrigMerge.call(g, loc, ko); stats.remerge++; log('re-merge', Object.keys(ko).join(',')); }
         } catch (e) {}
         return r;
       };
@@ -1139,6 +1161,45 @@
   // 노드 값만 바꾼다(노드를 갈아 끼우면 Vue 패치가 끊긴다): 월 노드 ← '2026년', 연 노드 ← '11월' → '2026년 11월'.
   // 원래 값은 노드에 기억해 두고(Vue 는 값이 바뀔 때만 그 노드를 다시 쓴다) 바뀔 때마다 다시 맞춘다.
   // 요일 머리 'Su'…'Sa' → '일'…'토', 월 목록 'Jan'… → '1월'…(월 단어는 패널 안에서만).
+  /* ---------- v4.23.0 즉시 전환: 바꾼 글자·속성의 원래 영어를 기억 ---------- */
+  // 화면 글자를 바꿀 때 원래 값(o)과 우리가 쓴 값(w)을 노드별로 남긴다. English 로 즉시 전환할 때 지금 값이 w 그대로인 노드만
+  // o 로 되돌린다(그 사이 앱이 다시 쓴 노드는 앱 값이 맞다). WeakRef 가 없는 브라우저는 기록 없이 종전 새로고침으로.
+  var LIVE_OK = typeof WeakRef === 'function' && typeof WeakMap === 'function';
+  var recN = LIVE_OK ? new WeakMap() : null, recA = LIVE_OK ? new WeakMap() : null, recNL = [], recAL = [];
+  function recPrune(L, M) { if (L.length < 30000) return L; return L.filter(function (r) { var x = r.deref(); return x && x.isConnected && M.has(x); }); }
+  function setNV(n, v) {
+    var cur = n.nodeValue; if (cur === v) return;
+    if (recN) {
+      var e = recN.get(n);
+      if (!e) { e = { o: cur }; recN.set(n, e); recNL.push(new WeakRef(n)); if (recNL.length % 5000 === 0) recNL = recPrune(recNL, recN); }
+      else if (cur !== e.w) e.o = cur;          // 앱이 다시 쓴 값 = 새 원문
+      e.w = v;
+    }
+    n.nodeValue = v;
+  }
+  function setAT(el, a, v) {
+    var cur = el.getAttribute(a); if (cur === v) return;
+    if (recA) {
+      var m = recA.get(el);
+      if (!m) { m = {}; recA.set(el, m); recAL.push(new WeakRef(el)); if (recAL.length % 5000 === 0) recAL = recPrune(recAL, recA); }
+      var e = m[a];
+      if (!e) e = m[a] = { o: cur }; else if (cur !== e.w) e.o = cur;
+      e.w = v;
+    }
+    el.setAttribute(a, v);
+  }
+  function domRestore() {
+    var n = 0, i, x, e;
+    for (i = 0; i < recNL.length; i++) { x = recNL[i].deref(); if (!x) continue; e = recN.get(x); if (e && x.nodeValue === e.w) { x.nodeValue = e.o; n++; } recN.delete(x); }
+    for (i = 0; i < recAL.length; i++) {
+      x = recAL[i].deref(); if (!x) continue; var m = recA.get(x); if (!m) continue;
+      for (var a in m) { e = m[a]; if (x.getAttribute(a) === e.w) { if (e.o === null) x.removeAttribute(a); else x.setAttribute(a, e.o); n++; } }
+      recA.delete(x);
+    }
+    recNL = []; recAL = [];
+    return n;
+  }
+
   var KD_WD2 = { Su: '일', Mo: '월', Tu: '화', We: '수', Th: '목', Fr: '금', Sa: '토' };
   var KD_PANEL_PRE = /^(?:[A-Za-z]{2,9}\.?|\d{4})$/;
   function kdPanel(n, t) {
@@ -1154,16 +1215,16 @@
         if (/^\d{4}$/.test(yv)) Y.__hcY = yv;
         if (!M.__hcM || !Y.__hcY) return false;
         var a = Y.__hcY + '년', b = kdMon(M.__hcM) + '월';
-        if (M.nodeValue !== a) M.nodeValue = a;
-        if (Y.nodeValue !== b) Y.nodeValue = b;
+        setNV(M, a);
+        setNV(Y, b);
         stats.dateHits++;
         return true;
       }
-      if (KD_WD2.hasOwnProperty(t) && p.matches('.hr-date-panel-weekdays__day')) { n.nodeValue = KD_WD2[t]; stats.dateHits++; return true; }
+      if (KD_WD2.hasOwnProperty(t) && p.matches('.hr-date-panel-weekdays__day')) { setNV(n, KD_WD2[t]); stats.dateHits++; return true; }
       // v4.21.9: 기간 선택기의 월/연 보기(.hr-mm-yy-panel — 'Month'·'Year' 머리, 월 목록 .month-item)도 같은 처리
       var PANEL = '.hr-date-panel,.hr-date-picker-panel,.hr-mm-yy-panel';
-      if (kdMon(t) && /^[A-Za-z]{3,9}\.?$/.test(t) && p.closest(PANEL)) { n.nodeValue = kdMon(t) + '월'; stats.dateHits++; return true; }
-      if ((t === 'Month' || t === 'Year') && p.closest(PANEL)) { n.nodeValue = t === 'Month' ? '월' : '연도'; stats.dateHits++; return true; }
+      if (kdMon(t) && /^[A-Za-z]{3,9}\.?$/.test(t) && p.closest(PANEL)) { setNV(n, kdMon(t) + '월'); stats.dateHits++; return true; }
+      if ((t === 'Month' || t === 'Year') && p.closest(PANEL)) { setNV(n, t === 'Month' ? '월' : '연도'); stats.dateHits++; return true; }
     } catch (e) {}
     return false;
   }
@@ -1189,16 +1250,16 @@
   }
   function trText(n) {
     var s = n.nodeValue; if (!s || (!T && !TS)) return;
-    if (s.indexOf(')') >= 0 && JOSA_RE.test(s) && !skipNode(n)) { var js = josa(s); if (js !== s) { n.nodeValue = js; s = js; } }   // v4.21.31
+    if (s.indexOf(')') >= 0 && JOSA_RE.test(s) && !skipNode(n)) { var js = josa(s); if (js !== s) { setNV(n, js); s = js; } }   // v4.21.31
     JOSA_RE.lastIndex = 0;
     var t = s.trim(); if (!t) return;
     var od = n.ownerDocument;
     // v4.21.36: 새 디자인 시스템 입력칸은 placeholder 를 div(.hr-input__placeholder) 글자로 그린다 — 타자식 예시도 여기서.
     var pe = n.parentNode;
-    if (pe && pe.classList && pe.classList.contains('hr-input__placeholder') && s.length >= 2) { var pv = phTyping(pe, s); if (pv !== null) { if (pv !== s) n.nodeValue = pv; return; } }
+    if (pe && pe.classList && pe.classList.contains('hr-input__placeholder') && s.length >= 2) { var pv = phTyping(pe, s); if (pv !== null) { if (pv !== s) setNV(n, pv); return; } }
     if (od !== document && od && od.__hcIfrTx) {                            // v4.21.21 중계 iframe 모듈 상수 라벨(범위 안만)
       var ix = od.__hcIfrTx, iv = ix.m[t], pe = n.parentElement;
-      if (iv !== undefined && pe && pe.closest && pe.closest(ix.sel) && !pe.closest(IFR_TEXT_SKIP) && !skipNode(n)) { n.nodeValue = repl(s, t, iv); stats.ifrTextHits++; return; }
+      if (iv !== undefined && pe && pe.closest && pe.closest(ix.sel) && !pe.closest(IFR_TEXT_SKIP) && !skipNode(n)) { setNV(n, repl(s, t, iv)); stats.ifrTextHits++; return; }
     }
     if (kdOn() && kdPanel(n, t)) return;                                    // v4.21.8 날짜 선택 패널(사전보다 먼저 — 'Nov' 는 _textScoped 에도 있다)
     var v = T ? T[t] : undefined, scoped = false, dated = false;
@@ -1225,7 +1286,7 @@
       }
     }
     if (skipNode(n)) return;
-    n.nodeValue = joinsPrev(s, t, v) ? v + (s.match(/\s*$/) || [''])[0] : repl(s, t, v);
+    setNV(n, joinsPrev(s, t, v) ? v + (s.match(/\s*$/) || [''])[0] : repl(s, t, v));
     if (dated) stats.dateHits++; else if (scoped) stats.scopedHits++; else stats.textHits++;
   }
   function trAttrs(el) {
@@ -1235,10 +1296,10 @@
       var v = T ? T[s.trim()] : undefined, sc = false;
       if (v === undefined && TS && (a === 'placeholder' || a === 'aria-label')) { v = TS[s.trim()]; sc = true; }
       if (v === undefined && (a === 'title' || a === 'aria-label') && kdPre(s.trim()) && kdOn()) {   // D3(v4.21)
-        var dv = koDate(s.trim()); if (dv !== null) { el.setAttribute(a, dv); stats.dateHits++; continue; }
+        var dv = koDate(s.trim()); if (dv !== null) { setAT(el, a, dv); stats.dateHits++; continue; }
       }
-      if (v === undefined && a === 'placeholder') { var pv = phTyping(el, s); if (pv !== null) { if (pv !== s) el.setAttribute(a, pv); continue; } }   // v4.21.35
-      if (v !== undefined) { el.setAttribute(a, v); if (sc) stats.scopedHits++; else stats.textHits++; }
+      if (v === undefined && a === 'placeholder') { var pv = phTyping(el, s); if (pv !== null) { if (pv !== s) setAT(el, a, pv); continue; } }   // v4.21.35
+      if (v !== undefined) { setAT(el, a, v); if (sc) stats.scopedHits++; else stats.textHits++; }
     }
   }
   function pass(root) {
@@ -1921,13 +1982,43 @@
 
   // v4.22.0: 언어 전환 버튼. v4.22.2: 랜딩과 같은 'KO | EN' 알약 모양, 상단 아이콘 줄의 첫 아이콘 바로 앞(빈 자리 칸 건너뜀).
   // 아이콘 줄이 없으면(로그인·전체 화면 편집기) 띄우지 않는다(v4.22.7). 누르면 지금 범위(서브계정 또는 에이전시)의 선택을 바꾸고 새로고침한다.
+  // v4.23.0: 새로고침 없이 언어 바꾸기. 실패하거나 지원하지 않으면 false → 종전처럼 새로고침.
+  function liveEn() {
+    if (!booted) return true;                       // 이 화면엔 아직 아무것도 바꾸지 않았다
+    if (!LIVE_OK || !enSnap) return false;
+    suspended = true; deferred = false;
+    try { mo.disconnect(); } catch (e) {}
+    if (scanIv) { clearInterval(scanIv); scanIv = null; }
+    if (scanTimer) { clearTimeout(scanTimer); scanTimer = null; }
+    var ok = true;
+    enSnap.forEach(function (st, g) { for (var loc in st) { try { rawMerge(g).call(g, loc, st[loc]); } catch (e) { ok = false; } } });
+    var n = domRestore();
+    dirty = false;                                  // 되돌렸으니 라우트 변경 때 '옵트아웃 새로고침'을 걸지 않는다
+    document.documentElement.setAttribute('lang', 'en');
+    log('즉시 전환 → English', 'DOM ' + n, ok ? '' : '(일부 catalog 실패)');
+    return ok;
+  }
+  function liveKo() {
+    if (!LIVE_OK) return false;
+    if (!booted) { suspended = false; boot(); return true; }       // English 로 열었던 화면 — 사전을 받아(캐시) 적용
+    if (!core) return false;
+    hostDone = false; setupHost();
+    for (var i = 0; i < mergedList.length; i++) { var x = mergedList[i]; if (x.tag !== 'host') mergeInto(x.g, x.m, x.tag); }
+    resume();
+    scanNow();
+    log('즉시 전환 → 한국어');
+    return true;
+  }
   function langSet(to) {
     var cur = langScope(); if (!cur) return;
     if ((to === 'en') === excluded()) return;
     var p = langPrefs(); p[cur] = to;
     try { localStorage.setItem(LANG_KEY, JSON.stringify(p)); } catch (e) {}
     try { sessionStorage.removeItem(RELOAD_KEY); } catch (e) {}
-    location.reload();
+    var live = false;
+    if (lsGet('hcKoLive') !== '0') { try { live = to === 'en' ? liveEn() : liveKo(); } catch (e) { live = false; } }
+    if (!live) { location.reload(); return; }
+    try { var b0 = document.getElementById('hc-lang-toggle'); if (b0) b0.removeAttribute('data-state'); langUi(); pgApply(); } catch (e) {}
   }
   function langUi() {
     try {
