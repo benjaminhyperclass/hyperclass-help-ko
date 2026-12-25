@@ -13,6 +13,7 @@
 // v0.7.0(2026-12-03): 설정 → 이메일 서비스(전용 도메인·도메인 구성·SMTP·블랙리스트 등, ghl-isv-app-prod) 앱 키 isv 추가
 //       (벤자민 캡처 '이메일 서비스 → 도메인 구성' 영어). 루트 /assets/ 를 쓰고 없는 파일은 진짜 404(실측) → ASSET_APPS 끝에 넣는다.
 // v0.8.0(2026-12-03): 마케팅 → 제휴 관리자(client-app-affiliate-manager) 앱 키 afm 추가 — 루트 /assets/, 없는 파일 404(실측).
+// v0.10.0(2026-12-16): 모바일 앱(mobile-whitelabel-customizer, Flutter) mwc — 대시보드에서 배포, 저장소는 2026-12-25 맞춤. <base href> 를 접두어로 바꿔 루트 /assets/ 를 쓰지 않음.
 // v0.9.0(2026-12-04): 설정 → 캘린더(calendar-app) cal, 설정 → 대화 제공업체(client-app-crm-conversations) conv 추가 — 둘 다 루트 /assets/, 없는 파일 404(실측).
 const APPS = {
   wf: 'https://client-app-automation-workflows.leadconnectorhq.com',
@@ -24,6 +25,7 @@ const APPS = {
   afm: 'https://client-app-affiliate-manager.leadconnectorhq.com', // v0.8.0(2026-12-03): 마케팅 → 제휴 관리자
   cal: 'https://calendar-app.leadconnectorhq.com', // v0.9.0(2026-12-04): 설정 → 캘린더
   conv: 'https://client-app-crm-conversations.leadconnectorhq.com', // v0.9.0(2026-12-04): 설정 → 대화 제공업체
+  mwc: 'https://mobile-whitelabel-customizer.leadconnectorhq.com', // v0.10.0(2026-12-16 대시보드 배포, 저장소 반영 2026-12-25): 모바일 앱(Flutter)
 };
 const ASSET_APPS = ['wf', 'crm', 'vibe', 'fsb', 'isv', 'afm', 'cal', 'conv']; // /assets/* 대체 순서 대상(루트 /assets/ 를 쓰는 앱만)
 const OFF = false; // 즉시 끄기: true 로 바꾸고 배포하면 모든 요청 404
