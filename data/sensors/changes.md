@@ -1343,3 +1343,6 @@
 - `wordpressApp` 2606 → 2618
 - `yextApp` 2605 → 2618
 
+## 2026-12-27 22:30 UTC — main 2431 → 2431 · manifest 2431.9020 → 2431.9021
+- `marketplaceApp` 230 → 232
+

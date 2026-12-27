@@ -1,5 +1,5 @@
 {
- "manifestVersion": "2431.9020",
+ "manifestVersion": "2431.9021",
  "mainAppVersion": "2431",
  "federatedApps": {
   "reputationApp": "https://appcdn.leadconnectorhq.com/revex/reputation/2617/remoteEntry.js?nocache=true",
@@ -29,7 +29,7 @@
   "storeWidgetApp": "https://appcdn.leadconnectorhq.com/leadgen/store-widgets/74/remoteEntry.js?nocache=true",
   "ecommerceApp": "https://appcdn.leadconnectorhq.com/leadgen/ecommerce/65/remoteEntry.js?nocach",
   "aiEmployeesApp": "https://appcdn.leadconnectorhq.com/crm/ai-employees/3288/remoteEntry.js?nocache=true",
-  "marketplaceApp": "https://appcdn.leadconnectorhq.com/marketplace/marketplace/230/remoteEntry.js?nocache=true",
+  "marketplaceApp": "https://appcdn.leadconnectorhq.com/marketplace/marketplace/232/remoteEntry.js?nocache=true",
   "powerDialerApp": "https://appcdn.leadconnectorhq.com/revex/power-dialer/2603/remoteEntry.js?nocache=true",
   "appointmentModalApp": "https://appcdn.leadconnectorhq.com/automation/appointment-modal/733/remoteEntry.js?nocache=true",
   "mediaEditorApp": "https://appcdn.leadconnectorhq.com/leadgen/MediaEditor/194/remoteEntry.js?nocache=true",
