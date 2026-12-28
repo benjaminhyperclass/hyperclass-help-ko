@@ -1353,3 +1353,35 @@
 - `meetingsApp` 2566 → 2620
 - `vibeEditorApp` 462 → 467
 
+## 2026-12-28 22:46 UTC — main 2438 → 2447 · manifest 2438.9031 → 2447.9072
+- `affiliateDashboardApp` 2613 → 2626
+- `agencyDashboardApp` 2516 → 2628
+- `appointmentModalApp` 733 → 738
+- `calendarMeetingsApp` 730 → 737
+- `communitiesApp` 2398 → 2630
+- `contactsHighriseApp` 3422 → 3431
+- `conversationsUtilitiesApp` 3418 → 3434
+- `conversationsV2App` 3432 → 3434
+- `copilotApp` 1167 → 1172
+- `countdownTimerApp` 38 → 39
+- `emailHomeV2App` 466 → 468
+- `emailSequenceApp` 456 → 468
+- `integrationsApp` 231 → 235
+- `labsApp` 2594 → 2627
+- `lcEmailApp` 2604 → 2635
+- `locationsApp` 2616 → 2623
+- `marketplaceApp` 232 → 236
+- `meetingsApp` 2620 → 2624
+- `paymentsApp` 426 → 447
+- `phoneIntegrationApp` 2615 → 2629
+- `resellingApp` 2507 → 2628
+- `restaurantsApp` 3420 → 3433
+- `saasApp` 2590 → 2628
+- `snapshotsApp` 2591 → 2625
+- `socialPlannerApp` 409 → 410
+- `superagentsApp` 1130 → 1170
+- `switchyardApp` 65 → 67
+- `visibilityAiApp` 2618 → 2633
+- `voiceAiApp` 1164 → 1169
+- `yextApp` 2618 → 2633
+
