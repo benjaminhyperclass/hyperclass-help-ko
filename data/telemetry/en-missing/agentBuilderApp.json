@@ -2239,6 +2239,7 @@
  "conversationAI.actions.triggerWorkflow.validation.triggerConditionRequired": "Trigger condition is required.",
  "conversationAI.actions.triggerWorkflow.validation.workflowRequired": "Workflow is required.",
  "conversationAI.actions.triggerWorkflow.workflowTriggerDescription": "This workflow will be triggered once the below condition is satisfied",
+ "conversationAI.actions.webSearch.advanced": "Deep search",
  "conversationAI.actions.webSearch.advancedHelp": "Reads more sources and checks them more carefully before answering. Slower, and costs more per search.",
  "conversationAI.actions.webSearch.beta": "Beta",
  "conversationAI.actions.webSearch.errors.name": "Name must be 3 to 50 characters",

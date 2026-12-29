@@ -1,19 +1,44 @@
 {
-  "date": "2026-12-27",
-  "generated": "2026-12-28T06:17:32Z",
-  "koRatio": 0.934,
+  "date": "2026-12-28",
+  "generated": "2026-12-29T07:00:42Z",
+  "koRatio": 0.94,
   "edge": {
-    "n": 22,
-    "p50": 2216,
-    "p90": 2444,
+    "n": 32,
+    "p50": 2103,
+    "p90": 2358,
     "gate": 0
   },
   "top": [
     {
+      "ns": "socialPlannerApp",
+      "exposures": 68,
+      "en": 591,
+      "total": 3985,
+      "samples": [
+        "common.linkedin",
+        "common.youtube",
+        "common.csv",
+        "common.close",
+        "common.pageTitle",
+        "common.delete"
+      ]
+    },
+    {
+      "ns": "conversationsV2App",
+      "exposures": 2,
+      "en": 3153,
+      "total": 3329,
+      "samples": [
+        "activity.activityDetailsModal.activityData",
+        "activity.activityDetailsModal.title",
+        "activity.activityDetailsModal.errorMessage"
+      ]
+    },
+    {
       "ns": "common",
-      "exposures": 64,
-      "en": 62,
-      "total": 2454,
+      "exposures": 68,
+      "en": 68,
+      "total": 2460,
       "samples": [
         "misc.esc",
         "misc.sms",
@@ -22,7 +47,7 @@
     },
     {
       "ns": "agency",
-      "exposures": 64,
+      "exposures": 68,
       "en": 60,
       "total": 660,
       "samples": [
@@ -33,7 +58,7 @@
     },
     {
       "ns": "integrationsApp",
-      "exposures": 64,
+      "exposures": 68,
       "en": 48,
       "total": 839,
       "samples": [
@@ -44,21 +69,18 @@
     },
     {
       "ns": "clientPortalBuilder",
-      "exposures": 64,
+      "exposures": 66,
       "en": 47,
       "total": 1450,
       "samples": [
         "brandedApp.appLive.appStore.text",
         "brandedApp.appLive.playStore.text",
-        "brandedApp.index.playStore",
-        "dashboardModal.headers.contactHeader",
-        "dashboardModal.headers.modalPageNoCheckedGenerate",
-        "dashboardModal.headers.sendGenerateModalButton"
+        "brandedApp.index.playStore"
       ]
     },
     {
       "ns": "reportingApp",
-      "exposures": 61,
+      "exposures": 65,
       "en": 45,
       "total": 2861,
       "samples": [
@@ -68,19 +90,8 @@
       ]
     },
     {
-      "ns": "powerDialerApp",
-      "exposures": 54,
-      "en": 42,
-      "total": 628,
-      "samples": [
-        "multiLine.chip.onHold",
-        "multiLine.chip.voicemail",
-        "multiLine.chip.callEnded"
-      ]
-    },
-    {
       "ns": "adPublishingApp",
-      "exposures": 64,
+      "exposures": 68,
       "en": 30,
       "total": 3018,
       "samples": [
@@ -90,33 +101,8 @@
       ]
     },
     {
-      "ns": "socialPlannerApp",
-      "exposures": 64,
-      "en": 28,
-      "total": 3407,
-      "samples": [
-        "common.linkedin",
-        "common.youtube",
-        "common.csv"
-      ]
-    },
-    {
-      "ns": "agentLogsApp",
-      "exposures": 63,
-      "en": 27,
-      "total": 1363,
-      "samples": [
-        "agentLogs.spanLabels.stepTypes.llm_node",
-        "agentLogs.logDetail.inspect.latencyValue",
-        "agentLogs.logDetail.units.milliseconds",
-        "agentLogs.metrics.layout.delete",
-        "agentLogs.spanLabels.tools.searchWeb",
-        "agentLogs.spanLabels.tools.readPage"
-      ]
-    },
-    {
       "ns": "campaign",
-      "exposures": 64,
+      "exposures": 68,
       "en": 23,
       "total": 803,
       "samples": [
@@ -127,7 +113,7 @@
     },
     {
       "ns": "ghlEmailBuilderCommon",
-      "exposures": 64,
+      "exposures": 68,
       "en": 23,
       "total": 4102,
       "samples": [
@@ -137,20 +123,178 @@
       ]
     },
     {
+      "ns": "powerDialerApp",
+      "exposures": 35,
+      "en": 42,
+      "total": 628,
+      "samples": [
+        "transfer.deviceSip",
+        "dialerErrors.transferFailed",
+        "dialerErrors.transferCountryRestricted",
+        "multiLine.chip.onHold",
+        "multiLine.chip.voicemail",
+        "multiLine.chip.callEnded"
+      ]
+    },
+    {
       "ns": "copilot",
-      "exposures": 64,
+      "exposures": 68,
       "en": 21,
       "total": 910,
       "samples": [
         "chat.intentAgent",
         "agentIntegrationsTable.delete",
         "askAi.welcome.brandVoices.honestTooth",
+        "askAi.chat.mermaid.label",
         "askAi.launchpad.setupCard.eyebrowComplete"
       ]
     },
     {
+      "ns": "copilotApp",
+      "exposures": 68,
+      "en": 19,
+      "total": 3256,
+      "samples": [
+        "copilot.chat.intentAgent",
+        "copilot.askAi.welcome.brandVoices.honestTooth",
+        "copilot.askAi.chat.mermaid.label"
+      ]
+    },
+    {
+      "ns": "agentStudioApp",
+      "exposures": 68,
+      "en": 19,
+      "total": 2172,
+      "samples": [
+        "agentManagement.deleteConfirmModal.versionName",
+        "graphBuilder.formFields.itemDefinition.typeOptions.json",
+        "graphBuilder.edgeEditModal.valueTypes.json"
+      ]
+    },
+    {
+      "ns": "conversationsUtilitiesApp",
+      "exposures": 68,
+      "en": 16,
+      "total": 921,
+      "samples": [
+        "manualActions.sms",
+        "snippets.enterCtaUrl",
+        "snippets.rcs"
+      ]
+    },
+    {
+      "ns": "productsApp",
+      "exposures": 68,
+      "en": 15,
+      "total": 977,
+      "samples": [
+        "bulkEdit.fieldManagement.groups.seo",
+        "common.americanExpress",
+        "common.authorizeNet"
+      ]
+    },
+    {
+      "ns": "crmObjectsSettingsApp",
+      "exposures": 68,
+      "en": 14,
+      "total": 1804,
+      "samples": [
+        "manageTags.tagDescriptionCount",
+        "restoreContacts.typeDeletePlaceholder",
+        "customFields.fieldTypes.url"
+      ]
+    },
+    {
+      "ns": "contactsApp",
+      "exposures": 68,
+      "en": 13,
+      "total": 973,
+      "samples": [
+        "filters.attributionMediumOptions.api",
+        "filters.attributionMediumOptions.facebook",
+        "filters.attributionMediumOptions.google"
+      ]
+    },
+    {
+      "ns": "login",
+      "exposures": 68,
+      "en": 12,
+      "total": 66,
+      "samples": [
+        "passkey.signIn",
+        "passkey.errors.notUsed.title",
+        "passkey.errors.notUsed.detail"
+      ]
+    },
+    {
+      "ns": "mediaCenterApp",
+      "exposures": 68,
+      "en": 11,
+      "total": 603,
+      "samples": [
+        "common.canva",
+        "common.canvaConnected",
+        "common.googleDrive"
+      ]
+    },
+    {
+      "ns": "conversations",
+      "exposures": 68,
+      "en": 10,
+      "total": 548,
+      "samples": [
+        "send.sms.errors.genericError",
+        "send.email.errors.genericError",
+        "email.facebook"
+      ]
+    },
+    {
+      "ns": "fpDebugger",
+      "exposures": 68,
+      "en": 8,
+      "total": 115,
+      "samples": [
+        "checks.locationAll",
+        "checks.locationAny",
+        "checks.scopesAll"
+      ]
+    },
+    {
+      "ns": "agentLogsApp",
+      "exposures": 68,
+      "en": 8,
+      "total": 1335,
+      "samples": [
+        "agentLogs.spanLabels.stepTypes.llm_node",
+        "agentLogs.logDetail.inspect.latencyValue",
+        "agentLogs.logDetail.units.milliseconds"
+      ]
+    },
+    {
+      "ns": "usersMicroApp",
+      "exposures": 68,
+      "en": 8,
+      "total": 1054,
+      "samples": [
+        "auditLogs.saas",
+        "auditLogs.stripe",
+        "notifications.list.filters.emailPlaceholder"
+      ]
+    },
+    {
+      "ns": "reselling",
+      "exposures": 65,
+      "en": 7,
+      "total": 613,
+      "samples": [
+        "agencyResellingPage.common.coreServicesIframeTitle",
+        "paymentPage.cvv",
+        "paymentPage.alt.visacard"
+      ]
+    },
+    {
       "ns": "funnelWebsiteApp",
-      "exposures": 26,
+      "exposures": 9,
       "en": 47,
       "total": 1006,
       "samples": [
@@ -162,162 +306,19 @@
       ]
     },
     {
-      "ns": "copilotApp",
-      "exposures": 64,
-      "en": 19,
-      "total": 3256,
+      "ns": "calendarComponentsApp",
+      "exposures": 2,
+      "en": 199,
+      "total": 797,
       "samples": [
-        "copilot.chat.intentAgent",
-        "copilot.askAi.welcome.brandVoices.honestTooth",
-        "copilot.askAi.chat.mermaid.label"
-      ]
-    },
-    {
-      "ns": "agentStudioApp",
-      "exposures": 64,
-      "en": 19,
-      "total": 2172,
-      "samples": [
-        "agentManagement.deleteConfirmModal.versionName",
-        "graphBuilder.formFields.itemDefinition.typeOptions.json",
-        "graphBuilder.edgeEditModal.valueTypes.json"
-      ]
-    },
-    {
-      "ns": "conversationsUtilitiesApp",
-      "exposures": 64,
-      "en": 16,
-      "total": 921,
-      "samples": [
-        "manualActions.sms",
-        "snippets.enterCtaUrl",
-        "snippets.rcs"
-      ]
-    },
-    {
-      "ns": "productsApp",
-      "exposures": 64,
-      "en": 15,
-      "total": 977,
-      "samples": [
-        "bulkEdit.fieldManagement.groups.seo",
-        "common.americanExpress",
-        "common.authorizeNet"
-      ]
-    },
-    {
-      "ns": "crmObjectsSettingsApp",
-      "exposures": 64,
-      "en": 14,
-      "total": 1804,
-      "samples": [
-        "manageTags.tagDescriptionCount",
-        "restoreContacts.typeDeletePlaceholder",
-        "customFields.fieldTypes.url"
-      ]
-    },
-    {
-      "ns": "agentBuilderApp",
-      "exposures": 3,
-      "en": 281,
-      "total": 5635,
-      "samples": [
-        "actions.labels.url",
-        "agentDetails.advanced.transcriptionSettings.pronunciationDictionary.formatCmu",
-        "agentDetails.advanced.transcriptionSettings.pronunciationDictionary.formatIpa"
-      ]
-    },
-    {
-      "ns": "contactsApp",
-      "exposures": 64,
-      "en": 13,
-      "total": 973,
-      "samples": [
-        "filters.attributionMediumOptions.api",
-        "filters.attributionMediumOptions.facebook",
-        "filters.attributionMediumOptions.google"
-      ]
-    },
-    {
-      "ns": "login",
-      "exposures": 64,
-      "en": 12,
-      "total": 66,
-      "samples": [
-        "passkey.signIn",
-        "passkey.errors.notUsed.title",
-        "passkey.errors.notUsed.detail"
-      ]
-    },
-    {
-      "ns": "mediaCenterApp",
-      "exposures": 64,
-      "en": 11,
-      "total": 603,
-      "samples": [
-        "common.canva",
-        "common.canvaConnected",
-        "common.googleDrive"
-      ]
-    },
-    {
-      "ns": "conversations",
-      "exposures": 64,
-      "en": 10,
-      "total": 548,
-      "samples": [
-        "send.sms.errors.genericError",
-        "send.email.errors.genericError",
-        "email.facebook"
-      ]
-    },
-    {
-      "ns": "fpDebugger",
-      "exposures": 64,
-      "en": 8,
-      "total": 115,
-      "samples": [
-        "checks.locationAll",
-        "checks.locationAny",
-        "checks.scopesAll"
-      ]
-    },
-    {
-      "ns": "usersMicroApp",
-      "exposures": 64,
-      "en": 8,
-      "total": 1054,
-      "samples": [
-        "auditLogs.saas",
-        "auditLogs.stripe",
-        "notifications.list.filters.emailPlaceholder"
-      ]
-    },
-    {
-      "ns": "reselling",
-      "exposures": 57,
-      "en": 7,
-      "total": 613,
-      "samples": [
-        "agencyResellingPage.common.coreServicesIframeTitle",
-        "paymentPage.cvv",
-        "paymentPage.alt.visacard"
-      ]
-    },
-    {
-      "ns": "domainResellingApp",
-      "exposures": 7,
-      "en": 31,
-      "total": 690,
-      "samples": [
-        "transferOut.cfTransfer.accountIdPlaceholder",
-        "ttl",
-        "delete"
+        "calendarAI.agentProgress.fieldServicesOps",
+        "calendarAI.agentic.draftCard.location.googleMeet",
+        "calendarAI.agentic.draftCard.location.zoom"
       ]
     },
     {
       "ns": "smartList",
-      "exposures": 34,
+      "exposures": 57,
       "en": 6,
       "total": 668,
       "samples": [
@@ -327,19 +328,8 @@
       ]
     },
     {
-      "ns": "aiEmployeesApp",
-      "exposures": 2,
-      "en": 44,
-      "total": 2657,
-      "samples": [
-        "aiEmployee.modal.paymentWall.tosPromo",
-        "aiEmployee.modal.paymentWall.productCost",
-        "aiValueLandingPage.call.contactName"
-      ]
-    },
-    {
       "ns": "brandBoardsApp",
-      "exposures": 10,
+      "exposures": 34,
       "en": 6,
       "total": 4442,
       "samples": [
@@ -349,14 +339,25 @@
       ]
     },
     {
-      "ns": "onboardingApp",
+      "ns": "domainResellingApp",
       "exposures": 1,
-      "en": 22,
-      "total": 4517,
+      "en": 31,
+      "total": 690,
       "samples": [
-        "onboardingSteps.setPhone.addPhoneTitle",
-        "onboardingSteps.setPhone.phoneNumber",
-        "onboardingSteps.setPhone.addPhoneSubtitle"
+        "transferOut.cfTransfer.accountIdPlaceholder",
+        "ttl",
+        "delete"
+      ]
+    },
+    {
+      "ns": "contactsHighriseApp",
+      "exposures": 2,
+      "en": 11,
+      "total": 555,
+      "samples": [
+        "fileUpload.savedButUploadFailed",
+        "urlInput.placeholder",
+        "DnDChannels.outgoing"
       ]
     },
     {
@@ -371,14 +372,14 @@
       ]
     },
     {
-      "ns": "customField",
+      "ns": "countdownTimerApp",
       "exposures": 1,
-      "en": 9,
-      "total": 155,
+      "en": 6,
+      "total": 492,
       "samples": [
-        "allFieldsTab.bulkAction.delete",
-        "createFieldModal.fileTypes.csv",
-        "createFieldModal.fileTypes.doc"
+        "customVariables.pdfLink",
+        "customVariables.otp",
+        "customVariables.pdfUrl"
       ]
     }
   ],
