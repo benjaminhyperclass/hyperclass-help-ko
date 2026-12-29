@@ -1385,3 +1385,16 @@
 - `voiceAiApp` 1164 → 1169
 - `yextApp` 2618 → 2633
 
+## 2026-12-29 07:28 UTC — main 2447 → 2449 · manifest 2447.9072 → 2449.9082
+- `companyApp` 2404 → 2631
+- `conversationsUtilitiesApp` 3434 → 3438
+- `conversationsV2App` 3434 → 3438
+- `emailBuilderMfaApp` 465 → 469
+- `integrationsApp` 235 → 238
+- `knowledgeBaseApp` 1065 → 1173
+- `locationBillingApp` 2574 → 2639
+- `locationsApp` 2623 → 2639
+- `saasApp` 2628 → 2639
+- `superagentsApp` 1170 → 1171
+- `switchyardApp` 67 → 70
+
