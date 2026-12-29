@@ -1398,3 +1398,39 @@
 - `superagentsApp` 1170 → 1171
 - `switchyardApp` 67 → 70
 
+## 2026-12-29 20:13 UTC — main 2449 → 2458 · manifest 2449.9082 → 2458.9125
+- `actionsPlatformApp` 1167 → 1179
+- `adPublishingApp` 153 → 156
+- `affiliateDashboardApp` 2626 → 2645
+- `agencyDashboardApp` 2628 → 2638
+- `agentBuilderApp` 1168 → 1174
+- `bladePlatformApp` 98 → 100
+- `brandBoardsApp` 52 → 53
+- `contactsApp` 3415 → 3435
+- `contactsHighriseApp` 3431 → 3441
+- `conversationsV2App` 3438 → 3440
+- `copilotApp` 1172 → 1180
+- `crmObjectsSettingsApp` 3429 → 3435
+- `customObjectsApp` 3417 → 3436
+- `domainResellingApp` 267 → 272
+- `fieldServicesApp` 732 → 741
+- `integrationsApp` 238 → 240
+- `layoutBuilderMfaApp` 11 → 12
+- `layoutListMfaApp` 11 → 12
+- `marketplaceApp` 236 → 239
+- `mediaCenterApp` 200 → 202
+- `mediaEditorApp` 194 → 202
+- `opportunitiesApp` 3417 → 3436
+- `phoneIntegrationApp` 2629 → 2640
+- `powerDialerApp` 2603 → 2636
+- `reportingApp` 346 → 347
+- `restaurantsApp` 3433 → 3445
+- `seoApp` 102 → 103
+- `snapshotsApp` 2625 → 2644
+- `socialPlannerApp` 410 → 412
+- `superagentsApp` 1171 → 1177
+- `switchyardApp` 70 → 71
+- `templateLibraryApp` 193 → 194
+- `usersApp` 3395 → 3437
+- `voiceAiApp` 1169 → 1178
+
