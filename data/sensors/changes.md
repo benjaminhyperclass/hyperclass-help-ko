@@ -1449,3 +1449,44 @@
 - `visibilityAiApp` 2633 → 2647
 - `yextApp` 2633 → 2647
 
+## 2026-12-30 19:45 UTC — main 2460 → 2468 · manifest 2460.9139 → 2468.9199
+- `actionsPlatformApp` 1179 → 1184
+- `adPublishingApp` 156 → 158
+- `affiliateManagerApp` 24 → 25
+- `agentHealthApp` 1033 → 1189
+- `appointmentModalApp` 742 → 747
+- `bladePlatformApp` 102 → 104
+- `calendarComponentsApp` 715 → 745
+- `contactsHighriseApp` 3450 → 3459
+- `conversationsV2App` 3440 → 3461
+- `copilotApp` 1180 → 1190
+- `crmObjectsSettingsApp` 3435 → 3451
+- `customObjectsApp` 3450 → 3454
+- `estimatesApp` 446 → 450
+- `eventsManagementApp` 3416 → 3449
+- `fieldServicesApp` 741 → 748
+- `implementationExpertsMfaApp` 984 → 1185
+- `invoicesApp` 446 → 449
+- `launchpadApp` 257 → 259
+- `leadconnectorIntegrationsApp` 3217 → 3453
+- `marketplaceApp` 243 → 245
+- `onboardingApp` 255 → 259
+- `paymentsApp` 447 → 448
+- `phoneIntegrationApp` 2641 → 2657
+- `platformBillingApp` 92 → 93
+- `powerDialerApp` 2636 → 2657
+- `reportingApp` 348 → 349
+- `reputationApp` 2617 → 2655
+- `reputationBuilderApp` 2617 → 2655
+- `reputationWidgetsApp` 2608 → 2655
+- `resellingApp` 2628 → 2657
+- `restaurantsApp` 3445 → 3464
+- `saasApp` 2639 → 2648
+- `socialPlannerApp` 412 → 414
+- `superagentsApp` 1177 → 1186
+- `switchyardApp` 71 → 73
+- `templateLibraryApp` 194 → 195
+- `ticketingApp` 3391 → 3455
+- `usersApp` 3437 → 3457
+- `wordpressApp` 2618 → 2658
+
