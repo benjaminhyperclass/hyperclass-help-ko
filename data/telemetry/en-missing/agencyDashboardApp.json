@@ -186,5 +186,13 @@
  "agencyDashboard.summary.totalCustomers": "Total Customers",
  "agencyDashboard.summary.totalCustomersTT": "Total number of active customers in your account",
  "agencyDashboard.summary.totalRevenue": "Total Revenue Last Month",
- "agencyDashboard.summary.totalRevenueLastMonthTT": "Total revenue your business generated in the previous month"
+ "agencyDashboard.summary.totalRevenueLastMonthTT": "Total revenue your business generated in the previous month",
+ "agencyDashboard.whatsappTrial.action": "Add WhatsApp",
+ "agencyDashboard.whatsappTrial.bannerBody": "Add WhatsApp to a sub-account that hasn't had it and your agency pays $0 for the first {days} days, then ${price}/month. {expiry}.",
+ "agencyDashboard.whatsappTrial.bannerTitle": "Try WhatsApp free for {days} days on every sub-account",
+ "agencyDashboard.whatsappTrial.expiryDays": "Offer expires in {days} days ({date})",
+ "agencyDashboard.whatsappTrial.expiryHours": "Expires in {hours} hours ({date})",
+ "agencyDashboard.whatsappTrial.expiryOneDay": "Offer expires in 1 day ({date})",
+ "agencyDashboard.whatsappTrial.expiryOneHour": "Expires in 1 hour ({date})",
+ "agencyDashboard.whatsappTrial.expiryToday": "Offer expires today ({date})"
 }

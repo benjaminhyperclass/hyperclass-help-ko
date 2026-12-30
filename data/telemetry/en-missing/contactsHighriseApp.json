@@ -302,6 +302,7 @@
  "viewBuilder.moduleLabels.agentLogs": "Agent Logs",
  "viewBuilder.moduleLabels.appointments": "Appointments",
  "viewBuilder.moduleLabels.associations": "Associations",
+ "viewBuilder.moduleLabels.fieldServices": "Field Services",
  "viewBuilder.moduleLabels.notes": "Notes",
  "viewBuilder.moduleLabels.tasks": "Tasks",
  "viewBuilder.modules": "Modules",
