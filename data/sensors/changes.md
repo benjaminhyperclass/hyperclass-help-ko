@@ -1434,3 +1434,18 @@
 - `usersApp` 3395 → 3437
 - `voiceAiApp` 1169 → 1178
 
+## 2026-12-30 06:54 UTC — main 2458 → 2460 · manifest 2458.9125 → 2460.9139
+- `appointmentModalApp` 738 → 742
+- `bladePlatformApp` 100 → 102
+- `calendarMeetingsApp` 737 → 739
+- `contactsApp` 3435 → 3450
+- `contactsHighriseApp` 3441 → 3450
+- `customObjectsApp` 3436 → 3450
+- `marketplaceApp` 239 → 243
+- `opportunitiesApp` 3436 → 3450
+- `phoneIntegrationApp` 2640 → 2641
+- `reportingApp` 347 → 348
+- `tasksApp` 3417 → 3443
+- `visibilityAiApp` 2633 → 2647
+- `yextApp` 2633 → 2647
+
