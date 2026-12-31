@@ -1499,3 +1499,29 @@
 - `opportunitiesApp` 3450 → 3462
 - `tasksApp` 3443 → 3462
 
+## 2026-12-31 20:00 UTC — main 2469 → 2471 · manifest 2469.9205 → 2471.0
+- `affiliateManagerApp` 25 → 26
+- `agentBuilderApp` 1174 → 1194
+- `aiEmployeesApp` 3288 → 3469
+- `aiGrowthApp` 1157 → 1198
+- `bladePlatformApp` 104 → 107
+- `bulkActionsApp` 3375 → 3469
+- `calendarMeetingsApp` 739 → 754
+- `contactsHighriseApp` 3459 → 3465
+- `conversationsV2App` 3461 → 3470
+- `customObjectsApp` 3462 → 3466
+- `domainConnectApp` 267 → 273
+- `emailBuilderMfaApp` 469 → 470
+- `emailHomeV2App` 468 → 470
+- `fieldServicesApp` 751 → 753
+- `implementationExpertsMfaApp` 1185 → 1196
+- `membershipApp` 2584 → 2660
+- `opportunitiesApp` 3462 → 3468
+- `platformBillingApp` 93 → 94
+- `resellingApp` 2657 → 2662
+- `securitySettingsApp` 38 → 40
+- `vibeEditorApp` 467 → 470
+- `visibilityAiApp` 2647 → 2661
+- `voiceAiApp` 1178 → 1192
+- `yextApp` 2647 → 2661
+
