@@ -35,24 +35,28 @@
 연락처를 만들 때 보이는 필드는 계정 설정에 따라 다를 수 있어요. 필드가 더 필요하면 계정에 설정된 커스텀 필드를 사용하세요.
 {% endhint %}
 
-1. 왼쪽 메뉴에서 **연락처 > 스마트 리스트**로 이동하세요.
-2. + **연락처 추가**를 클릭하세요.
+1. 왼쪽 메뉴에서 **CRM > 연락처 > Smart Lists**(스마트 리스트)로 이동하세요.
 
-   ![연락처 추가 버튼](https://jumpshare.com/share/4oC6X6thrMSY3rbKFCNg+/Screen+Shot+2026-07-02+at+19.19.57.png)
+   ![왼쪽 메뉴에서 CRM, 연락처, Smart Lists를 차례로 여는 화면](../assets/create-and-manage-contacts/01-crm-menu.png)
+
+   왼쪽 메뉴에 **CRM**이 없고 **연락처**가 바로 보이는 계정이라면 **연락처**를 클릭하세요.
+2. 화면 오른쪽 위의 **연락처 추가** 아이콘(사람 모양에 + 표시)을 클릭하세요.
+
+   ![오른쪽 위의 연락처 추가 아이콘](../assets/create-and-manage-contacts/02-add-contact-button.png)
 3. 연락처 정보를 입력하세요. 예를 들면 다음과 같아요.
 
-   1. **First name**(이름)
-   2. **Last name**(성)
-   3. **이메일 주소**
+   1. **이름**(필수)
+   2. **성**
+   3. **이메일**
    4. **전화번호**
    5. 필요한 경우 그 밖에 사용할 수 있는 필드
-4. 새 연락처를 추가할 때 어떤 필드가 보일지 정하려면 **Customise Form**(폼 사용자 지정) 버튼을 클릭하세요.
+4. 새 연락처를 추가할 때 어떤 필드가 보일지 정하려면 창 오른쪽 위의 **폼 사용자 지정** 버튼을 클릭하세요.
 
-   ![Customise Form 버튼](https://jumpshare.com/share/yzJcua2kJA7ieSVMwS0f+/Screen+Shot+2026-07-02+at+19.26.59.png)
+   ![연락처 추가 창의 폼 사용자 지정 버튼](../assets/create-and-manage-contacts/03-customize-form.png)
 5. 입력한 정보가 정확한지 확인하세요.
-6. **저장**을 클릭하면 연락처가 만들어져요.
+6. **저장**을 클릭하면 연락처가 만들어져요. 이어서 다른 연락처도 등록하려면 **저장 후 추가**를 클릭하세요.
 
-   ![연락처 저장 화면](https://jumpshare.com/share/TuoaWMki9y4HwVXnGmtg+/GIF+Recording+2026-07-02+at+19.25.01.gif)
+   ![연락처 정보를 입력하고 저장 버튼을 누르는 화면](../assets/create-and-manage-contacts/04-save-contact.png)
 
 ---
 
@@ -64,15 +68,15 @@
 연락처 정보가 바뀐 걸 알게 되면 바로 업데이트하세요. CRM을 정확하고 쓸모 있게 유지하는 데 도움이 돼요.
 {% endhint %}
 
-1. **연락처 > 스마트 리스트**로 이동하세요.
-2. **검색**으로 수정할 연락처를 찾거나 목록에서 선택하세요.
+1. 왼쪽 메뉴에서 **CRM > 연락처 > Smart Lists**(스마트 리스트)로 이동하세요.
+2. **연락처 검색**으로 수정할 연락처를 찾거나 목록에서 선택하세요.
 
-   ![수정할 연락처 검색 화면](https://jumpshare.com/share/MTFN3CVlxb8AXOYJQcgX+/Screen+Shot+2026-07-02+at+19.31.13.png)
+   ![연락처 검색 칸에 이름을 입력해 찾은 화면](../assets/create-and-manage-contacts/05-search-contact.png)
 3. **연락처 이름**을 클릭해 연락처 기록을 여세요.
-4. 필요한 연락처 정보를 수정하세요.
-5. 변경사항을 저장하세요.
+4. 고칠 항목을 클릭해 내용을 수정하세요.
+5. 아래쪽에 나타나는 **저장**을 클릭하세요.
 
-   ![연락처 편집 후 저장하는 화면](https://jumpshare.com/share/57qhxLaJkno3Xhjti4qp+/GIF+Recording+2026-07-02+at+20.10.59.gif)
+   ![연락처 세부 정보를 고치고 저장 버튼을 누르는 화면](../assets/create-and-manage-contacts/06-edit-contact.png)
 
 ---
 
@@ -83,20 +87,20 @@
 {% hint style="info" %}
 삭제한 연락처는 2개월 이내에 복원할 수 있어요.
 
-연락처를 삭제하면 해당 연락처의 대화, 메모, 기회, 작업, 예약, 수동 작업, 커뮤니티 그룹 소유자 정보도 함께 삭제돼요. 해당 연락처에 진행 중인 캠페인과 워크플로우도 중지돼요.
+연락처를 삭제하면 해당 연락처의 대화, 메모, 기회, 작업, 예약, 수동 액션, 커뮤니티 그룹 소유자 정보, 문서도 함께 삭제돼요. 해당 연락처에 진행 중인 캠페인과 워크플로우도 중지돼요.
 {% endhint %}
 
 연락처를 삭제하려면 다음 단계를 따르세요.
 
-1. **연락처 > 스마트 리스트**로 이동하세요.
+1. 왼쪽 메뉴에서 **CRM > 연락처 > Smart Lists**(스마트 리스트)로 이동하세요.
 
-   ![스마트 리스트 화면](https://jumpshare.com/share/7K1v5UZnBOpqW8fi5BQL+/Screen+Shot+2026-07-02+at+20.20.55.png)
-2. 삭제할 연락처 이름 왼쪽의 체크박스를 선택한 다음 **삭제** 버튼을 클릭하세요.
+   ![연락처 목록이 보이는 스마트 리스트 화면](../assets/create-and-manage-contacts/07-smart-lists.png)
+2. 삭제할 연락처 이름 왼쪽의 체크박스를 선택한 다음 목록 위의 **Delete**(삭제) 버튼을 클릭하세요.
 
-   ![연락처를 선택하고 삭제 버튼을 누르는 화면](https://jumpshare.com/share/PR52XjMp20Ywy5VXdqUw+/Screen+Shot+2026-07-02+at+20.23.25.png)
-3. 팝업 창에 `DELETE`를 입력해 확인한 다음 **삭제** 버튼을 클릭하세요.
+   ![연락처를 선택하고 Delete 버튼을 누르는 화면](../assets/create-and-manage-contacts/08-select-and-delete.png)
+3. 확인 창에 `DELETE` 또는 `삭제`를 입력한 다음 **Delete**(삭제) 버튼을 클릭하세요.
 
-   ![삭제 확인 팝업 창](https://jumpshare.com/share/6kMSylQYqUP4qWoCNZkg+/Screen+Shot+2026-07-02+at+20.25.55.png)
+   ![DELETE를 입력한 삭제 확인 창](../assets/create-and-manage-contacts/09-confirm-delete.png)
 
 ---
 

@@ -1,0 +1,50 @@
+{
+ "_meta": {
+  "about": "매뉴얼 이미지를 하이퍼클래스 한글 화면으로 바꾼 기록. 월간 번역으로 문서가 새로 써지면 이 표대로 다시 넣는다.",
+  "account": "SO9iNSQGVekffo4TUR9E (촬영용 시험 계정)",
+  "privacy": "사업자·개인정보는 가린 뒤에만 넣는다. 예시 연락처는 example.com · 010-0000-000X"
+ },
+ "pages": {
+  "docs/01-시작하기/기본-설정/getting-started-create-and-manage-contacts.md": {
+   "captured": "2027-01-01",
+   "images": [
+    {
+     "src": null,
+     "new": "../assets/create-and-manage-contacts/01-crm-menu.png"
+    },
+    {
+     "src": "https://jumpshare.com/share/4oC6X6thrMSY3rbKFCNg+/Screen+Shot+2026-07-02+at+19.19.57.png",
+     "new": "../assets/create-and-manage-contacts/02-add-contact-button.png"
+    },
+    {
+     "src": "https://jumpshare.com/share/yzJcua2kJA7ieSVMwS0f+/Screen+Shot+2026-07-02+at+19.26.59.png",
+     "new": "../assets/create-and-manage-contacts/03-customize-form.png"
+    },
+    {
+     "src": "https://jumpshare.com/share/TuoaWMki9y4HwVXnGmtg+/GIF+Recording+2026-07-02+at+19.25.01.gif",
+     "new": "../assets/create-and-manage-contacts/04-save-contact.png"
+    },
+    {
+     "src": "https://jumpshare.com/share/MTFN3CVlxb8AXOYJQcgX+/Screen+Shot+2026-07-02+at+19.31.13.png",
+     "new": "../assets/create-and-manage-contacts/05-search-contact.png"
+    },
+    {
+     "src": "https://jumpshare.com/share/57qhxLaJkno3Xhjti4qp+/GIF+Recording+2026-07-02+at+20.10.59.gif",
+     "new": "../assets/create-and-manage-contacts/06-edit-contact.png"
+    },
+    {
+     "src": "https://jumpshare.com/share/7K1v5UZnBOpqW8fi5BQL+/Screen+Shot+2026-07-02+at+20.20.55.png",
+     "new": "../assets/create-and-manage-contacts/07-smart-lists.png"
+    },
+    {
+     "src": "https://jumpshare.com/share/PR52XjMp20Ywy5VXdqUw+/Screen+Shot+2026-07-02+at+20.23.25.png",
+     "new": "../assets/create-and-manage-contacts/08-select-and-delete.png"
+    },
+    {
+     "src": "https://jumpshare.com/share/6kMSylQYqUP4qWoCNZkg+/Screen+Shot+2026-07-02+at+20.25.55.png",
+     "new": "../assets/create-and-manage-contacts/09-confirm-delete.png"
+    }
+   ]
+  }
+ }
+}
