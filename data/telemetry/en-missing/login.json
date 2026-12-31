@@ -1,5 +1,6 @@
 {
  "mailboxConfirm.confirming": "Connecting your mailbox...",
+ "mailboxConfirm.conflict": "This sub-account already has an email provider connected. Close this window and check your Help Desk email settings.",
  "mailboxConfirm.connected": "Your mailbox is connected. You can close this window.",
  "mailboxConfirm.expired": "This connection link has expired or was already used. Close this window and connect the mailbox again.",
  "mailboxConfirm.failed": "We could not connect your mailbox. Close this window and try again.",
