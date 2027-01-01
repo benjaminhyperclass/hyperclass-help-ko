@@ -536,3 +536,6 @@ superagentsApp(Managed Agents 빌더·목록·채팅 레이어)의 제품명 표
 - 랜딩: hyperclass.ai 하위 6쪽(upscale·support·개인정보·약관·환불·면책) 428문장, benjamin.consulting /ss. site-i18n v1.3.0 — 사전은 GitHub raw cdn 브랜치(jsDelivr @cdn 별칭 지연), 스크립트는 SHA 고정 주소로 머리말 코드에.
 - 개인정보처리방침의 'HighLevel Inc.'(국외 이전 수탁자)는 법정 고지라 원문 그대로 둠 — 벤자민 판단 필요.
 
+
+## [확정] 크리에이터 스튜디오 중계 — 2027-01-01
+- 키 구조가 큰 앱(1,949키)은 ifrApps 에 키 대신 영어 값으로 적는다(`__byValue`, 로더 v4.25.0). 로더가 앱의 영어 카탈로그를 훑어 한국어 트리를 만든다. 앱이 문구를 바꾸면 그 문구만 영어로 남는다.
