@@ -1,4 +1,5 @@
-/* Hyperclass 한글팩 — 메인 앱(GHL 화이트라벨) 로더 v4.24.0
+/* Hyperclass 한글팩 — 메인 앱(GHL 화이트라벨) 로더 v4.25.0
+ * v4.25.0: 크리에이터 스튜디오 — cs 중계(Worker v0.11.0) + 영어 값으로 적은 사전({__byValue}).
  * v4.24.0: 모바일 앱(Flutter) 한글화 — mwc 중계 + CanvasKit addText 번역(js/hc-ko-mwc.json), 부모 get-params 연결, English 화면은 상호만 가림.
  * v4.23.3: 즉시 한국어 복귀 때 역사전으로 바꾼 글자·속성을 원래 한국어로.
  * v4.23.2: 즉시 English 뒤 역사전으로 남은 한국어(표 머리글·페이지 넘김·메뉴 등 값을 간직한 곳) 되돌림 + 새 노드 감시.
@@ -326,7 +327,7 @@
   // API 는 게이트보다 먼저 정의한다. 게이트에 막혔을 때 __hcKoApp 이 undefined 이면
   // "로더를 안 붙였다" 와 "게이트에 막혔다" 를 콘솔에서 구분할 수 없다.
   var API = window.__hcKoApp = {
-    version: '4.24.0',
+    version: '4.25.0',
     status: function () {
       var s = JSON.parse(JSON.stringify(stats));
       s.rev = REV;
@@ -799,6 +800,16 @@
     }
     return r;
   }
+  // v4.25.0: 키 대신 영어 값으로 적은 사전({__byValue}) — 앱의 영어 카탈로그를 훑어 같은 꼴의 한국어 트리를 만든다(크리에이터 스튜디오).
+  function byValue(en, map) {
+    var r = {};
+    for (var k in en) {
+      var v = en[k];
+      if (typeof v === 'string') { if (Object.prototype.hasOwnProperty.call(map, v)) r[k] = map[v]; }
+      else if (v && typeof v === 'object' && !Array.isArray(v)) { var s = byValue(v, map); if (Object.keys(s).length) r[k] = s; }
+    }
+    return r;
+  }
   function handleIfrApp(el, app) {
     var n = attempts.get(app) || 0;
     if (n === -1 || n >= MAX_TRY) return;
@@ -807,6 +818,7 @@
     if (ifrDict === null) { loadIfrDict(); return; }   // 사전 도착 전 — 횟수 세지 않는다
     var fp = fingerprint(g);
     if (ifrDict[fp] && !merged.has(g)) {
+      if (ifrDict[fp].__byValue) ifrDict[fp] = byValue(catalogOf(g), ifrDict[fp].__byValue);   // 병합 전 영어로 한 번만 만든다
       var sel = IFR_TEXT[fp], d = el.ownerDocument;
       if (sel && d && d !== document) ifrTextPrep(d, g, ifrDict[fp], sel);   // 병합 전에 영어 값을 뜬다
       if (d && d !== document) ifrPhPrep(d, g, ifrDict[fp]);   // v4.21.35: 타자식 자리표시자 표(병합 전 영어)
@@ -1362,7 +1374,7 @@
   // 범위: 프로토타입 훅은 로드 때 건다(v4.21.24 — 로그인·에이전시 화면에서 들어온 탭도). 주소를 바꾸는 건 그때그때 ifrWanted()(허용 로케이션·IFR_LOCS)일 때만.
   // 안전: Worker 라우트는 fail-open 이라 Worker 가 없으면 /__ifr/… 가 메인 앱 원본으로 간다 → 헬스 헤더 확인 전·실패 시엔 원래 주소.
   // 끄기: localStorage.hcKoIfr='0'(이 브라우저) · Worker 라우트 삭제(전체 — 헬스 실패로 원래 주소) · 포인터 loader.next 되돌리기.
-  var IFR_HOSTS = { 'client-app-automation-workflows.leadconnectorhq.com': 'wf', 'client-app-crm-settings.leadconnectorhq.com': 'crm',
+  var IFR_HOSTS = { 'leadgen-creator-studio-prod.leadconnectorhq.com': 'cs', 'client-app-automation-workflows.leadconnectorhq.com': 'wf', 'client-app-crm-settings.leadconnectorhq.com': 'crm',
     'leadgen-vibe-ai-builder.leadconnectorhq.com': 'vibe',     // v4.21.17: AI 스튜디오(Worker v0.4.0)
     'leadgen-apps-form-survey-builder.leadconnectorhq.com': 'fsb',     // v4.21.20: 폼·설문·퀴즈 빌더(Worker v0.5.0)
     'prod.analyzemy.business': 'pro',                                    // v4.21.26: 잠재고객 발굴(Worker v0.6.0)
