@@ -14,6 +14,7 @@
 //       (벤자민 캡처 '이메일 서비스 → 도메인 구성' 영어). 루트 /assets/ 를 쓰고 없는 파일은 진짜 404(실측) → ASSET_APPS 끝에 넣는다.
 // v0.8.0(2026-12-03): 마케팅 → 제휴 관리자(client-app-affiliate-manager) 앱 키 afm 추가 — 루트 /assets/, 없는 파일 404(실측).
 // v0.10.0(2026-12-16): 모바일 앱(mobile-whitelabel-customizer, Flutter) mwc — 대시보드에서 배포, 저장소는 2026-12-25 맞춤. <base href> 를 접두어로 바꿔 루트 /assets/ 를 쓰지 않음.
+// v0.11.0(2027-01-01): 크리에이터 스튜디오(leadgen-creator-studio-prod) 앱 키 cs 추가 — 루트 /assets/, 없는 파일 404(실측).
 // v0.9.0(2026-12-04): 설정 → 캘린더(calendar-app) cal, 설정 → 대화 제공업체(client-app-crm-conversations) conv 추가 — 둘 다 루트 /assets/, 없는 파일 404(실측).
 const APPS = {
   wf: 'https://client-app-automation-workflows.leadconnectorhq.com',
@@ -26,8 +27,9 @@ const APPS = {
   cal: 'https://calendar-app.leadconnectorhq.com', // v0.9.0(2026-12-04): 설정 → 캘린더
   conv: 'https://client-app-crm-conversations.leadconnectorhq.com', // v0.9.0(2026-12-04): 설정 → 대화 제공업체
   mwc: 'https://mobile-whitelabel-customizer.leadconnectorhq.com', // v0.10.0(2026-12-16 대시보드 배포, 저장소 반영 2026-12-25): 모바일 앱(Flutter)
+  cs: 'https://leadgen-creator-studio-prod.leadconnectorhq.com', // v0.11.0(2027-01-01): 크리에이터 스튜디오
 };
-const ASSET_APPS = ['wf', 'crm', 'vibe', 'fsb', 'isv', 'afm', 'cal', 'conv']; // /assets/* 대체 순서 대상(루트 /assets/ 를 쓰는 앱만)
+const ASSET_APPS = ['wf', 'crm', 'vibe', 'fsb', 'isv', 'afm', 'cal', 'conv', 'cs']; // /assets/* 대체 순서 대상(루트 /assets/ 를 쓰는 앱만)
 const OFF = false; // 즉시 끄기: true 로 바꾸고 배포하면 모든 요청 404
 
 // v0.3.0(2026-11-07): 이름에 내용 해시가 붙은 정적 파일은 브라우저가 1년 동안 다시 묻지 않게 한다(immutable).
@@ -52,6 +54,7 @@ function pickAppForAssets(req) {
   if (/\/calendars(?:\/|$|\?)|\/__ifr\/cal\//.test(ref)) return 'cal'; // v0.9.0 — 설정 → 캘린더 외 캘린더 화면도
   if (/\/settings\/conversation_providers(?:\/|$|\?)|\/__ifr\/conv\//.test(ref)) return 'conv'; // v0.9.0
   if (/\/settings\/(?:smtp_service|email_services)(?:\/|$|\?)|\/__ifr\/isv\//.test(ref)) return 'isv';
+  if (/\/creator-studio(?:\/|$|\?)|\/__ifr\/cs\//.test(ref)) return 'cs'; // v0.11.0
   if (/\/settings\//.test(ref)) return 'crm';
   if (/\/vibe(\/|$|\?)|\/__ifr\/vibe\//.test(ref)) return 'vibe';
   // 빌더 iframe 은 Worker 부트가 주소에서 /__ifr/fsb 를 지워 /form-builder-v2/<id> 꼴이 된다(설문·퀴즈도 같은 꼴)
