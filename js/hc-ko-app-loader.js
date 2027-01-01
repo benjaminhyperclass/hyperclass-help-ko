@@ -1,4 +1,5 @@
-/* Hyperclass 한글팩 — 메인 앱(GHL 화이트라벨) 로더 v4.25.0
+/* Hyperclass 한글팩 — 메인 앱(GHL 화이트라벨) 로더 v4.26.0
+ * v4.26.0: 앱에 새 묶음이 생겨 식별값이 달라져도 사전을 찾는다(AI 스튜디오) + 새 문구 648개.
  * v4.25.0: 크리에이터 스튜디오 — cs 중계(Worker v0.11.0) + 영어 값으로 적은 사전({__byValue}).
  * v4.24.0: 모바일 앱(Flutter) 한글화 — mwc 중계 + CanvasKit addText 번역(js/hc-ko-mwc.json), 부모 get-params 연결, English 화면은 상호만 가림.
  * v4.23.3: 즉시 한국어 복귀 때 역사전으로 바꾼 글자·속성을 원래 한국어로.
@@ -327,7 +328,7 @@
   // API 는 게이트보다 먼저 정의한다. 게이트에 막혔을 때 __hcKoApp 이 undefined 이면
   // "로더를 안 붙였다" 와 "게이트에 막혔다" 를 콘솔에서 구분할 수 없다.
   var API = window.__hcKoApp = {
-    version: '4.25.0',
+    version: '4.26.0',
     status: function () {
       var s = JSON.parse(JSON.stringify(stats));
       s.rev = REV;
@@ -810,6 +811,20 @@
     }
     return r;
   }
+  // v4.26.0: 앱에 새 묶음이 추가되면 앞 5개 식별값이 달라져 사전 전체가 빠진다(AI 스튜디오 ask_ai_preview).
+  // 사전의 묶음 이름(3개 이상)이 모두 카탈로그에 있고 후보가 하나뿐이면 그 사전을 쓴다.
+  function ifrNear(cat) {
+    var hit = null;
+    for (var id in ifrDict) {
+      var ns = id.split('|');
+      if (ns.length < 3) continue;
+      for (var i = 0; i < ns.length && Object.prototype.hasOwnProperty.call(cat, ns[i]); i++);
+      if (i < ns.length) continue;
+      if (hit) return null;
+      hit = id;
+    }
+    return hit;
+  }
   function handleIfrApp(el, app) {
     var n = attempts.get(app) || 0;
     if (n === -1 || n >= MAX_TRY) return;
@@ -817,6 +832,7 @@
     if (!g) { attempts.set(app, n + 1); return; }
     if (ifrDict === null) { loadIfrDict(); return; }   // 사전 도착 전 — 횟수 세지 않는다
     var fp = fingerprint(g);
+    if (!ifrDict[fp]) fp = ifrNear(catalogOf(g)) || fp;
     if (ifrDict[fp] && !merged.has(g)) {
       if (ifrDict[fp].__byValue) ifrDict[fp] = byValue(catalogOf(g), ifrDict[fp].__byValue);   // 병합 전 영어로 한 번만 만든다
       var sel = IFR_TEXT[fp], d = el.ownerDocument;
