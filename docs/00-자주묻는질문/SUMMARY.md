@@ -3,7 +3,7 @@
 * [홈](README.md)
 * [하이퍼클래스는 어떤 서비스인가요?](what-is-hyperclass.md)
 * [어떤 분에게 적합한가요?](who-is-it-for.md)
-* [무료 체험과 신용카드](free-trial.md)
+* [무료 시작과 신용카드](free-trial.md)
 * [가입 후 로그인·계정 메일이 안 올 때](account-activation.md)
 * [처음 세팅 순서](first-setup.md)
 * [기존 고객 데이터 옮겨오기](migrate-data.md)
