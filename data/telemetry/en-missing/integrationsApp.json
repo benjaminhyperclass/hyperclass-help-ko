@@ -2,6 +2,7 @@
  "common.delete": "Delete",
  "common.eliza": "Eliza",
  "common.facebook": "Facebook",
+ "common.marketplace": "Marketplace",
  "common.sms": "SMS",
  "common.stripe": "Stripe",
  "common.twilio": "Twilio",

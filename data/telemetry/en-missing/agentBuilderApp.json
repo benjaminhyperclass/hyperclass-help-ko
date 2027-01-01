@@ -1954,6 +1954,7 @@
  "conversationAI.actions.contactInfo.moreValues": "+{count} more",
  "conversationAI.actions.contactInfo.noteMessage": "For Name, Email or Phone; skip this action and add the information directly into your prompt.",
  "conversationAI.actions.contactInfo.outputExample": "Output Example",
+ "conversationAI.actions.contactInfo.overwriteExisting.title": "Enable overwriting",
  "conversationAI.actions.contactInfo.profileDescription": "This will be displayed on your profile.",
  "conversationAI.actions.contactInfo.provideExample": "Provide Example for the Conversation AI to update the contact field",
  "conversationAI.actions.contactInfo.provideInformation": "Provide what information the Conversation AI should find and update in the contact record",

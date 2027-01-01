@@ -588,6 +588,7 @@
  "recordDetails.recordIdCopied": "Record Id copied",
  "recordDetails.relatedObjects": "Related objects",
  "recordDetails.unSavedChanges": "{count} Unsaved {change}",
+ "recordDetails.viewAll": "View all",
  "recordMetaInfo.auditLogs": "Audit Logs",
  "recordMetaInfo.createdBy": "Created By",
  "recordMetaInfo.createdOn": "Created On",

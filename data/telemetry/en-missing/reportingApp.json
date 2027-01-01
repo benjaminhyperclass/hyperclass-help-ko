@@ -165,6 +165,7 @@
  "locationDashboard.dashboardSummaryWidget.summaryUpdatedNotification": "Summary updated",
  "locationDashboard.dashboardSummaryWidget.tillDate": "Till {date}",
  "locationDashboard.dashboardSummaryWidget.title": "Title",
+ "locationDashboard.dashboardSummaryWidget.titleRequired": "Enter a title, or clear the field to use the default.",
  "locationDashboard.dashboardSummaryWidget.tone": "Tone",
  "locationDashboard.dashboardSummaryWidget.updatedAt": "Updated at",
  "locationDashboard.dashboardSummaryWidget.widgetExcludedPlural": "widgets excluded due to missing data or configuration errors.",
