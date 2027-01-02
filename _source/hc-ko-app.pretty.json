@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "version": "4.2.111",
+    "version": "4.2.112",
     "built": "2026-12-02",
     "source": "이전시 서브 계정 목록 태그 칸 'Add tags' _text 1(라벨 span 은 카탈로그 밖 — aria 는 사전) + 2026-11-26 잠재고객 발굴(prospecting, iframe 중계 pro) 7,453 → 번역 9갈래·독립 검수 5갈래(교정 39)·통일 35 → ifrApps 7,363 + 2026-11-27 텔레메트리 잔여 1,586(AI 템플릿 마켓 402·서브 계정 관리 257·도메인 84·포털 빌더 64 등 삽입 911, 검수 2) + 에이전시 리셀링 마이크로앱(common|reselling) 922(검수 13·통일 10) + 2026-11-27 리셀링 화면 제품명 _text 3·단어 _textScoped 3 + 2026-11-27 에이전시 전용 화면 5,902(회사 설정 591·애드온 3,019·결제 3,264(애드온과 같은 키 공유)·앱 마켓플레이스 1,787) 번역 10갈래·검수 4갈래(교정 58)·통일 68 + 2026-11-27 에이전시 결제 화면 하드코딩 문구 _text 11 + 2026-11-28 템플릿 라이브러리 검색 안내 문구 어순·기본 템플릿 이름 _text 8(벤자민 캡처) + 템플릿 라이브러리 제목 '— Workflows' _text · 'Company 기반 워크플로우' _text + 2026-12 월간 + 2026-12 월간 + 2026-12 월간 + 2026-12 월간 + 2026-12 월간 + 2026-12 월간 + 2026-12 월간 + 2026-12 월간 + 2026-12 월간 + 2026-12 월간 + 2026-12 월간 + 2026-12 월간 + 2026-12 월간 + 2026-12 월간 + 2026-12 월간 + 2026-12 월간 + 2026-12 월간 + 2026-12 월간 + 2026-12 월간 + 2026-12-02 월간 점검: 11-27 이후 GHL 새 문구 1,469(스마트 리스트 표 보기·수식·색상 규칙 crmCommon 509 · 대화 148 · 음성 AI 135 · 소셜 리스닝 131 · 슈퍼 에이전트 120 · 예약 서비스 105 · 서브 계정 생성 97 등) — 기존 번역 재사용 제안 604 + 번역 3갈래·독립 검수 2갈래(교정 12)·통일 10 → 삽입 1,435(원문과 같은 기호·제품명 34 제외) + 2026-12 월간 잔여 + 2026-12 월간 잔여 + 2026-12 월간 잔여 + 2026-12 월간 잔여 + 2026-12 월간 잔여 + 2026-12 월간 잔여 + 2026-12 월간 잔여 + 2026-12 월간 잔여 + 2026-12 월간 잔여 + 잔여분 중 실제 UI 문구 250(공지 빌더 108 · 코파일럿 HubSpot 가져오기·예약 작업 73 · 데스크톱 앱 커스터마이저 33 · 서브 계정 생성 27 등, 독립 검수 교정 13) + 2026-12-02 라이브 점검(r6JD 46개 화면) 남은 UI 문구 _text 7 + 2026-12-02 validate 앱 지문 원문 비교(벤자민 승인) → 11-27 에 뺀 앱 문구 18곳(10문장) 복구",
     "strings": 102718
@@ -185344,6 +185344,864 @@
         "ip_allowlist_updated_successfully": "IP 주소를 허용 목록에 추가했습니다",
         "ip_llowlist_update_failed": "IP 주소를 허용 목록에 추가하지 못했습니다"
       }
+    },
+    "meetings": {
+      "meetings": {
+        "header": {
+          "cta": {
+            "createMyRoom": "회의실 만들기"
+          }
+        },
+        "tabs": {
+          "personalRoom": "개인 회의실",
+          "upcoming": "예정",
+          "previous": "지난 회의",
+          "recordings": "녹화"
+        },
+        "settings": {
+          "open": "설정",
+          "roomSettings": "회의실 설정",
+          "title": "설정",
+          "menuLabel": "설정 구역",
+          "subtitles": {
+            "scheduled": "캘린더로 예약한 회의에 적용됩니다. 예약마다 새 링크가 만들어집니다.",
+            "personalRooms": "회의실 링크를 어디에 공유했든, 링크로 참여할 때마다 적용됩니다.",
+            "notifications": "어떤 알림음을 누구에게 들려줄지 선택합니다. 모든 회의에 적용됩니다."
+          },
+          "saved": "설정을 저장했습니다",
+          "saveFailed": "설정을 저장하지 못했습니다. 다시 시도해 주십시오.",
+          "nothingToSave": "저장할 내용이 없습니다",
+          "nothingToCancel": "취소할 내용이 없습니다",
+          "pairLocked": "사용하려면 {name}을(를) 끄십시오.",
+          "unsaved": {
+            "title": "저장하지 않고 나갈까요?",
+            "message": "변경 내용이 사라집니다.",
+            "messageNamed": "\"{name}\"의 변경 내용이 사라집니다.",
+            "discard": "버리기",
+            "keepEditing": "계속 편집"
+          },
+          "sounds": {
+            "participantActivity": "참가자 활동",
+            "recordingSection": "녹화",
+            "joinDescription": "참가자가 들어오면 알림음을 재생합니다.",
+            "leaveDescription": "참가자가 나가면 알림음을 재생합니다.",
+            "handRaiseDescription": "참가자가 발언을 요청하면 알림음을 재생합니다.",
+            "waitingDescription": "입장 허용을 기다리는 사람이 있으면 알림음을 재생합니다.",
+            "recordingDescription": "녹화가 시작되거나 중지되면 음성 안내를 재생합니다.",
+            "join": "참가자 입장",
+            "leave": "참가자 퇴장",
+            "recording": "녹화 시작·중지",
+            "handRaise": "손 들기",
+            "waiting": "대기실에 참가자 있음",
+            "everyone": "모두",
+            "moderators": "호스트 및 공동 호스트",
+            "nonModerators": "참석자만",
+            "nonModeratorsDescription": "호스트와 공동 호스트를 제외한 모두",
+            "none": "없음"
+          },
+          "tabs": {
+            "scheduled": "예약 회의",
+            "personalRooms": "회의실 기본 설정",
+            "notifications": "알림 및 소리"
+          }
+        },
+        "integrations": {
+          "heading": "매일 쓰는 기능 안에 이미 들어 있습니다.",
+          "subtitle": "하나를 골라 사용법을 확인하십시오.",
+          "pickerLabel": "기능 선택",
+          "fallbacks": {
+            "host": "호스트",
+            "roomUrl": "meetings.example.com/your-room"
+          },
+          "calendarModes": {
+            "personalRoom": "개인 회의실",
+            "appointments": "예약"
+          },
+          "products": {
+            "calendars": {
+              "name": "캘린더",
+              "description": "예약 및 부킹"
+            },
+            "communities": {
+              "name": "커뮤니티",
+              "description": "라이브 및 이벤트"
+            },
+            "courses": {
+              "name": "강의",
+              "description": "라이브 수업"
+            },
+            "events": {
+              "name": "이벤트",
+              "description": "무료 또는 유료"
+            },
+            "webinars": {
+              "name": "웨비나",
+              "description": "라이브 웨비나 퍼널"
+            }
+          },
+          "flows": {
+            "calendarPersonalRoom": {
+              "intro": "캘린더의 모든 예약을 내 회의실로 연결할 수 있습니다. 방법은 두 가지입니다.",
+              "steps": {
+                "step1": {
+                  "message": "{emphasis1}(으)로 이동해 캘린더의 {emphasis2}을 누릅니다.",
+                  "emphasis1": "캘린더 → 설정",
+                  "emphasis2": "편집"
+                },
+                "step2": {
+                  "message": "{emphasis1}을(를) 열고 장소를 {emphasis2}(으)로 설정합니다.",
+                  "emphasis1": "담당자 및 장소",
+                  "emphasis2": "사용자 지정"
+                },
+                "step3": {
+                  "message": "{emphasis1}를 추가합니다. 예약하는 모든 사람이 같은 링크를 받습니다.",
+                  "emphasis1": "개인 회의실 링크"
+                }
+              },
+              "callout": "외워서 계속 쓸 링크 하나를 원할 때 적합합니다."
+            },
+            "calendarAppointments": {
+              "intro": "캘린더의 모든 예약을 회의실로 연결할 수 있습니다. 방법은 두 가지입니다.",
+              "steps": {
+                "step1": {
+                  "message": "{emphasis1}(으)로 이동합니다.",
+                  "emphasis1": "캘린더 → 연결"
+                },
+                "step2": {
+                  "message": "Zoom이나 Google Meet처럼 {emphasis1}을 한 번 연결합니다.",
+                  "emphasis1": "회의실"
+                },
+                "step3": {
+                  "message": "장소로 선택하면 새 예약마다 {emphasis1}가 만들어집니다.",
+                  "emphasis1": "새 링크"
+                }
+              },
+              "callout": "예약이 연달아 있을 때 적합합니다. 손님끼리 같은 방을 쓰지 않습니다."
+            },
+            "communities": {
+              "intro": "커뮤니티의 두 곳에서 회의실을 열 수 있습니다.",
+              "steps": {
+                "step1": {
+                  "message": "토론 피드의 {emphasis1}을 누르면 바로 방이 열리고, 회원에게는 맨 위에 표시됩니다.",
+                  "emphasis1": "라이브 시작"
+                },
+                "step2": {
+                  "message": "이벤트에서 장소를 {emphasis1}(으)로 설정하면 링크가 자동으로 채워집니다.",
+                  "emphasis1": "라이브 룸"
+                },
+                "step3": {
+                  "message": "회원은 게시글이나 이벤트에서 참여합니다. {emphasis1}.",
+                  "emphasis1": "별도 앱도, 암호를 찾을 일도 없습니다"
+                }
+              }
+            },
+            "courses": {
+              "intro": "강의 안에서, 수업 자료 바로 옆에서 라이브로 가르치십시오.",
+              "steps": {
+                "step1": {
+                  "message": "강의를 열고 {emphasis1}를 누릅니다.",
+                  "emphasis1": "라이브 수업 추가"
+                },
+                "step2": {
+                  "message": "수업은 {emphasis1}에서 진행되며 다른 레슨처럼 목차에 표시됩니다.",
+                  "emphasis1": "회의실"
+                },
+                "step3": {
+                  "message": "수강생은 강의에서 참여합니다. {emphasis1}은 끝난 뒤 회의실에 저장됩니다.",
+                  "emphasis1": "녹화본"
+                }
+              }
+            },
+            "events": {
+              "intro": "온라인 이벤트는 무료든 유료든 회의실에서 진행합니다.",
+              "steps": {
+                "step1": {
+                  "message": "이벤트를 만들고 장소를 {emphasis1}(으)로 설정합니다.",
+                  "emphasis1": "온라인"
+                },
+                "step2": {
+                  "message": "링크를 붙여 넣는 대신 {emphasis1}을 참여 링크로 선택합니다.",
+                  "emphasis1": "회의실"
+                },
+                "step3": {
+                  "message": "등록한 참석자에게는 {emphasis1} 이벤트 페이지에 표시됩니다.",
+                  "emphasis1": "이벤트가 시작되면"
+                }
+              }
+            },
+            "webinars": {
+              "intro": "라이브 웨비나 퍼널은 회의실에서 송출합니다.",
+              "steps": {
+                "step1": {
+                  "message": "{emphasis1}(으)로 이동해 퍼널을 만든 뒤 {emphasis2}를 선택합니다.",
+                  "emphasis1": "사이트 → 웨비나",
+                  "emphasis2": "라이브 웨비나"
+                },
+                "step2": {
+                  "message": "{emphasis1} 단계에서 회의실 링크를 붙여 넣습니다.",
+                  "emphasis1": "라이브 웨비나 링크"
+                },
+                "step3": {
+                  "message": "신청자는 퍼널로 들어온 뒤, 라이브가 시작되면 {emphasis1}.",
+                  "emphasis1": "방에 참여합니다"
+                }
+              }
+            }
+          },
+          "preview": {
+            "common": {
+              "link": "링크",
+              "meetingRooms": "회의실",
+              "connected": "연결됨",
+              "connect": "연결"
+            },
+            "calendar": {
+              "createAppointment": "예약 만들기",
+              "location": "장소",
+              "custom": "사용자 지정",
+              "confirmation": "손님은 확인 메시지에서 이 링크를 받습니다",
+              "videoConferencing": "화상 회의",
+              "uniqueLink": "예약마다 고유한 회의 링크를 만듭니다.",
+              "freshLink": "매번 새 링크",
+              "connectZoom": "링크를 만들려면 Zoom을 연결하십시오",
+              "connectMeet": "링크를 만들려면 Meet를 연결하십시오"
+            },
+            "communities": {
+              "feed": "커뮤니티 피드",
+              "prompt": "무슨 생각을 하고 계신가요?",
+              "goLive": "라이브 시작",
+              "live": "라이브",
+              "hostIsLiveNow": "{name} 님이 지금 라이브 중입니다",
+              "join": "참여",
+              "createEvent": "이벤트 만들기",
+              "liveRoom": "라이브 룸"
+            },
+            "courses": {
+              "outline": "강의 목차",
+              "addLiveSession": "라이브 수업 추가",
+              "lessonWhat": "레슨 1: 무엇을",
+              "lessonHow": "레슨 2: 어떻게",
+              "liveQa": "라이브 수업: 수강생 질의응답",
+              "runsInRoom": "내 회의실에서 진행"
+            },
+            "events": {
+              "createEvent": "이벤트 만들기",
+              "inPerson": "오프라인",
+              "online": "온라인",
+              "joinLink": "참여 링크",
+              "attendeeVisibility": "이벤트가 시작되면 참석자에게 표시됩니다"
+            },
+            "webinars": {
+              "createLiveWebinar": "웨비나 만들기(라이브 웨비나)",
+              "details": "웨비나 정보",
+              "detailsHelp": "세부 정보 설정",
+              "form": "양식 선택",
+              "formHelp": "시청자 신청 양식",
+              "link": "라이브 웨비나 링크",
+              "linkHelp": "라이브 웨비나 링크를 추가하십시오",
+              "templates": "템플릿",
+              "templatesHelp": "퍼널 템플릿 선택"
+            }
+          }
+        },
+        "common": {
+          "cancel": "취소",
+          "back": "뒤로",
+          "close": "닫기",
+          "copied": "복사됨",
+          "previous": "이전",
+          "next": "다음",
+          "show": "표시",
+          "hide": "숨기기",
+          "rowsPerPage": "페이지당 행 수",
+          "live": "라이브",
+          "inactive": "비활성"
+        },
+        "shared": {
+          "queryState": {
+            "genericTitle": "문제가 발생했습니다",
+            "genericDescription": "지금은 불러올 수 없습니다. 연결을 확인하고 다시 시도해 주십시오.",
+            "forbiddenTitle": "접근 권한 없음",
+            "forbiddenDescription": "볼 수 있는 권한이 없습니다. 오류라고 생각되면 관리자에게 문의하십시오.",
+            "notFoundTitle": "찾을 수 없습니다",
+            "notFoundDescription": "없는 항목이거나 삭제되었을 수 있습니다.",
+            "unavailableDescription": "서버에 문제가 발생했습니다. 잠시 뒤 다시 시도해 주십시오.",
+            "retry": "다시 시도"
+          }
+        },
+        "toasts": {
+          "linkCopied": "링크를 복사했습니다",
+          "copyFailed": "링크를 복사하지 못했습니다. 직접 선택해 복사해 주십시오.",
+          "popupBlocked": "브라우저가 새 탭을 차단했습니다. 이 사이트의 팝업을 허용하고 다시 시도해 주십시오.",
+          "roomUnavailable": "이 회의실에는 아직 링크가 없습니다. 잠시 뒤 다시 시도해 주십시오.",
+          "roomCreated": "개인 회의실을 만들었습니다",
+          "roomUpdated": "회의실을 업데이트했습니다",
+          "roomSaveFailed": "개인 회의실을 저장하지 못했습니다. 다시 시도해 주십시오.",
+          "waitingRoomOpenMeetingConflict": "대기실과 개방형 회의실은 동시에 켤 수 없습니다. 하나를 끄고 다시 시도해 주십시오.",
+          "coHostSaveFailed": "공동 호스트 중 더 이상 사용할 수 없는 사람이 있습니다. 목록을 확인하고 다시 시도해 주십시오.",
+          "roomDeleted": "회의실을 삭제했습니다",
+          "roomDeleteFailed": "개인 회의실을 삭제하지 못했습니다. 다시 시도해 주십시오.",
+          "roomGone": "삭제된 회의실입니다",
+          "roomCreateFailed": "회의실을 만들지 못했습니다. 다시 시도해 주십시오.",
+          "roomAlreadyExists": "이미 회의실이 있습니다. 페이지를 새로고침해 확인하십시오.",
+          "defaultRoomNotDeletable": "기본 회의실은 삭제할 수 없습니다.",
+          "liveRoomNotDeletable": "라이브 중인 회의실입니다. 회의를 종료한 뒤 삭제해 주십시오.",
+          "roomSettingsCopied": "회의실 {count}개에 복사했습니다. | 회의실 {count}개에 복사했습니다.",
+          "roomSavedAndCopied": "저장하고 회의실 {count}개에 복사했습니다. | 저장하고 회의실 {count}개에 복사했습니다.",
+          "roomSettingsCopyFailed": "설정을 복사하지 못했습니다. 다시 시도해 주십시오.",
+          "meetingDeleteFailed": "회의를 삭제하지 못했습니다. 다시 시도해 주십시오.",
+          "meetingSavedForThisMeeting": "이번 회의에만 저장했습니다.",
+          "meetingSaveFailed": "회의를 저장하지 못했습니다. 다시 시도해 주십시오.",
+          "recordingDeleted": "녹화를 삭제했습니다",
+          "recordingDeleteFailed": "녹화를 삭제하지 못했습니다. 다시 시도해 주십시오.",
+          "recordingRenamed": "녹화 이름을 바꿨습니다",
+          "recordingRenameFailed": "녹화 이름을 바꾸지 못했습니다. 다시 시도해 주십시오.",
+          "recordingDownloadFailed": "다운로드를 시작하지 못했습니다. 다시 시도해 주십시오.",
+          "downloadStarted": "다운로드를 시작했습니다",
+          "transcriptDownloadStarted": "대화록 다운로드를 시작했습니다",
+          "transcriptRenamed": "대화록 이름을 바꿨습니다",
+          "transcriptRenameFailed": "대화록 이름을 바꾸지 못했습니다. 다시 시도해 주십시오.",
+          "transcriptCopied": "대화록을 복사했습니다",
+          "transcriptCopyFailed": "대화록을 복사하지 못했습니다. 직접 선택해 복사해 주십시오.",
+          "summaryCopied": "답변을 복사했습니다",
+          "summaryCopyFailed": "답변을 복사하지 못했습니다. 직접 선택해 복사해 주십시오.",
+          "transcriptDeleted": "대화록을 삭제했습니다",
+          "transcriptDeleteFailed": "대화록을 삭제하지 못했습니다. 다시 시도해 주십시오.",
+          "transcriptDownloadFailed": "다운로드를 시작하지 못했습니다. 다시 시도해 주십시오.",
+          "transcriptArchiveUnavailable": "대화록을 준비하고 있습니다. 잠시 뒤 다시 시도해 주십시오.",
+          "shareSent": "공유했습니다",
+          "shareAccessRemoved": "접근 권한을 제거했습니다",
+          "shareSettingsSaved": "공유 설정을 저장했습니다",
+          "shareSaveFailed": "공유 설정을 저장하지 못했습니다. 다시 시도해 주십시오."
+        },
+        "dateRange": {
+          "startDate": "시작일",
+          "endDate": "종료일",
+          "today": "오늘",
+          "last7": "최근 7일",
+          "last30": "최근 30일",
+          "next7": "앞으로 7일",
+          "next30": "앞으로 30일",
+          "thisMonth": "이번 달",
+          "lastMonth": "지난달"
+        },
+        "personalRoom": {
+          "topic": "이름",
+          "inviteLink": "초대 링크",
+          "roomLink": "회의실 링크",
+          "addTo": "캘린더에 추가",
+          "addEvent": "일정 추가",
+          "passcode": "암호",
+          "passcodeHidden": "암호 숨김",
+          "editSettings": "설정 편집",
+          "startRoom": "회의 시작",
+          "joinRoom": "회의 참여",
+          "teamRooms": "팀 회의실",
+          "joinLiveRoom": "회의실 참여",
+          "personalRoomOf": "{name} 님의 개인 회의실",
+          "overview": {
+            "ownerSummary": "회의실 소유자 및 상태",
+            "waitingRoom": "대기실",
+            "allowGuests": "게스트 허용",
+            "allowAnyoneToStart": "개방형 회의실",
+            "settingsTitle": "빠른 설정",
+            "settingsInfoLabel": "빠른 설정 안내",
+            "settingsInfo": "이 설정은 {name}에 적용됩니다.",
+            "ownerOnlySettings": "회의실 소유자만 바꿀 수 있습니다.",
+            "roomLabel": "회의실",
+            "copyRoomLink": "링크 복사",
+            "activityAria": "회의실 활동 개요",
+            "meetingsTitle": "회의",
+            "daySelectorAria": "회의 날짜 선택",
+            "previousWeek": "지난주",
+            "nextWeek": "다음 주",
+            "selectDay": "{date} 선택",
+            "selectDayWithMeetings": "{date} 선택, 회의 있음",
+            "todayLabel": "오늘",
+            "viewAll": "전체 보기",
+            "hostLabel": "호스트: {name}",
+            "roomNamed": "회의실: {name}",
+            "statusCompleted": "완료",
+            "statusLive": "라이브",
+            "statusUpcoming": "예정",
+            "noMeetingsToday": "오늘 회의가 없습니다",
+            "noMeetingsOnDay": "{date}에는 회의가 없습니다",
+            "noMeetingsBody": "지금 바로 시작하거나 다른 날짜를 확인하십시오.",
+            "noMeetingsPastBody": "이날 진행한 회의가 없습니다. 다른 날짜를 확인하십시오."
+          },
+          "empty": {
+            "ownTitle": "링크 하나로 모든 회의를.",
+            "ownBody": "개인 회의실은 언제나 내 것인 고정 링크입니다. 이메일, 일정 초대, 서명에 넣어 두면 고객은 항상 같은 방으로 들어옵니다.",
+            "blockedTag": "권한 필요",
+            "blockedTitle": "아직 개인 회의실을 만들 권한이 없습니다.",
+            "blockedBody": "계정 관리자가 개인 회의실을 제한했습니다. 관리자에게 사용 허용을 요청하거나 대신 만들어 달라고 하십시오.",
+            "requestAccess": "권한 요청",
+            "otherTitle": "아직 개인 회의실이 없습니다",
+            "backToTeamRooms": "팀 회의실로 돌아가기",
+            "otherBodyAdmin": "이 사용자는 개인 회의실을 만들지 않았습니다. 본인의 회의 작업 공간에서 만들 수 있습니다.",
+            "otherBodyMember": "이 사용자는 개인 회의실을 만들지 않았습니다. 만들면 여기에 링크가 표시됩니다.",
+            "firstRun": {
+              "titleLead": "회의, 웨비나 등을 위한 회의실",
+              "body": "회의실을 만들고 바로 라이브를 시작하십시오.",
+              "secondaryCta": "제공 기능 보기",
+              "heroPreviewAria": "상시 회의실과 기본 보안 설정 미리보기",
+              "bentoTitle": "팀에 제공되는 기능",
+              "bentoBody": "고정 링크, 더 안전한 참여 기본값, 회의실 현황, 후속 업무에 쓸 녹화를 제공합니다.",
+              "bentoFinalTitle": "링크 하나로 모든 회의를",
+              "bentoFinalBody": "회의실은 나만의 고정 URL입니다.",
+              "bentoReadyTitle": "암호와 인증 기능 기본 제공",
+              "bentoReadyBody": "누가 참여하기 전에 암호, 대기실, 게스트 접근 기본값이 설정됩니다.",
+              "bentoLinkTitle": "한 번 공유하면 계속 사용",
+              "bentoLinkBody": "모든 회의에 같은 전문적인 링크로 참여하십시오.",
+              "bentoOwnershipTitle": "분명한 소유권",
+              "bentoOwnershipBody": "회의실은 소유자의 것이며, 필요할 때 공동 호스트와 관리자가 도울 수 있습니다.",
+              "bentoOwnerName": "김하늘",
+              "bentoOwnerRole": "소유자",
+              "bentoOwnerSupport": "필요할 때 공동 호스트와 관리자가 도울 수 있습니다.",
+              "bentoFeedPasscode": "암호로 보호됨",
+              "bentoFeedPasscodeSub": "보안 준비 완료",
+              "bentoFeedInvite": "초대 링크 확보됨",
+              "bentoFeedInviteSub": "바로 공유 가능",
+              "bentoFeedWaiting": "대기실 켜짐",
+              "bentoFeedWaitingSub": "게스트가 안전하게 대기",
+              "bentoFeedRecording": "녹화 사용 가능",
+              "bentoFeedRecordingSub": "회의 후 다시 보기",
+              "bentoRecordingTitle": "관리자로 회의실 참여",
+              "bentoRecordingBody": "팀에 지원이 필요하면 진행 중인 회의에 들어갈 수 있습니다.",
+              "bentoLivePreviewAria": "개인 회의실 실시간 화상 미리보기",
+              "bentoSetupLiveTitle": "민준 님의 회의실이 라이브 중입니다",
+              "bentoSetupJoin": "참여",
+              "bentoSetupTitle": "어떤 브라우저에서든 참여",
+              "bentoSetupBody": "게스트는 설치 없이 회의실 링크를 열면 됩니다."
+            }
+          },
+          "edit": {
+            "createScreenTitle": "회의실 만들기",
+            "editScreenTitle": "회의실 설정",
+            "meetingScreenTitle": "회의 설정",
+            "roomModalNotice": "변경 내용은 이 회의실로 예약한 모든 회의에 적용됩니다.",
+            "meetingModalNotice": "변경 내용은 이번 회의에만 적용됩니다.",
+            "resetToDefault": "기본값으로 재설정",
+            "editScheduledSettings": "예약 회의 설정 편집",
+            "roomDetailsTitle": "기본 정보",
+            "copyLink": "복사",
+            "copyLinkLabel": "회의실 링크 복사",
+            "linkCopiedLabel": "회의실 링크를 복사했습니다",
+            "securityTitle": "보안",
+            "membersTitle": "공동 호스트",
+            "editTitle": "\"{topic}\" 편집",
+            "ownerEmpty": "소유자로 지정할 수 있는 사람이 없습니다.",
+            "editUnavailable": "회의실을 불러오지 못했습니다. 편집기를 닫고 다시 시도해 주십시오.",
+            "loadErrorTitle": "회의실을 불러오지 못했습니다",
+            "loadErrorBody": "회의실 설정을 불러오는 중 문제가 발생했습니다.",
+            "noRoomTitle": "아직 개인 회의실이 없습니다",
+            "noRoomDescription": "회의실은 내가 여는 모든 회의에 쓰는 고정 링크입니다.",
+            "roomUrl": "회의실 링크",
+            "editDomain": "도메인 편집",
+            "roomLinkInfoLabel": "회의실 링크 안내",
+            "roomLinkInfo": "링크를 바꾸면 기존 링크는 작동하지 않습니다.",
+            "meetingLinkInfo": "예약 회의마다 별도 링크가 만들어집니다.",
+            "slugAvailable": "사용 가능",
+            "slugStatusChecking": "확인 중…",
+            "slugCheckFailed": "사용 가능 여부를 확인하지 못했지만 저장할 수 있습니다",
+            "linkBaseLoading": "클라이언트 포털 도메인을 불러오는 중…",
+            "linkBaseUnavailable": "클라이언트 포털 도메인을 불러오지 못했습니다.",
+            "slugTaken": "이미 사용 중인 링크입니다. 다른 링크를 입력해 주십시오.",
+            "slugStatusTaken": "사용 중",
+            "slugStatusReserved": "예약됨",
+            "slugInvalid": "80자 이내로, 글자나 숫자로 시작하고 끝나야 합니다",
+            "passcodeLabel": "암호",
+            "passcodeInvalid": "암호는 숫자 6자리여야 합니다",
+            "passcodeNeedsDigits": "암호 6자리를 입력해 주십시오",
+            "addNameFirst": "회의실 이름을 먼저 입력해 주십시오",
+            "shortenNameFirst": "회의실 이름을 먼저 {max}자 이내로 줄여 주십시오",
+            "copySettingsTo": "설정 복사 대상…",
+            "saveAndCopySettingsTo": "저장하고 설정 복사…",
+            "oldLinkStops": "저장하면 기존 링크는 작동하지 않습니다.",
+            "fixLinkFirst": "회의실 링크를 먼저 수정해 주십시오",
+            "passcodeHintCreate": "비워 두면 자동으로 만듭니다",
+            "waitingRoom": "대기실",
+            "allowGuests": "게스트 허용",
+            "allowAnyoneToStart": "개방형 회의실",
+            "waitingRoomDescription": "허용하기 전까지 참가자가 대기합니다. 개방형 회의실과 함께 켤 수 없습니다.",
+            "openRoomDescriptionRow": "호스트가 오기 전에 회의를 시작할 수 있습니다. 대기실과 함께 켤 수 없습니다.",
+            "allowGuestsDescription": "로그인하지 않아도 참여할 수 있습니다.",
+            "requirePasscode": "암호",
+            "requirePasscodeDescription": "회의마다 무작위 암호가 만들어집니다. 링크에 포함되어 있어 직접 입력할 필요가 없습니다.",
+            "autoRecordDescription": "회의가 시작되면 녹화를 시작합니다.",
+            "autoTranscribeDescription": "회의가 시작되면 받아쓰기를 시작합니다.",
+            "passcodeDescription": "암호는 회의실 링크에 포함되어 있어 입력할 필요가 없습니다.",
+            "passcodeDescriptionMeeting": "암호는 회의 링크에 포함되어 있어 입력할 필요가 없습니다.",
+            "roomName": "회의실 이름",
+            "transcriptLanguageInline": "언어:",
+            "recordingTitle": "녹화 및 대화록",
+            "autoRecord": "자동 녹화",
+            "autoTranscribe": "자동 받아쓰기",
+            "transcriptLanguage": "대화록 언어",
+            "transcriptLanguageAutoDescription": "말하는 언어를 자동으로 감지합니다",
+            "transcriptLanguages": {
+              "auto": "자동",
+              "english": "영어",
+              "spanish": "스페인어",
+              "french": "프랑스어",
+              "portuguese": "포르투갈어",
+              "german": "독일어",
+              "italian": "이탈리아어"
+            },
+            "createSubmit": "회의실 만들기",
+            "saveSubmit": "변경 내용 저장",
+            "save": "저장"
+          },
+          "members": {
+            "add": "추가",
+            "coHost": "공동 호스트",
+            "coHostInfo": "공동 호스트는 회의 진행을 도울 수 있습니다.",
+            "coHostStartInfo": "공동 호스트는 내가 없어도 회의를 시작할 수 있습니다.",
+            "coHostInfoLabel": "공동 호스트 안내",
+            "removeNamed": "{name} 제거",
+            "defaultTag": "기본",
+            "addCoHost": "공동 호스트 추가",
+            "emptyTitle": "아직 공동 호스트가 없습니다",
+            "noCoHostsYet": "아직 공동 호스트가 없습니다.",
+            "emptyDescription": "공동 호스트는 회의 진행을 돕습니다.",
+            "searchPlaceholder": "사용자 검색",
+            "unavailable": "공동 호스트 검색을 사용할 수 없습니다.",
+            "loading": "사용자 불러오는 중…",
+            "noResults": "사용자가 없습니다.",
+            "loadMore": "더 보기",
+            "searchError": "사용자를 불러오지 못했습니다."
+          },
+          "deleteBox": {
+            "title": "이 회의실 삭제",
+            "body": "링크가 작동하지 않게 됩니다. 녹화와 대화록은 삭제되지 않습니다."
+          },
+          "adminFeatures": {
+            "ariaLabel": "개인 회의실 관리자 기능",
+            "permanentRooms": {
+              "title": "소유자마다 전용 회의실",
+              "description": "회의와 녹화를 한 화면에서 관리합니다.",
+              "sampleLinkLabel": "링크"
+            },
+            "visibility": {
+              "title": "팀에 지원이 필요할 때 참여",
+              "description": "지원이 필요하면 관리자로 회의실에 참여합니다."
+            },
+            "recordings": {
+              "title": "모든 작업 기록 보관",
+              "description": "권한이 필요한 모든 작업은 수행자, 대상, 작업, 시각이 기록됩니다."
+            }
+          }
+        },
+        "allRooms": {
+          "pageTitle": "회의실",
+          "pageSubtitle": "회의실, 링크, 기본 설정을 관리합니다.",
+          "createRoom": "새 회의실 만들기",
+          "tabMine": "내 회의실",
+          "tabCount": "{label} ({count})",
+          "searchRooms": "회의실 검색",
+          "colRoom": "회의실",
+          "colLink": "링크",
+          "colOwner": "소유자",
+          "colCoHosts": "공동 호스트",
+          "colLastUsed": "마지막 사용",
+          "colActions": "작업",
+          "sortName": "이름순 정렬",
+          "clearSort": "정렬 해제",
+          "notSorted": "정렬 안 됨",
+          "sortedAscending": "오름차순 정렬됨",
+          "sortedDescending": "내림차순 정렬됨",
+          "copyLinkOf": "{name} 링크 복사",
+          "noCoHosts": "없음",
+          "notUsedYet": "사용 기록 없음",
+          "menuEdit": "기본 설정 편집",
+          "menuClone": "복제",
+          "emptyMine": "아직 회의실이 없습니다",
+          "emptyMineDescription": "회의실은 회의에 계속 쓰는 고정 링크입니다.",
+          "emptyTeam": "아직 팀 회의실이 없습니다",
+          "emptyTeamDescription": "팀원이 만든 회의실이 여기에 표시됩니다.",
+          "emptyQuery": "회의실이 없습니다",
+          "emptySearch": "\"{search}\"와 일치하는 결과가 없습니다",
+          "emptySearchDescription": "다른 검색어를 입력해 보십시오.",
+          "emptyFilterDescription": "다른 소유자를 선택하거나 필터를 해제해 보십시오.",
+          "emptySearchAndFilterDescription": "다른 검색어를 입력하거나 필터를 해제해 보십시오."
+        },
+        "rooms": {
+          "searchRooms": "회의실 검색",
+          "noRooms": "회의실이 없습니다",
+          "loading": "불러오는 중…",
+          "loadError": "목록을 불러오지 못했습니다.",
+          "manageRooms": "회의실 관리",
+          "create": {
+            "title": "새 회의실 만들기",
+            "cloneTitle": "회의실 복제",
+            "copyName": "{name} (사본)",
+            "namePlaceholder": "예: 파트너 통화",
+            "cloneNote": "암호와 공동 호스트를 제외한 {name}의 모든 기본 설정이 복사됩니다.",
+            "cloneSubmit": "회의실 복제",
+            "submit": "회의실 만들기",
+            "createdTitle": "회의실을 만들었습니다",
+            "createdMessage": "{name}이(가) 준비되었습니다. 암호와 공동 호스트를 제외하고 {source}의 기본 설정을 사용합니다.",
+            "editPreferences": "기본 설정 편집",
+            "done": "완료"
+          },
+          "delete": {
+            "title": "회의실 삭제",
+            "message": "{name}을(를) 삭제하시겠습니까? 회의실 링크는 작동하지 않게 되지만 녹화와 대화록은 삭제되지 않습니다.",
+            "confirm": "회의실 삭제"
+          },
+          "copySettings": {
+            "title": "설정 복사",
+            "from": "원본: {name}",
+            "roomsLabel": "설정을 복사할 회의실",
+            "selectAll": "전체 선택",
+            "selectAllResults": "검색 결과 전체 선택 ({count})",
+            "note": "암호와 공동 호스트를 제외하고 선택한 회의실의 설정을 교체합니다. 진행 중인 통화에는 영향이 없습니다.",
+            "limit": "한 번에 회의실 {count}개까지 복사할 수 있습니다.",
+            "submit": "회의실 {count}개에 복사 | 회의실 {count}개에 복사",
+            "submitUnsaved": "저장하고 회의실 {count}개에 복사 | 저장하고 회의실 {count}개에 복사"
+          },
+          "ownerFilter": {
+            "label": "소유자",
+            "selectedOne": "소유자: {name}",
+            "selected": "소유자: {count}명 | 소유자: {count}명",
+            "clear": "필터 해제",
+            "searchOwners": "소유자 검색",
+            "noOwners": "소유자가 없습니다",
+            "limit": "소유자는 {count}명까지 선택할 수 있습니다."
+          }
+        },
+        "lists": {
+          "start": "회의 시작",
+          "join": "회의 참여",
+          "copyInvite": "초대 링크 복사",
+          "more": "추가 작업",
+          "moreActionsLabel": "{topic} 추가 작업",
+          "delete": "회의 삭제",
+          "liveNow": "지금 라이브",
+          "colTopic": "주제",
+          "colHost": "호스트",
+          "colDateTime": "날짜 및 시간",
+          "colDuration": "시간",
+          "colParticipants": "참가자",
+          "colActions": "작업",
+          "viewRecording": "녹화 보기",
+          "sources": {
+            "meetingsDirect": "회의실",
+            "calendar": "캘린더",
+            "webinar": "웨비나",
+            "courses": "강의",
+            "communities": "커뮤니티"
+          },
+          "empty": {
+            "upcoming": {
+              "title": "예정된 회의가 없습니다",
+              "description": "이 기간에 예약된 회의가 여기에 표시됩니다."
+            },
+            "previous": {
+              "title": "지난 회의가 없습니다",
+              "description": "이 기간의 지난 회의가 여기에 표시됩니다."
+            }
+          },
+          "deleteTitle": "이 회의를 삭제할까요?",
+          "deleteMessage": "\"{topic}\" 회의가 일정에서 제거됩니다. 되돌릴 수 없습니다."
+        },
+        "recordings": {
+          "untitled": "제목 없는 녹화",
+          "unavailable": "녹화를 사용할 수 없습니다",
+          "moreActionsLabel": "{topic} 추가 작업",
+          "shareLabel": "{topic} 공유",
+          "shareTooltip": "공유",
+          "table": {
+            "name": "이름",
+            "dateTime": "날짜 및 시간",
+            "actions": "작업"
+          },
+          "tabs": {
+            "recordings": "녹화",
+            "transcripts": "대화록"
+          },
+          "library": {
+            "titleRecordings": "전체 녹화",
+            "titleTranscripts": "전체 대화록",
+            "searchPlaceholder": "제목으로 검색",
+            "searchLabel": "제목으로 녹화 검색",
+            "searchPlaceholderTranscripts": "회의 이름으로 검색",
+            "searchLabelTranscripts": "회의 이름으로 대화록 검색"
+          },
+          "empty": {
+            "title": "녹화가 없습니다",
+            "description": "회의 녹화가 준비되면 여기에 표시됩니다.",
+            "queryTitle": "일치하는 녹화가 없습니다",
+            "queryDescription": "검색과 일치하는 녹화가 없습니다. 다른 제목으로 검색해 보십시오."
+          },
+          "deleteTitle": "녹화 {count}개를 삭제할까요? | 녹화 {count}개를 삭제할까요?",
+          "deleteMessage": "이 녹화가 보관함에서 제거됩니다. 되돌릴 수 없습니다.",
+          "deleteFailureMessage": "이 녹화가 보관함에서 제거됩니다. 되돌릴 수 없습니다. 삭제하지 못했으니 다시 시도해 주십시오.",
+          "rename": {
+            "title": "녹화 이름 바꾸기",
+            "label": "녹화 이름",
+            "placeholder": "이름 입력",
+            "confirm": "저장"
+          },
+          "rowMenu": {
+            "downloadVideo": "영상 다운로드",
+            "rename": "이름 바꾸기"
+          },
+          "detail": {
+            "renameLabel": "녹화 이름 바꾸기",
+            "saveName": "이름 저장",
+            "cancelRename": "이름 바꾸기 취소",
+            "tabs": {
+              "transcript": "대화록",
+              "askAi": "AI에게 질문"
+            },
+            "askAi": {
+              "heroTitle": "이 회의에 대해 질문하기",
+              "suggestedQuestions": "추천 질문",
+              "askAgain": "다시 질문하기",
+              "prompts": {
+                "overview": "회의 요약",
+                "decisions": "무엇이 결정되었나요?",
+                "actionItems": "내가 할 일은 무엇인가요?"
+              },
+              "headings": {
+                "overview": "요약",
+                "decisions": "결정 사항",
+                "keyTakeaways": "핵심 내용",
+                "actionItems": "할 일",
+                "openQuestions": "남은 질문",
+                "risksOrBlockers": "위험 및 장애 요소",
+                "importantDates": "중요 일정"
+              },
+              "thinking": "생각 중…",
+              "emptySectionTitle": "찾은 내용이 없습니다",
+              "emptySectionDescription": "이 회의에는 해당 질문에 맞는 내용이 없습니다.",
+              "noContentTitle": "요약 내용 없음",
+              "noContentDescription": "이 회의에 표시할 요약 내용이 없습니다.",
+              "truncated": "대화록 일부를 바탕으로 하여 내용이 불완전할 수 있습니다.",
+              "stale": "지금은 새로 불러오지 못해 마지막 요약을 표시합니다.",
+              "busyTitle": "아직 준비되지 않았습니다",
+              "busyDescription": "요약을 준비하고 있습니다. 잠시 뒤 다시 시도해 주십시오.",
+              "timeoutTitle": "예상보다 오래 걸리고 있습니다",
+              "timeoutDescription": "다시 시도해 요약이 준비되었는지 확인하십시오.",
+              "failedTitle": "요약을 만들지 못했습니다",
+              "failedDescription": "대화록을 읽는 중 문제가 발생했습니다.",
+              "forbiddenTitle": "접근 권한 없음",
+              "forbiddenDescription": "이 회의에서 AI에게 질문할 권한이 없습니다.",
+              "unavailableTitle": "AI 질문을 사용할 수 없습니다",
+              "unavailableDescription": "지금은 요약을 만들 수 없습니다.",
+              "noSummaryTitle": "요약이 없습니다",
+              "noSummaryDescription": "요약할 만큼의 대화록 내용이 없습니다.",
+              "retry": "다시 시도",
+              "copy": "답변 복사",
+              "updated": "{time} 업데이트",
+              "answerDisclaimer": "회의 대화록을 바탕으로 AI가 생성했습니다.",
+              "composerPlaceholder": "직접 질문하기",
+              "composerLabel": "이 회의에 대해 질문하기",
+              "comingSoon": "출시 예정",
+              "disclaimer": "AI는 실수할 수 있습니다. 정확한지 확인하십시오."
+            }
+          },
+          "share": {
+            "title": "\"{topic}\" 공유",
+            "done": "완료",
+            "moreSettings": "추가 설정",
+            "backToShare": "공유로 돌아가기",
+            "addPeopleLabel": "사람 추가",
+            "addPeoplePlaceholder": "이름으로 추가",
+            "noMatches": "결과가 없습니다. 이름을 더 입력해 보십시오.",
+            "peopleLimit": "{count}명까지 공유할 수 있습니다.",
+            "peopleWithAccess": "접근 권한이 있는 사람",
+            "owner": "소유자",
+            "unknownContact": "알 수 없는 연락처",
+            "viewer": "보기 권한",
+            "personAccess": "{name} 님의 보기 권한",
+            "removeAccess": "접근 권한 제거",
+            "removingAccess": "{name} 님의 접근 권한 제거 중",
+            "notifyPeople": "알림 보내기",
+            "send": "보내기",
+            "shareAction": "공유",
+            "generalAccess": "일반 액세스",
+            "audience": {
+              "listed": {
+                "label": "제한됨",
+                "hint": "권한이 있는 사람만 링크로 열 수 있습니다"
+              },
+              "location": {
+                "label": "로그인한 계정 사용자 모두",
+                "hint": "이 서브 계정에 로그인한 사람은 링크로 볼 수 있습니다"
+              },
+              "anyone": {
+                "label": "링크가 있는 모든 사용자",
+                "hint": "인터넷에서 링크가 있는 누구나 볼 수 있습니다"
+              }
+            },
+            "expiredNote": "이 링크는 {date}에 만료되었습니다.",
+            "changeExpiration": "만료일 변경",
+            "copyLink": "링크 복사",
+            "copyLinkAndPasscode": "링크와 암호 복사",
+            "passcodeLine": "암호: {passcode}",
+            "copyLinkNoLink": "이 서브 계정의 클라이언트 포털 도메인을 찾지 못해 링크를 만들 수 없습니다",
+            "settings": {
+              "title": "추가 설정",
+              "setExpiration": "만료일 설정",
+              "expiryDateLabel": "링크 만료일",
+              "expiresInDays": "{count}일 후",
+              "pastExpiry": "오늘 이후 날짜를 선택해 주십시오.",
+              "allowDownload": "보는 사람의 다운로드 허용",
+              "showTranscript": "보는 사람에게 대화록 표시",
+              "showChat": "보는 사람에게 채팅 표시",
+              "passcode": "암호",
+              "invalidPasscode": "숫자 6자리를 입력해 주십시오.",
+              "save": "저장"
+            }
+          }
+        },
+        "transcripts": {
+          "untitled": "제목 없는 대화록",
+          "moreActionsLabel": "{title} 추가 작업",
+          "table": {
+            "name": "이름",
+            "dateTime": "날짜 및 시간",
+            "actions": "작업"
+          },
+          "rowMenu": {
+            "download": "대화록 다운로드",
+            "rename": "이름 바꾸기"
+          },
+          "rename": {
+            "title": "대화록 이름 바꾸기",
+            "label": "대화록 이름",
+            "placeholder": "이름 입력",
+            "confirm": "저장"
+          },
+          "detail": {
+            "renameLabel": "대화록 이름 바꾸기",
+            "saveName": "이름 저장",
+            "cancelRename": "이름 바꾸기 취소",
+            "askAiTitle": "AI에게 질문"
+          },
+          "deleteTitle": "이 대화록을 삭제할까요?",
+          "deleteMessage": "이 대화록이 보관함에서 제거됩니다. 되돌릴 수 없습니다.",
+          "deleteFailureMessage": "이 대화록이 보관함에서 제거됩니다. 되돌릴 수 없습니다. 삭제하지 못했으니 다시 시도해 주십시오.",
+          "empty": {
+            "title": "아직 대화록이 없습니다",
+            "description": "녹화한 회의의 받아쓰기가 끝나면 대화록이 여기에 표시됩니다.",
+            "queryTitle": "일치하는 대화록이 없습니다",
+            "queryDescription": "검색과 일치하는 대화록이 없습니다. 다른 회의 이름으로 검색해 보십시오."
+          },
+          "unavailable": {
+            "title": "대화록이 없습니다",
+            "description": "받아쓰기를 켜지 않고 녹화한 회의입니다."
+          },
+          "noSpeech": {
+            "title": "발언이 없습니다",
+            "description": "받아쓰기를 했지만 음성이 기록되지 않았습니다."
+          },
+          "copyTranscript": "대화록 복사",
+          "unknownSpeaker": "알 수 없는 화자"
+        }
+      }
     }
   },
   "appsMeta": {
@@ -185450,6 +186308,10 @@
     "24h|24hDescription|48h|48hDescription|72h": {
       "el": "contact-conversation-panel",
       "keys": 2824
+    },
+    "meetings": {
+      "el": "meetings",
+      "keys": 660
     }
   },
   "flat": {
