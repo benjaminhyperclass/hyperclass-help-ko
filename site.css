@@ -696,3 +696,6 @@ html.hcdk body.hc{--ac:#ffb3bc;--ac2:#ffc9cf;--line:#ffffff99;--ink:#fff;--paper
 .hcdk .aq{background:#323230}.hcdk .aq-l i{background:#d98a6c}.hcdk .aq-l i.n{background:#6bb598}
 /* 앱 로고 칸은 흰 바탕 그대로: 검은 로고가 보이게 */
 .hcdk i.lt{background:#fff;border-color:#fff}
+/* 빌더가 html, body를 흰색으로 !important 고정하므로 같은 힘으로 덮는다 */
+html.hcdk,html.hcdk body{background:#191918!important}html.hcdk body.hc{background:#000!important}
+.hcdk #hc-site-lang{background:#0000!important;border-color:#ffffff33!important}.hcdk #hc-site-lang button{color:#e6e5e3b3!important}.hcdk #hc-site-lang button[aria-pressed=true]{background:#3a3a38!important;color:#e6e5e3!important}
