@@ -1,1 +1,0 @@
-window.HC_REL='94439bf88f436d1e9da93c91f599a5dd49ad2038';
