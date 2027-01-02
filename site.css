@@ -296,6 +296,8 @@ section.ya.mth>img.mtv{display:block;width:min(760px,calc(100% - 24px))!importan
 .bs>.ul{align-self:center}.c2{margin-top:28px;gap:12px}.ctr .c2 .b,.ctr .bs>.b{margin-top:0}.ctr .c2,.yct .c2{justify-content:center}.hmd .c2{margin-top:0}.ygr .c2 .b{margin-top:0;width:100%}.pfr .c2{margin-top:0;flex-direction:column;gap:10px}.pfr .c2 .b{width:100%}
 .cq{display:inline-block;padding:10px 0;font-size:15px;line-height:24px;font-weight:400;text-decoration:underline;text-underline-offset:5px;text-decoration-thickness:1px;opacity:.85}.cq:hover{opacity:1}.tk .cq{font-size:15px}
 .bs>.ul{padding:0}@media(max-width:900px){.bs:not(.nv .bs):has(>a[href*="/marketer"]){gap:10px 12px}.bs:not(.nv .bs):has(>a[href*="/marketer"])>.b{flex:1 1 140px;max-width:220px;padding-inline:8px;justify-content:center;text-align:center;white-space:nowrap}.pfr .c2>.b{flex:none!important;max-width:none!important}}@media(max-width:600px){.bs:not(.nv .bs):has(>a[href*="/marketer"])>.b{max-width:none}}
+/* 영상이 잘리지 않게: 칸 비율을 영상에 맞추고, 비율이 달라도 자르지 않는다 */
+.vd video{object-fit:contain}.vd[data-v=ad]{aspect-ratio:1920/804!important}.vd[data-v=p-course]{aspect-ratio:2/1!important}.yu .vd[data-v=f-leads]{aspect-ratio:16/9!important}
 /* 다크모드. dark.js가 만든다. 직접 고치려면 dark.hand.css */
 :where(html.hcdk) body{color:var(--ink);background:#262625}
 :where(html.hcdk) a{color:inherit}
