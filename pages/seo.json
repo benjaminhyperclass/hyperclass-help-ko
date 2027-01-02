@@ -127,7 +127,7 @@
  },
  "/payments": {
   "title": "결제 링크 · 전자 계약 | 하이퍼클래스",
-  "description": "결제 링크를 보내고, 온라인으로 서명을 받고, 누가 무엇을 결제했는지 기록합니다. 대금은 매월 정산되어 입금됩니다.",
+  "description": "결제 링크를 보내고, 온라인으로 서명을 받고, 누가 무엇을 결제했는지 기록합니다. 토스페이먼츠를 직접 연동해서 씁니다.",
   "file": "pay.html",
   "canonical": "https://hyperclass.ai/payments",
   "image": "https://cdn.jsdelivr.net/gh/benjaminhyperclass/hyperclass-help-ko@bbbf8c49cb4756a59f7b59f3e1ae4ee5e86ed69e/media/p-pay.jpg"
