@@ -118,6 +118,13 @@
   "canonical": "https://hyperclass.ai/meeting-room",
   "image": "https://cdn.jsdelivr.net/gh/benjaminhyperclass/hyperclass-help-ko@bbbf8c49cb4756a59f7b59f3e1ae4ee5e86ed69e/media/f-meet.jpg"
  },
+ "/mission": {
+  "title": "우리의 미션 | 하이퍼클래스",
+  "description": "창업과 마케팅을, 게임처럼 쉽게. 창업자와 마케터가 만나 함께 자라는 곳, 하이퍼클래스의 미션과 창업자 벤자민을 소개합니다.",
+  "file": "mission.html",
+  "canonical": "https://hyperclass.ai/mission",
+  "image": "https://cdn.jsdelivr.net/gh/benjaminhyperclass/hyperclass-help-ko@bbbf8c49cb4756a59f7b59f3e1ae4ee5e86ed69e/media/together.jpg"
+ },
  "/website": {
   "title": "홈페이지 만들기 | 하이퍼클래스",
   "description": "안내 페이지에 하는 일과 신청서를 함께 담습니다. 템플릿을 골라 글과 사진만 바꾸면 됩니다.",
