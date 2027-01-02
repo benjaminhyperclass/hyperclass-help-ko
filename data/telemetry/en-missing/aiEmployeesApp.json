@@ -2002,6 +2002,8 @@
  "conversationAI.responseInfo.updated": "updated",
  "conversationAI.responseInfo.updatedValue": "Updated Value:",
  "conversationAI.responseInfo.workflowTriggered": "Workflow Triggered",
+ "conversationAI.segments.list.loadFailed": "Couldn't load your segments. Refresh to try again.",
+ "conversationAI.segments.tabTitle": "AI Segments",
  "conversationAI.subAccountTypes.appointmentBooking": "Appointment Booking",
  "conversationAI.subAccountTypes.appointmentFlow": "Appointment Flow",
  "conversationAI.subAccountTypes.generalSupport": "General Support",

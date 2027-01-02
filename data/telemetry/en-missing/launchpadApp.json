@@ -184,6 +184,8 @@
  "launchpad.gamified.callCard.impl.footerPrefix": "Earn",
  "launchpad.gamified.callCard.impl.footerSuffix": "after completing the call",
  "launchpad.gamified.callCard.impl.title": "Implementation call",
+ "launchpad.gamified.callCard.kickoff.compactCta": "Join",
+ "launchpad.gamified.callCard.kickoff.compactReward": "Earn ${amount} in wallet credits",
  "launchpad.gamified.callCard.kickoff.ctaBtn": "Join live setup call",
  "launchpad.gamified.callCard.kickoff.ctaBtnAiFirst": "Join onboarding call",
  "launchpad.gamified.callCard.kickoff.desc": "Get expert help setting up your account — and earn",
