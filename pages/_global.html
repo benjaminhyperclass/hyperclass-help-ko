@@ -7,8 +7,16 @@
 (function(){var K='hc-title',B='창업을 게임처럼<br>1인창업자와 <br class="mbr">마케터를 위한<br>올인원 AI <br class="mbr">자동화플랫폼<span class="dot">.</span>',q=(location.search.match(/[?&]title=([ab])\b/)||[])[1],
 on=window.HC_TT&&!q&&!navigator.webdriver&&!/bot\b|crawl|spider|Googlebot|Google-InspectionTool|bingbot|Yeti|Daum|DuckDuckBot|Applebot|OAI-SearchBot|ChatGPT-User|PerplexityBot|ClaudeBot|Lighthouse|facebookexternalhit/i.test(navigator.userAgent),v='';
 try{v=localStorage.getItem(K)}catch(e){}if(v!='a'&&v!='b')v='';
-window.hcTitle=function(h){if(on){if(!v){v=Math.random()<.5?'a':'b';try{localStorage.setItem(K,v)}catch(e){}}new Image().src='https://launch.hyperclass.ai/hv?t=home-'+v}if((q||(on?v:'a'))=='b')h.innerHTML=B};
-function tag(a){a.href=a.href.replace(/utm_source=home(?=&|$)/,'utm_source=home-'+v)}
+/* 들어온 광고 이름표(utm 이름, 없으면 어느 광고사인지만). 이 탭에만 두고, 쿠키를 허용한 분만 30일 기억. 클릭 번호는 담지 않는다 */
+var P=new URLSearchParams(location.search),C='hc-ad',c1=function(k){var x=P.get(k)||'';return/@/.test(x)?'':x.replace(/\|/g,' ').trim().slice(0,40)},us=c1('utm_source'),
+ad=us&&!/^(home(-[ab])?|launch|hyperclass.*)$/i.test(us)?[us,c1('utm_campaign'),c1('utm_content')].join('|').replace(/\|+$/,''):P.has('fbclid')?'fbclid':P.has('gclid')||P.has('gbraid')||P.has('wbraid')?'gclid':P.has('NaPm')||P.has('n_media')?'napm':'',
+ok=function(){try{return!!(JSON.parse(localStorage.getItem('hc-consent'))||{}).analytics}catch(e){return false}},keep=function(){if(ad&&ok())try{localStorage.setItem(C,JSON.stringify({ad:ad,t:Date.now()}))}catch(e){}};
+try{if(ad){sessionStorage.setItem(C,ad);keep()}else{ad=sessionStorage.getItem(C)||'';if(!ad&&ok()){var o=JSON.parse(localStorage.getItem(C)||'{}');if(Date.now()-o.t<2592e6)ad=o.ad||''}}}catch(e){}
+/* GA4: 어느 제목을 봤는지. 분석 쿠키를 허용한 분만, GA4가 준비된 뒤 한 번 */
+var seen=0,home=0,ga=function(){if(seen||!home||!ok())return;seen=1;var n=0,i=setInterval(function(){var d=window.dataLayer||[],y=[].some.call(d,function(x){return x&&x[0]=='config'&&/^G-/.test(x[1])});if(y)(function(){d.push(arguments)})('event','home_title_'+v);if(y||++n>20)clearInterval(i)},500)};
+window.addEventListener('hc-consent',function(){setTimeout(function(){keep();ga()},0)});
+window.hcTitle=function(h){if(on){if(!v){v=Math.random()<.5?'a':'b';try{localStorage.setItem(K,v)}catch(e){}}new Image().src='https://launch.hyperclass.ai/hv?t=home-'+v+(ad?'&ad='+encodeURIComponent(ad):'');home=1;ga()}if((q||(on?v:'a'))=='b')h.innerHTML=B};
+function tag(a){a.href=a.href.replace(/utm_source=home(?=&|$)/,'utm_source=home-'+v);if(ad&&!/[?&]ad=/.test(a.href)&&/utm_source=home-/.test(a.href))a.href=a.href.replace(/(#|$)/,'&ad='+encodeURIComponent(ad)+'$1')}
 if(on){var S='a[href*="launch.hyperclass.ai"]';document.addEventListener('DOMContentLoaded',function(){if(v)document.querySelectorAll(S).forEach(tag)});['click','auxclick'].forEach(function(t){document.addEventListener(t,function(e){var a=v&&e.target.closest&&e.target.closest(S);if(a)tag(a)},true)})}})()</script>
 <div class="hcgs" style="display:none">
 <!-- 위쪽 메뉴 시작 -->
