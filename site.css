@@ -694,3 +694,5 @@ html.hcdk body.hc{--ac:#ffb3bc;--ac2:#ffc9cf;--line:#ffffff99;--ink:#fff;--paper
 .hcdk .aq-b{background:#e6e5e3;color:#191918;border-radius:99px}.hcdk .aq-q .ic{background:#fff;color:#c84b5a}.hcdk .aqv-g>div{background:#ffffff0f}.hcdk .aqv-g>.y{background:#262625}
 .hcdk [style*="#1d4438"]{color:#8fc3ae!important}.hcdk [style*="#a93848"]{color:#f3a4ae!important}
 .hcdk .aq{background:#323230}.hcdk .aq-l i{background:#d98a6c}.hcdk .aq-l i.n{background:#6bb598}
+/* 앱 로고 칸은 흰 바탕 그대로: 검은 로고가 보이게 */
+.hcdk i.lt{background:#fff;border-color:#fff}
